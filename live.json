@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-28T18:01:14.978Z",
+  "timestamp": "2026-11-28T18:14:31.109Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -24,6 +24,12 @@
       "title": ".NET MAUI on a Mac, building for Android and iOS",
       "game": "Talk Shows & Podcasts",
       "started_at": "2026-11-28T17:09:30Z"
+    },
+    {
+      "username": "IrishJohnGames",
+      "title": "🍀Break day - RDR2, the way its meant to be played. | !category !jj | !rop !patreon !discord",
+      "game": "Red Dead Redemption II",
+      "started_at": "2026-11-28T18:12:48Z"
     }
   ]
 }
