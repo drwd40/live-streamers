@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-28T17:09:08.206Z",
+  "timestamp": "2026-11-28T17:14:43.758Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -18,6 +18,12 @@
       "title": "video essays and documentaries | philosophy and politics | history and tech",
       "game": "Just Chatting",
       "started_at": "2026-11-28T10:03:24Z"
+    },
+    {
+      "username": "csharpfritz",
+      "title": ".NET MAUI on a Mac, building for Android and iOS",
+      "game": "Talk Shows & Podcasts",
+      "started_at": "2026-11-28T17:09:30Z"
     },
     {
       "username": "AcademyOfUselessIdeas",
