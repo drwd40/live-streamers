@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-28T17:55:11.455Z",
+  "timestamp": "2026-11-28T18:01:14.978Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -24,12 +24,6 @@
       "title": ".NET MAUI on a Mac, building for Android and iOS",
       "game": "Talk Shows & Podcasts",
       "started_at": "2026-11-28T17:09:30Z"
-    },
-    {
-      "username": "AcademyOfUselessIdeas",
-      "title": "Solving problems from www.instagram.com/academyofuselessideas/",
-      "game": "Math",
-      "started_at": "2026-11-28T15:10:29Z"
     }
   ]
 }
