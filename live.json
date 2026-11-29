@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-29T15:02:30.061Z",
+  "timestamp": "2026-11-29T15:11:32.651Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -20,16 +20,28 @@
       "started_at": "2026-11-29T10:03:55Z"
     },
     {
-      "username": "DrAlexanderClarke",
-      "title": "Sunday Piracy I think I'll do some missions....",
-      "game": "Pirates of the Burning Sea",
-      "started_at": "2026-11-29T13:29:30Z"
+      "username": "AstroCanuck",
+      "title": "Lazy Sunday LEGO: Hubble building and learning | !continental - Plus Program 2/3 Completed - !subtember T3 Minifig | !drop !tkf",
+      "game": "Lego & Brickbuilding",
+      "started_at": "2026-11-29T15:02:59Z"
     },
     {
       "username": "Andilippi",
       "title": "WoW Forever Day 13: Smooth Sailing | Play WoW in chat: !char then !dice all | !commands | !sando £56/£1,000",
       "game": "World of Warcraft",
       "started_at": "2026-11-29T14:40:58Z"
+    },
+    {
+      "username": "DrAlexanderClarke",
+      "title": "Sunday Piracy I think I'll do some missions....",
+      "game": "Pirates of the Burning Sea",
+      "started_at": "2026-11-29T13:29:30Z"
+    },
+    {
+      "username": "LumiRue",
+      "title": "What was your Hightlight this Week? | Pokopia Main Story | Pokémon Violet EV Training | Cozy Stream for Decompressing",
+      "game": "Pokémon Pokopia",
+      "started_at": "2026-11-29T15:09:12Z"
     }
   ]
 }
