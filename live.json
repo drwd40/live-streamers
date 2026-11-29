@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-29T20:18:10.405Z",
+  "timestamp": "2026-11-29T20:24:02.494Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -8,16 +8,16 @@
       "started_at": "2026-11-29T14:10:32Z"
     },
     {
-      "username": "AstroCanuck",
-      "title": "Lazy Sunday LEGO: Hubble building and learning | !continental - Plus Program 2/3 Completed - !subtember T3 Minifig | !drop !tkf",
-      "game": "Lego & Brickbuilding",
-      "started_at": "2026-11-29T15:02:59Z"
-    },
-    {
       "username": "ArchitectureTV",
       "title": "HAMILTON, CANADA 🇨🇦 Castles, Cathedrals & Art Deco Architecture | Exploring Downtown",
       "game": "IRL",
       "started_at": "2026-11-29T17:41:28Z"
+    },
+    {
+      "username": "AstroCanuck",
+      "title": "Lazy Sunday LEGO: Hubble building and learning | !continental - Plus Program 2/3 Completed - !subtember T3 Minifig | !drop !tkf",
+      "game": "Lego & Brickbuilding",
+      "started_at": "2026-11-29T15:02:59Z"
     },
     {
       "username": "Zachap",
@@ -30,12 +30,6 @@
       "title": "Bruships Thanksgiving: Turkey Hat will be worn",
       "game": "Just Chatting",
       "started_at": "2026-11-29T19:30:14Z"
-    },
-    {
-      "username": "AcademyOfUselessIdeas",
-      "title": "Solving more problems from www.instagram.com/academyofuselessideas/",
-      "game": "Math",
-      "started_at": "2026-11-29T17:43:49Z"
     }
   ]
 }
