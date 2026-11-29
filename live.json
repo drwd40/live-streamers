@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-29T17:44:09.106Z",
+  "timestamp": "2026-11-29T17:49:42.488Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -32,16 +32,16 @@
       "started_at": "2026-11-29T15:09:12Z"
     },
     {
-      "username": "nogre0",
-      "title": "braind fog",
-      "game": "Just Chatting",
-      "started_at": "2026-11-29T16:44:35Z"
-    },
-    {
       "username": "ArchitectureTV",
       "title": "HAMILTON, CANADA 🇨🇦 Castles, Cathedrals & Art Deco Architecture | Exploring Downtown",
       "game": "IRL",
       "started_at": "2026-11-29T17:41:28Z"
+    },
+    {
+      "username": "nogre0",
+      "title": "braind fog",
+      "game": "Just Chatting",
+      "started_at": "2026-11-29T16:44:35Z"
     },
     {
       "username": "AcademyOfUselessIdeas",
