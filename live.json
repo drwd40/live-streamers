@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-29T20:24:02.494Z",
+  "timestamp": "2026-11-29T20:29:38.965Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -20,16 +20,16 @@
       "started_at": "2026-11-29T15:02:59Z"
     },
     {
-      "username": "Zachap",
-      "title": "a stream about the past and the future",
-      "game": "Just Chatting",
-      "started_at": "2026-11-29T10:03:55Z"
-    },
-    {
       "username": "DrAlexanderClarke",
       "title": "Bruships Thanksgiving: Turkey Hat will be worn",
       "game": "Just Chatting",
       "started_at": "2026-11-29T19:30:14Z"
+    },
+    {
+      "username": "AcademyOfUselessIdeas",
+      "title": "Solving more problems from www.instagram.com/academyofuselessideas/",
+      "game": "Math",
+      "started_at": "2026-11-29T20:24:13Z"
     }
   ]
 }
