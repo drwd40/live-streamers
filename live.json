@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-30T01:51:27.956Z",
+  "timestamp": "2026-11-30T01:57:03.148Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -12,6 +12,12 @@
       "title": "Chill guitar, piano, and singing in !stereo🎧",
       "game": "Music",
       "started_at": "2026-11-29T23:02:02Z"
+    },
+    {
+      "username": "Nerduino",
+      "title": "Chill Sunday Night Science Vibes.  Launch at 8:15Pm PST. 🚀 PhD Astronomer and former NASA guy chat science 🛰️🚀🔭",
+      "game": "Science & Technology",
+      "started_at": "2026-11-30T01:56:11Z"
     }
   ]
 }
