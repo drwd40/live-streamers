@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-30T07:44:34.558Z",
+  "timestamp": "2026-11-30T07:50:19.312Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -24,12 +24,6 @@
       "title": "Therapist Plays Ocarina of Time: Part 4",
       "game": "The Legend of Zelda: Ocarina of Time",
       "started_at": "2026-11-30T06:07:00Z"
-    },
-    {
-      "username": "walkingsticklibrary",
-      "title": "How the laying hen was domesticated. Breeding poinsettias, and they're coming for your raw milk, and they probably should.",
-      "game": "Science & Technology",
-      "started_at": "2026-11-30T02:30:05Z"
     }
   ]
 }
