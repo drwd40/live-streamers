@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-30T20:34:41.961Z",
+  "timestamp": "2026-11-30T20:40:16.974Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -36,6 +36,12 @@
       "title": "Murloc Monday! Grinding to level 90, then we go looking for sharks 🦈 | !GWS",
       "game": "World of Warcraft",
       "started_at": "2026-11-30T19:16:27Z"
+    },
+    {
+      "username": "Stephen_Wolfram",
+      "title": "Live CEOing Ep 1023: Design Review of MultipleSequenceAlignment & PhylogeneticTreeGraph",
+      "game": "Science & Technology",
+      "started_at": "2026-11-30T20:37:58Z"
     }
   ]
 }
