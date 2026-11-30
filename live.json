@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-30T20:57:24.812Z",
+  "timestamp": "2026-11-30T21:07:19.028Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -14,16 +14,16 @@
       "started_at": "2026-11-30T17:02:36Z"
     },
     {
-      "username": "Zachap",
-      "title": "Politica Economica",
-      "game": "Just Chatting",
-      "started_at": "2026-11-30T10:04:19Z"
-    },
-    {
       "username": "Paleontologizing",
       "title": "Casual Dinosaur Q&A 🦕💬 Let's talk about fossil science and natural history (w/ paleontologist Danny Anduza)",
       "game": "Science & Technology",
       "started_at": "2026-11-30T20:50:00Z"
+    },
+    {
+      "username": "Zachap",
+      "title": "Politica Economica",
+      "game": "Just Chatting",
+      "started_at": "2026-11-30T10:04:19Z"
     },
     {
       "username": "DrawCuriosity",
@@ -48,6 +48,12 @@
       "title": "Live CEOing Ep 1023: Design Review of MultipleSequenceAlignment & PhylogeneticTreeGraph",
       "game": "Science & Technology",
       "started_at": "2026-11-30T20:37:58Z"
+    },
+    {
+      "username": "AdamLearnsLive",
+      "title": "Jet-lagged yet developing (day 142½)",
+      "game": "Software and Game Development",
+      "started_at": "2026-11-30T21:05:25Z"
     }
   ]
 }
