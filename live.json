@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-30T20:46:03.844Z",
+  "timestamp": "2026-11-30T20:51:52.483Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -42,6 +42,12 @@
       "title": "Live CEOing Ep 1023: Design Review of MultipleSequenceAlignment & PhylogeneticTreeGraph",
       "game": "Science & Technology",
       "started_at": "2026-11-30T20:37:58Z"
+    },
+    {
+      "username": "Paleontologizing",
+      "title": "Casual Dinosaur Q&A 🦕💬 Let's talk about fossil science and natural history (w/ paleontologist Danny Anduza)",
+      "game": "Science & Technology",
+      "started_at": "2026-11-30T20:50:00Z"
     }
   ]
 }
