@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-30T19:45:11.244Z",
+  "timestamp": "2026-11-30T19:50:49.144Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -24,6 +24,12 @@
       "title": "Murloc Monday! Grinding to level 90, then we go looking for sharks 🦈 | !GWS",
       "game": "World of Warcraft",
       "started_at": "2026-11-30T19:16:27Z"
+    },
+    {
+      "username": "eToThe2iPi",
+      "title": "A Journey into 3D Graphics: Software Development, without an LLM",
+      "game": "Software and Game Development",
+      "started_at": "2026-11-30T19:49:30Z"
     }
   ]
 }
