@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-01T21:43:23.905Z",
+  "timestamp": "2026-12-01T21:49:06.295Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -20,22 +20,28 @@
       "started_at": "2026-12-01T21:12:16Z"
     },
     {
-      "username": "SydHeresy",
-      "title": "Working And Fixing Synthesizers - Electronics - Q&A",
-      "game": "Science & Technology",
-      "started_at": "2026-12-01T20:00:16Z"
-    },
-    {
       "username": "LottaGlots",
       "title": "!CHARITY STREAM! ~~ THIRD ANNUAL MSF FUNDRAISER ~~",
       "game": "Duolingo",
       "started_at": "2026-12-01T18:02:51Z"
     },
     {
+      "username": "SydHeresy",
+      "title": "Working And Fixing Synthesizers - Electronics - Q&A",
+      "game": "Science & Technology",
+      "started_at": "2026-12-01T20:00:16Z"
+    },
+    {
       "username": "xTalkProgrammer",
       "title": "Leer Nederlands (NT2) | NL EN DE | !socs !ai !disc !lcbk",
       "game": "Just Chatting",
       "started_at": "2026-12-01T20:29:20Z"
+    },
+    {
+      "username": "GeoJim2006",
+      "title": "Topographic Maps & Geology - Final Lab Exam Review 🏔️🪨🔬 !discord !nova !tkf",
+      "game": "Science & Technology",
+      "started_at": "2026-12-01T21:47:46Z"
     }
   ]
 }
