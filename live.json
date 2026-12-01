@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-01T21:00:04.600Z",
+  "timestamp": "2026-12-01T21:14:58.885Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -32,16 +32,16 @@
       "started_at": "2026-12-01T18:02:51Z"
     },
     {
-      "username": "pencenter",
-      "title": "What is a topology? [!fish🎣|!commands💻]",
-      "game": "Math",
-      "started_at": "2026-12-01T20:00:11Z"
-    },
-    {
       "username": "xTalkProgrammer",
       "title": "Leer Nederlands (NT2) | NL EN DE | !socs !ai !disc !lcbk",
       "game": "Just Chatting",
       "started_at": "2026-12-01T20:29:20Z"
+    },
+    {
+      "username": "Paleontologizing",
+      "title": "Why is it important to understand evolution? 🦖🦴🧬  Let's talk about natural history and science education (w/ paleontologist Danny Anduza)",
+      "game": "Science & Technology",
+      "started_at": "2026-12-01T21:12:16Z"
     }
   ]
 }
