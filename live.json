@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-01T22:48:37.143Z",
+  "timestamp": "2026-12-01T22:54:17.752Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -20,12 +20,6 @@
       "started_at": "2026-12-01T21:12:16Z"
     },
     {
-      "username": "eToThe2iPi",
-      "title": "[Stream Quality Test] Advent of Code: Day 1 + Maybe 3D Game Math?",
-      "game": "Software and Game Development",
-      "started_at": "2026-12-01T22:01:38Z"
-    },
-    {
       "username": "LottaGlots",
       "title": "!CHARITY STREAM! ~~ THIRD ANNUAL MSF FUNDRAISER ~~",
       "game": "Duolingo",
@@ -42,6 +36,18 @@
       "title": "Topographic Maps & Geology - Final Lab Exam Review 🏔️🪨🔬 !discord !nova !tkf",
       "game": "Science & Technology",
       "started_at": "2026-12-01T21:47:46Z"
+    },
+    {
+      "username": "eToThe2iPi",
+      "title": "[Stream Quality Test] Advent of Code: Day 1 + Maybe 3D Game Math?",
+      "game": "Software and Game Development",
+      "started_at": "2026-12-01T22:01:38Z"
+    },
+    {
+      "username": "imreallyimportant",
+      "title": "🔥 CHUCK SCHUMER ELECTED MAJORITY LEADER 38-12 | SEND ME ALL THE LEFTIST COPE 🥰",
+      "game": "Just Chatting",
+      "started_at": "2026-12-01T22:50:05Z"
     }
   ]
 }
