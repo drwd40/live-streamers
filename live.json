@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-01T22:42:23.692Z",
+  "timestamp": "2026-12-01T22:48:37.143Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -32,16 +32,16 @@
       "started_at": "2026-12-01T18:02:51Z"
     },
     {
-      "username": "GeoJim2006",
-      "title": "Topographic Maps & Geology - Final Lab Exam Review 🏔️🪨🔬 !discord !nova !tkf",
-      "game": "Science & Technology",
-      "started_at": "2026-12-01T21:47:46Z"
-    },
-    {
       "username": "SydHeresy",
       "title": "Working And Fixing Synthesizers - Electronics - Q&A",
       "game": "Science & Technology",
       "started_at": "2026-12-01T20:00:16Z"
+    },
+    {
+      "username": "GeoJim2006",
+      "title": "Topographic Maps & Geology - Final Lab Exam Review 🏔️🪨🔬 !discord !nova !tkf",
+      "game": "Science & Technology",
+      "started_at": "2026-12-01T21:47:46Z"
     }
   ]
 }
