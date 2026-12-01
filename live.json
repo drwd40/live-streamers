@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-01T21:14:58.885Z",
+  "timestamp": "2026-12-01T21:26:24.654Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -12,6 +12,12 @@
       "title": "SPACE NERD PLAYS GTA VI! (PART 13) 12/1/26",
       "game": "Grand Theft Auto VI",
       "started_at": "2026-12-01T17:39:14Z"
+    },
+    {
+      "username": "Paleontologizing",
+      "title": "Why is it important to understand evolution? 🦖🦴🧬  Let's talk about natural history and science education (w/ paleontologist Danny Anduza)",
+      "game": "Science & Technology",
+      "started_at": "2026-12-01T21:12:16Z"
     },
     {
       "username": "oh_bother",
@@ -36,12 +42,6 @@
       "title": "Leer Nederlands (NT2) | NL EN DE | !socs !ai !disc !lcbk",
       "game": "Just Chatting",
       "started_at": "2026-12-01T20:29:20Z"
-    },
-    {
-      "username": "Paleontologizing",
-      "title": "Why is it important to understand evolution? 🦖🦴🧬  Let's talk about natural history and science education (w/ paleontologist Danny Anduza)",
-      "game": "Science & Technology",
-      "started_at": "2026-12-01T21:12:16Z"
     }
   ]
 }
