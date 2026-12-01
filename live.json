@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-01T22:27:45.126Z",
+  "timestamp": "2026-12-01T22:36:47.608Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -42,12 +42,6 @@
       "title": "[Stream Quality Test] Advent of Code: Day 1 + Maybe 3D Game Math?",
       "game": "Software and Game Development",
       "started_at": "2026-12-01T22:01:38Z"
-    },
-    {
-      "username": "xTalkProgrammer",
-      "title": "Leer Nederlands (NT2) | NL EN DE | !socs !ai !disc !lcbk",
-      "game": "Just Chatting",
-      "started_at": "2026-12-01T20:29:20Z"
     }
   ]
 }
