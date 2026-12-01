@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-01T03:55:56.276Z",
+  "timestamp": "2026-12-01T04:06:19.129Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -20,22 +20,16 @@
       "started_at": "2026-12-01T02:03:15Z"
     },
     {
-      "username": "AstroCanuck",
-      "title": "Astro's Po'Pourri: Month-end Wrap Up | Plus Program Success! 3/3 Completed - !subtember T3 Minifig LAST DAY | !drop !tkf",
-      "game": "Science & Technology",
-      "started_at": "2026-12-01T00:57:22Z"
-    },
-    {
       "username": "Moohoodles",
       "title": "🪐 Astrobiology & Space News! ✨ Games later?",
       "game": "Science & Technology",
       "started_at": "2026-12-01T03:42:25Z"
     },
     {
-      "username": "DrawCuriosity",
-      "title": "💜 First time player adventuring into Cicia! Infinity Nikki! ✨🐏!tier2 !tier3",
-      "game": "Infinity Nikki",
-      "started_at": "2026-11-30T19:53:31Z"
+      "username": "AstroCanuck",
+      "title": "Astro's Po'Pourri: Month-end Wrap Up | Plus Program Success! 3/3 Completed - !subtember T3 Minifig LAST DAY | !drop !tkf",
+      "game": "Science & Technology",
+      "started_at": "2026-12-01T00:57:22Z"
     }
   ]
 }
