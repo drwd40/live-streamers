@@ -1,6 +1,12 @@
 {
-  "timestamp": "2026-12-01T22:59:53.279Z",
+  "timestamp": "2026-12-01T23:14:15.569Z",
   "live": [
+    {
+      "username": "Maya",
+      "title": "ALVEUS CHARITY INVITATIONAL !badges💜🤍💛",
+      "game": "Just Chatting",
+      "started_at": "2026-12-01T23:00:55Z"
+    },
     {
       "username": "AlveusSanctuary",
       "title": "Animal Ambassador 24/7 Live Cams | !alveus !institute !pixel !schedule !video",
@@ -26,6 +32,12 @@
       "started_at": "2026-12-01T22:50:05Z"
     },
     {
+      "username": "GeoJim2006",
+      "title": "Topographic Maps & Geology - Final Lab Exam Review 🏔️🪨🔬 !discord !nova !tkf",
+      "game": "Science & Technology",
+      "started_at": "2026-12-01T21:47:46Z"
+    },
+    {
       "username": "LottaGlots",
       "title": "!CHARITY STREAM! ~~ THIRD ANNUAL MSF FUNDRAISER ~~",
       "game": "Duolingo",
@@ -38,16 +50,16 @@
       "started_at": "2026-12-01T20:00:16Z"
     },
     {
-      "username": "GeoJim2006",
-      "title": "Topographic Maps & Geology - Final Lab Exam Review 🏔️🪨🔬 !discord !nova !tkf",
-      "game": "Science & Technology",
-      "started_at": "2026-12-01T21:47:46Z"
-    },
-    {
       "username": "eToThe2iPi",
       "title": "[Stream Quality Test] Advent of Code: Day 1 + Maybe 3D Game Math?",
       "game": "Software and Game Development",
       "started_at": "2026-12-01T22:01:38Z"
+    },
+    {
+      "username": "shnaff",
+      "title": "Chill guitar, piano, and singing in !stereo🎧",
+      "game": "Music",
+      "started_at": "2026-12-01T23:03:24Z"
     }
   ]
 }
