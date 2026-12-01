@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-01T21:36:02.733Z",
+  "timestamp": "2026-12-01T21:43:23.905Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -20,16 +20,16 @@
       "started_at": "2026-12-01T21:12:16Z"
     },
     {
-      "username": "LottaGlots",
-      "title": "!CHARITY STREAM! ~~ THIRD ANNUAL MSF FUNDRAISER ~~",
-      "game": "Duolingo",
-      "started_at": "2026-12-01T18:02:51Z"
-    },
-    {
       "username": "SydHeresy",
       "title": "Working And Fixing Synthesizers - Electronics - Q&A",
       "game": "Science & Technology",
       "started_at": "2026-12-01T20:00:16Z"
+    },
+    {
+      "username": "LottaGlots",
+      "title": "!CHARITY STREAM! ~~ THIRD ANNUAL MSF FUNDRAISER ~~",
+      "game": "Duolingo",
+      "started_at": "2026-12-01T18:02:51Z"
     },
     {
       "username": "xTalkProgrammer",
