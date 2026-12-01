@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-01T23:14:15.569Z",
+  "timestamp": "2026-12-01T23:23:19.337Z",
   "live": [
     {
       "username": "Maya",
-      "title": "ALVEUS CHARITY INVITATIONAL !badges💜🤍💛",
+      "title": "ALVEUS CHARITY INVITATIONAL !badges💜🤍💛 !PlanetZoo2 #ad",
       "game": "Just Chatting",
       "started_at": "2026-12-01T23:00:55Z"
     },
@@ -38,12 +38,6 @@
       "started_at": "2026-12-01T21:47:46Z"
     },
     {
-      "username": "LottaGlots",
-      "title": "!CHARITY STREAM! ~~ THIRD ANNUAL MSF FUNDRAISER ~~",
-      "game": "Duolingo",
-      "started_at": "2026-12-01T18:02:51Z"
-    },
-    {
       "username": "SydHeresy",
       "title": "Working And Fixing Synthesizers - Electronics - Q&A",
       "game": "Science & Technology",
@@ -54,6 +48,12 @@
       "title": "[Stream Quality Test] Advent of Code: Day 1 + Maybe 3D Game Math?",
       "game": "Software and Game Development",
       "started_at": "2026-12-01T22:01:38Z"
+    },
+    {
+      "username": "LottaGlots",
+      "title": "!CHARITY STREAM! ~~ THIRD ANNUAL MSF FUNDRAISER ~~",
+      "game": "Duolingo",
+      "started_at": "2026-12-01T18:02:51Z"
     },
     {
       "username": "shnaff",
