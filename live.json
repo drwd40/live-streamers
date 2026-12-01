@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-01T01:28:50.204Z",
+  "timestamp": "2026-12-01T01:47:53.234Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -20,10 +20,10 @@
       "started_at": "2026-11-30T22:49:58Z"
     },
     {
-      "username": "Paleontologizing",
-      "title": "Casual Dinosaur Q&A 🦕💬 Let's talk about fossil science and natural history (w/ paleontologist Danny Anduza)",
-      "game": "Science & Technology",
-      "started_at": "2026-11-30T20:50:00Z"
+      "username": "Zachap",
+      "title": "Politica Economica",
+      "game": "Just Chatting",
+      "started_at": "2026-11-30T10:04:19Z"
     },
     {
       "username": "AstroCanuck",
@@ -32,16 +32,16 @@
       "started_at": "2026-12-01T00:57:22Z"
     },
     {
-      "username": "Zachap",
-      "title": "Politica Economica",
-      "game": "Just Chatting",
-      "started_at": "2026-11-30T10:04:19Z"
-    },
-    {
       "username": "DrawCuriosity",
       "title": "💜 First time player adventuring into Cicia! Infinity Nikki! ✨🐏!tier2 !tier3",
       "game": "Infinity Nikki",
       "started_at": "2026-11-30T19:53:31Z"
+    },
+    {
+      "username": "walkingsticklibrary",
+      "title": "Microsoft Monday K-12 Excel No finance. Lots of math. Some art",
+      "game": "Science & Technology",
+      "started_at": "2026-12-01T01:36:14Z"
     }
   ]
 }
