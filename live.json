@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-01T18:55:09.806Z",
+  "timestamp": "2026-12-01T19:01:21.742Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -38,16 +38,16 @@
       "started_at": "2026-12-01T18:20:05Z"
     },
     {
-      "username": "LottaGlots",
-      "title": "!CHARITY STREAM! ~~ THIRD ANNUAL MSF FUNDRAISER ~~",
-      "game": "Duolingo",
-      "started_at": "2026-12-01T18:02:51Z"
-    },
-    {
       "username": "csharpfritz",
       "title": "Back again! DayFrame Release Day with .NET MAUI, C#, and more!",
       "game": "Software and Game Development",
       "started_at": "2026-12-01T18:49:57Z"
+    },
+    {
+      "username": "LottaGlots",
+      "title": "!CHARITY STREAM! ~~ THIRD ANNUAL MSF FUNDRAISER ~~",
+      "game": "Duolingo",
+      "started_at": "2026-12-01T18:02:51Z"
     }
   ]
 }
