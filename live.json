@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-01T05:35:16.883Z",
+  "timestamp": "2026-12-01T05:45:42.102Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -24,6 +24,12 @@
       "title": "Microscopy Monday | Tiny worlds under the microscope: fossils, insects and more! | Partner+ 346/300 | !ppp !yt !pod !wad",
       "game": "Science & Technology",
       "started_at": "2026-12-01T02:03:15Z"
+    },
+    {
+      "username": "DrMick",
+      "title": "Therapist Plays KCD2: Part 48",
+      "game": "Kingdom Come: Deliverance II",
+      "started_at": "2026-12-01T05:37:14Z"
     }
   ]
 }
