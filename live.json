@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-02T19:13:19.239Z",
+  "timestamp": "2026-12-02T19:23:29.112Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -30,6 +30,12 @@
       "title": "🍀RoP Update #54! | !category !jj | !rop !patreon !discord",
       "game": "Software and Game Development",
       "started_at": "2026-12-02T18:00:12Z"
+    },
+    {
+      "username": "pencenter",
+      "title": "LinAlg exam time [!fish🎣|!commands💻]",
+      "game": "Math",
+      "started_at": "2026-12-02T19:13:25Z"
     }
   ]
 }
