@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-02T21:25:41.016Z",
+  "timestamp": "2026-12-02T21:35:20.548Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -36,12 +36,6 @@
       "title": "History of Science and Technology Q&A (December 2, 2026)",
       "game": "Science & Technology",
       "started_at": "2026-12-02T20:52:21Z"
-    },
-    {
-      "username": "pencenter",
-      "title": "LinAlg exam time [!fish🎣|!commands💻]",
-      "game": "Math",
-      "started_at": "2026-12-02T19:13:25Z"
     }
   ]
 }
