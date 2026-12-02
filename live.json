@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-02T23:32:22.445Z",
+  "timestamp": "2026-12-02T23:40:50.177Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -20,16 +20,16 @@
       "started_at": "2026-12-02T16:36:48Z"
     },
     {
-      "username": "Paleontologizing",
-      "title": "🧬🔬 Evolution is the foundational discovery in biology 🦴🦕 So let's talk about it! (w/ paleontologist Danny Anduza)",
-      "game": "Science & Technology",
-      "started_at": "2026-12-02T21:06:40Z"
-    },
-    {
       "username": "ipaintbirbs",
       "title": "painting little birbs on little ornaments, tis the season!!!!",
       "game": "Art",
       "started_at": "2026-12-02T20:04:40Z"
+    },
+    {
+      "username": "Paleontologizing",
+      "title": "🧬🔬 Evolution is the foundational discovery in biology 🦴🦕 So let's talk about it! (w/ paleontologist Danny Anduza)",
+      "game": "Science & Technology",
+      "started_at": "2026-12-02T21:06:40Z"
     },
     {
       "username": "imreallyimportant",
