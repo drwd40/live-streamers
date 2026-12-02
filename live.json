@@ -1,9 +1,9 @@
 {
-  "timestamp": "2026-12-02T16:58:03.341Z",
+  "timestamp": "2026-12-02T17:11:44.795Z",
   "live": [
     {
       "username": "Maya",
-      "title": "📦!ALVEUS PO BOX STREAM💚 !wl @alveussanctuary",
+      "title": "📦!ALVEUS PO BOX STREAM💚 !wl @alveussanctuary @ARRI !qna",
       "game": "Just Chatting",
       "started_at": "2026-12-02T16:26:50Z"
     },
@@ -20,22 +20,16 @@
       "started_at": "2026-12-02T16:36:48Z"
     },
     {
-      "username": "DrawCuriosity",
-      "title": "💜 Dressmaker! - EVER HAD A SLEEPOVER WITH A GIRAFFE??✨🐏!tier2 !tier3",
-      "game": "Dressmaker (2026)",
-      "started_at": "2026-12-02T08:50:36Z"
+      "username": "AdamLearnsLive",
+      "title": "New sub-game: a collectible card game (day 144)",
+      "game": "Software and Game Development",
+      "started_at": "2026-12-02T16:30:30Z"
     },
     {
       "username": "Zachap",
       "title": "people need socialism, prove me wrong",
       "game": "Just Chatting",
       "started_at": "2026-12-02T10:03:32Z"
-    },
-    {
-      "username": "AdamLearnsLive",
-      "title": "New sub-game: a collectible card game (day 144)",
-      "game": "Software and Game Development",
-      "started_at": "2026-12-02T16:30:30Z"
     }
   ]
 }
