@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-02T00:11:40.935Z",
+  "timestamp": "2026-12-02T00:48:05.399Z",
   "live": [
     {
       "username": "Maya",
       "title": "ALVEUS CHARITY INVITATIONAL !badges💜🤍💛 !PlanetZoo2 #ad",
-      "game": "Just Chatting",
+      "game": "Planet Zoo 2",
       "started_at": "2026-12-01T23:00:55Z"
     },
     {
@@ -44,6 +44,12 @@
       "started_at": "2026-12-01T21:47:46Z"
     },
     {
+      "username": "SharkG33k",
+      "title": "Ask me about sharks🦈| Interruptions welcome! | !GWS",
+      "game": "Grand Theft Auto VI",
+      "started_at": "2026-12-02T00:11:10Z"
+    },
+    {
       "username": "SydHeresy",
       "title": "Working And Fixing Synthesizers - Electronics - Q&A",
       "game": "Science & Technology",
@@ -60,12 +66,6 @@
       "title": "Looking deeper into the Sanctum? Days 061-??; Night 27, Blue Prince - 20261201",
       "game": "Blue Prince",
       "started_at": "2026-12-01T23:32:06Z"
-    },
-    {
-      "username": "SharkG33k",
-      "title": "Ask me about sharks🦈| Interruptions welcome! | !GWS",
-      "game": "Grand Theft Auto VI",
-      "started_at": "2026-12-02T00:11:10Z"
     }
   ]
 }
