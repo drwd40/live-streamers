@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-02T01:48:50.276Z",
+  "timestamp": "2026-12-02T01:59:01.970Z",
   "live": [
     {
       "username": "Maya",
@@ -20,16 +20,16 @@
       "started_at": "2026-12-01T17:39:14Z"
     },
     {
-      "username": "imreallyimportant",
-      "title": "🔥 CHUCK SCHUMER ELECTED MAJORITY LEADER 38-12 | SEND ME ALL THE LEFTIST COPE 🥰",
-      "game": "Just Chatting",
-      "started_at": "2026-12-01T22:50:05Z"
-    },
-    {
       "username": "Paleontologizing",
       "title": "Why is it important to understand evolution? 🦖🦴🧬  Let's talk about natural history and science education (w/ paleontologist Danny Anduza)",
       "game": "Science & Technology",
       "started_at": "2026-12-01T21:12:16Z"
+    },
+    {
+      "username": "imreallyimportant",
+      "title": "🔥 CHUCK SCHUMER ELECTED MAJORITY LEADER 38-12 | SEND ME ALL THE LEFTIST COPE 🥰",
+      "game": "Just Chatting",
+      "started_at": "2026-12-01T22:50:05Z"
     },
     {
       "username": "shnaff",
@@ -66,6 +66,12 @@
       "title": "Looking deeper into the Sanctum? Days 061-??; Night 27, Blue Prince - 20261201",
       "game": "Blue Prince",
       "started_at": "2026-12-01T23:32:06Z"
+    },
+    {
+      "username": "Nerduino",
+      "title": "Tuesday night space and science chat! 🚀 PhD Astronomer and former NASA guy chat science 🛰️🚀🔭",
+      "game": "Science & Technology",
+      "started_at": "2026-12-02T01:58:01Z"
     }
   ]
 }
