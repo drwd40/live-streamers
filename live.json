@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-01T23:55:58.073Z",
+  "timestamp": "2026-12-02T00:11:40.935Z",
   "live": [
     {
       "username": "Maya",
@@ -32,16 +32,16 @@
       "started_at": "2026-12-01T22:50:05Z"
     },
     {
-      "username": "GeoJim2006",
-      "title": "Topographic Maps & Geology - Final Lab Exam Review 🏔️🪨🔬 !discord !nova !tkf",
-      "game": "Science & Technology",
-      "started_at": "2026-12-01T21:47:46Z"
-    },
-    {
       "username": "shnaff",
       "title": "Chill guitar, piano, and singing in !stereo🎧",
       "game": "Music",
       "started_at": "2026-12-01T23:03:24Z"
+    },
+    {
+      "username": "GeoJim2006",
+      "title": "Topographic Maps & Geology - Final Lab Exam Review 🏔️🪨🔬 !discord !nova !tkf",
+      "game": "Science & Technology",
+      "started_at": "2026-12-01T21:47:46Z"
     },
     {
       "username": "SydHeresy",
@@ -60,6 +60,12 @@
       "title": "Looking deeper into the Sanctum? Days 061-??; Night 27, Blue Prince - 20261201",
       "game": "Blue Prince",
       "started_at": "2026-12-01T23:32:06Z"
+    },
+    {
+      "username": "SharkG33k",
+      "title": "Ask me about sharks🦈| Interruptions welcome! | !GWS",
+      "game": "Grand Theft Auto VI",
+      "started_at": "2026-12-02T00:11:10Z"
     }
   ]
 }
