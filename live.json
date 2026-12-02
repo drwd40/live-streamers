@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-02T20:58:24.983Z",
+  "timestamp": "2026-12-02T21:14:09.049Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -20,6 +20,18 @@
       "started_at": "2026-12-02T20:04:40Z"
     },
     {
+      "username": "AdamLearnsLive",
+      "title": "Collectible card game satirizing Pokémon (day 144½)",
+      "game": "Software and Game Development",
+      "started_at": "2026-12-02T20:56:21Z"
+    },
+    {
+      "username": "Paleontologizing",
+      "title": "🧬🔬 Evolution is the foundational discovery in biology 🦴🦕 So let's talk about it! (w/ paleontologist Danny Anduza)",
+      "game": "Science & Technology",
+      "started_at": "2026-12-02T21:06:40Z"
+    },
+    {
       "username": "Stephen_Wolfram",
       "title": "History of Science and Technology Q&A (December 2, 2026)",
       "game": "Science & Technology",
@@ -30,12 +42,6 @@
       "title": "LinAlg exam time [!fish🎣|!commands💻]",
       "game": "Math",
       "started_at": "2026-12-02T19:13:25Z"
-    },
-    {
-      "username": "AdamLearnsLive",
-      "title": "Collectible card game satirizing Pokémon (day 144½)",
-      "game": "Software and Game Development",
-      "started_at": "2026-12-02T20:56:21Z"
     }
   ]
 }
