@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-02T02:22:48.578Z",
+  "timestamp": "2026-12-02T02:38:40.672Z",
   "live": [
     {
       "username": "Maya",
@@ -44,16 +44,16 @@
       "started_at": "2026-12-02T00:11:10Z"
     },
     {
-      "username": "SydHeresy",
-      "title": "Working And Fixing Synthesizers - Electronics - Q&A",
-      "game": "Science & Technology",
-      "started_at": "2026-12-01T20:00:16Z"
-    },
-    {
       "username": "Nerduino",
       "title": "Tuesday night space and science chat! 🚀 PhD Astronomer and former NASA guy chat science 🛰️🚀🔭",
       "game": "Science & Technology",
       "started_at": "2026-12-02T01:58:01Z"
+    },
+    {
+      "username": "SydHeresy",
+      "title": "Working And Fixing Synthesizers - Electronics - Q&A",
+      "game": "Science & Technology",
+      "started_at": "2026-12-01T20:00:16Z"
     },
     {
       "username": "MelissaInDeNile",
@@ -72,6 +72,12 @@
       "title": "Math & Physics Homework Help | Live Office Hours",
       "game": "Just Chatting",
       "started_at": "2026-12-02T02:02:03Z"
+    },
+    {
+      "username": "walkingsticklibrary",
+      "title": "K-12 Tuesday: Who was pvt. Eddie Slovik, What are the Brooklyn Nets Prospects, and should Nvidia be broken up?",
+      "game": "Science & Technology",
+      "started_at": "2026-12-02T02:31:13Z"
     }
   ]
 }
