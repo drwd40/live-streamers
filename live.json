@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-02T16:52:31.713Z",
+  "timestamp": "2026-12-02T16:58:03.341Z",
   "live": [
     {
       "username": "Maya",
@@ -14,16 +14,16 @@
       "started_at": "2026-11-30T19:12:02Z"
     },
     {
-      "username": "DrawCuriosity",
-      "title": "💜 Dressmaker! - EVER HAD A SLEEPOVER WITH A GIRAFFE??✨🐏!tier2 !tier3",
-      "game": "Dressmaker (2026)",
-      "started_at": "2026-12-02T08:50:36Z"
-    },
-    {
       "username": "EJ_SA",
       "title": "SPACE NERD PLAYS GTA VI! (PART 14) 12/1/26",
       "game": "Grand Theft Auto VI",
       "started_at": "2026-12-02T16:36:48Z"
+    },
+    {
+      "username": "DrawCuriosity",
+      "title": "💜 Dressmaker! - EVER HAD A SLEEPOVER WITH A GIRAFFE??✨🐏!tier2 !tier3",
+      "game": "Dressmaker (2026)",
+      "started_at": "2026-12-02T08:50:36Z"
     },
     {
       "username": "Zachap",
