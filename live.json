@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-02T09:59:15.725Z",
+  "timestamp": "2026-12-02T10:15:59.772Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -9,9 +9,15 @@
     },
     {
       "username": "DrawCuriosity",
-      "title": "💜 EVER HAD A SLEEPOVER WITH A GIRAFFE?? trying and testing many different games and demos!! ✨🐏!tier2 !tier3",
-      "game": "Just Chatting",
+      "title": "💜 SUBNAUTICA - EVER HAD A SLEEPOVER WITH A GIRAFFE?? trying and testing many different games and demos!! ✨🐏!tier2 !tier3",
+      "game": "Subnautica",
       "started_at": "2026-12-02T08:50:36Z"
+    },
+    {
+      "username": "Zachap",
+      "title": "people need socialism, prove me wrong",
+      "game": "Just Chatting",
+      "started_at": "2026-12-02T10:03:32Z"
     }
   ]
 }
