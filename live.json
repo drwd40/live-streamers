@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-03T00:41:50.291Z",
+  "timestamp": "2026-12-03T01:08:57.580Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -30,6 +30,18 @@
       "title": "Further Line Integrals; Cracking the GRE Math Subject Test, Night 052 - 20261202",
       "game": "Math",
       "started_at": "2026-12-02T22:02:51Z"
+    },
+    {
+      "username": "Ask_a_Scientist_Gaming",
+      "title": "Dr. Jesse James- Legal History, and Donkey Kong.",
+      "game": "Science & Technology",
+      "started_at": "2026-12-03T00:56:29Z"
+    },
+    {
+      "username": "nogre0",
+      "title": "braind fog",
+      "game": "Just Chatting",
+      "started_at": "2026-12-03T01:00:23Z"
     }
   ]
 }
