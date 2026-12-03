@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-03T20:50:57.636Z",
+  "timestamp": "2026-12-03T20:56:34.576Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -38,16 +38,16 @@
       "started_at": "2026-12-03T19:29:51Z"
     },
     {
-      "username": "eToThe2iPi",
-      "title": "Advent of Code: Days 2-3 + 3D Game Math + MOAR? [Stream Quality Test #2]",
-      "game": "Software and Game Development",
-      "started_at": "2026-12-03T20:49:36Z"
-    },
-    {
       "username": "DrAlexanderClarke",
       "title": "What if Admiral Yamamoto recognised Guadalcanal as an attrition trap & goes for a battle?",
       "game": "Just Chatting",
       "started_at": "2026-12-03T19:59:47Z"
+    },
+    {
+      "username": "eToThe2iPi",
+      "title": "Advent of Code: Days 2-3 + 3D Game Math + MOAR? [Stream Quality Test #2]",
+      "game": "Software and Game Development",
+      "started_at": "2026-12-03T20:49:36Z"
     }
   ]
 }
