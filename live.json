@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-03T18:49:56.229Z",
+  "timestamp": "2026-12-03T18:57:25.865Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -30,12 +30,6 @@
       "title": "Hacking my multimeter with SCPI and an arduino?",
       "game": "Science & Technology",
       "started_at": "2026-12-03T17:16:46Z"
-    },
-    {
-      "username": "Stephen_Wolfram",
-      "title": "Live CEOing Ep 1024: Design Review of Document Import",
-      "game": "Science & Technology",
-      "started_at": "2026-12-03T18:16:07Z"
     }
   ]
 }
