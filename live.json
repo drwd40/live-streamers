@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-03T22:15:36.498Z",
+  "timestamp": "2026-12-03T22:27:28.315Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -38,16 +38,16 @@
       "started_at": "2026-12-03T19:29:51Z"
     },
     {
-      "username": "DrAlexanderClarke",
-      "title": "What if Admiral Yamamoto recognised Guadalcanal as an attrition trap & goes for a battle?",
-      "game": "Just Chatting",
-      "started_at": "2026-12-03T19:59:47Z"
-    },
-    {
       "username": "DrMick",
       "title": "Mental Health Chat + Painting 40k",
       "game": "Miniatures & Models",
       "started_at": "2026-12-03T22:11:46Z"
+    },
+    {
+      "username": "DrAlexanderClarke",
+      "title": "What if Admiral Yamamoto recognised Guadalcanal as an attrition trap & goes for a battle?",
+      "game": "Just Chatting",
+      "started_at": "2026-12-03T19:59:47Z"
     },
     {
       "username": "DonFactorial",
