@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-03T21:06:24.035Z",
+  "timestamp": "2026-12-03T21:17:22.878Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -20,6 +20,12 @@
       "started_at": "2026-12-03T18:06:58Z"
     },
     {
+      "username": "Paleontologizing",
+      "title": "🦖 The importance of teaching evolution + Thursday BIRDSday & new discoveries from Badlands Dinosaur Museum (w/ paleontologist Danny Anduza)",
+      "game": "Science & Technology",
+      "started_at": "2026-12-03T21:00:20Z"
+    },
+    {
       "username": "Zachap",
       "title": "anti-intellectualism maintains capitalism",
       "game": "Just Chatting",
@@ -30,12 +36,6 @@
       "title": "Hacking my multimeter with SCPI and an arduino?",
       "game": "Science & Technology",
       "started_at": "2026-12-03T17:16:46Z"
-    },
-    {
-      "username": "Paleontologizing",
-      "title": "🦖 The importance of teaching evolution + Thursday BIRDSday & new discoveries from Badlands Dinosaur Museum (w/ paleontologist Danny Anduza)",
-      "game": "Science & Technology",
-      "started_at": "2026-12-03T21:00:20Z"
     },
     {
       "username": "SydHeresy",
@@ -53,7 +53,7 @@
       "username": "eToThe2iPi",
       "title": "Advent of Code: Days 2-3 + 3D Game Math + MOAR? [Stream Quality Test #2]",
       "game": "Software and Game Development",
-      "started_at": "2026-12-03T21:03:12Z"
+      "started_at": "2026-12-03T21:08:02Z"
     }
   ]
 }
