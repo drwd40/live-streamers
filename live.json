@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-03T22:56:04.056Z",
+  "timestamp": "2026-12-03T23:04:48.800Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -26,6 +26,12 @@
       "started_at": "2026-12-03T18:06:58Z"
     },
     {
+      "username": "imreallyimportant",
+      "title": "NVIDIA CEO JENSEN HUANG TESTIFIES IN THE SENATE | NO BLUE WAVE TONIGHT",
+      "game": "Just Chatting",
+      "started_at": "2026-12-03T22:49:59Z"
+    },
+    {
       "username": "Zachap",
       "title": "anti-intellectualism maintains capitalism",
       "game": "Just Chatting",
@@ -42,12 +48,6 @@
       "title": "Every Day I'm Solderin' - Electronics - Synthesizer - Q&A - Goofin'",
       "game": "Science & Technology",
       "started_at": "2026-12-03T19:29:51Z"
-    },
-    {
-      "username": "imreallyimportant",
-      "title": "NVIDIA CEO JENSEN HUANG TESTIFIES IN THE SENATE | NO BLUE WAVE TONIGHT",
-      "game": "Just Chatting",
-      "started_at": "2026-12-03T22:49:59Z"
     },
     {
       "username": "DrAlexanderClarke",
@@ -72,6 +72,12 @@
       "title": "Let's try to finish this ... soon... Constellations! Loops 39-40; Night 07, Rivage - 20261203",
       "game": "Rivage",
       "started_at": "2026-12-03T21:45:58Z"
+    },
+    {
+      "username": "shnaff",
+      "title": "Chill guitar, piano, and singing in !stereo🎧",
+      "game": "Music",
+      "started_at": "2026-12-03T23:01:12Z"
     }
   ]
 }
