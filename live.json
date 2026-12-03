@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-03T19:57:39.549Z",
+  "timestamp": "2026-12-03T20:10:45.415Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -32,16 +32,22 @@
       "started_at": "2026-12-03T17:16:46Z"
     },
     {
+      "username": "SydHeresy",
+      "title": "Every Day I'm Solderin' - Electronics - Synthesizer - Q&A - Goofin'",
+      "game": "Science & Technology",
+      "started_at": "2026-12-03T19:29:51Z"
+    },
+    {
       "username": "eToThe2iPi",
       "title": "Advent of Code: Days 2-3 + 3D Game Math + MOAR? [Stream Quality Test #2]",
       "game": "Software and Game Development",
       "started_at": "2026-12-03T19:31:25Z"
     },
     {
-      "username": "SydHeresy",
-      "title": "Every Day I'm Solderin' - Electronics - Synthesizer - Q&A - Goofin'",
-      "game": "Science & Technology",
-      "started_at": "2026-12-03T19:29:51Z"
+      "username": "DrAlexanderClarke",
+      "title": "What if Admiral Yamamoto recognised Guadalcanal as an attrition trap & goes for a battle?",
+      "game": "Just Chatting",
+      "started_at": "2026-12-03T19:59:47Z"
     }
   ]
 }
