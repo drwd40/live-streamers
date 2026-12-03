@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-03T22:50:18.023Z",
+  "timestamp": "2026-12-03T22:56:04.056Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -44,16 +44,16 @@
       "started_at": "2026-12-03T19:29:51Z"
     },
     {
+      "username": "imreallyimportant",
+      "title": "NVIDIA CEO JENSEN HUANG TESTIFIES IN THE SENATE | NO BLUE WAVE TONIGHT",
+      "game": "Just Chatting",
+      "started_at": "2026-12-03T22:49:59Z"
+    },
+    {
       "username": "DrAlexanderClarke",
       "title": "What if Admiral Yamamoto recognised Guadalcanal as an attrition trap & goes for a battle?",
       "game": "Just Chatting",
       "started_at": "2026-12-03T19:59:47Z"
-    },
-    {
-      "username": "DonFactorial",
-      "title": "Still waiting for my cheeseburger [day 5]",
-      "game": "The Message From Deep Space",
-      "started_at": "2026-12-03T21:41:17Z"
     },
     {
       "username": "SETIInstitute",
@@ -62,16 +62,16 @@
       "started_at": "2026-12-03T22:30:16Z"
     },
     {
+      "username": "DonFactorial",
+      "title": "Still waiting for my cheeseburger [day 5]",
+      "game": "The Message From Deep Space",
+      "started_at": "2026-12-03T21:41:17Z"
+    },
+    {
       "username": "nSimplexPachinko",
       "title": "Let's try to finish this ... soon... Constellations! Loops 39-40; Night 07, Rivage - 20261203",
       "game": "Rivage",
       "started_at": "2026-12-03T21:45:58Z"
-    },
-    {
-      "username": "imreallyimportant",
-      "title": "NVIDIA CEO JENSEN HUANG TESTIFIES IN THE SENATE | NO BLUE WAVE TONIGHT",
-      "game": "Just Chatting",
-      "started_at": "2026-12-03T22:49:59Z"
     }
   ]
 }
