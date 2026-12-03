@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-03T19:39:53.659Z",
+  "timestamp": "2026-12-03T19:45:48.649Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -20,16 +20,16 @@
       "started_at": "2026-12-03T18:06:58Z"
     },
     {
-      "username": "oh_bother",
-      "title": "Hacking my multimeter with SCPI and an arduino?",
-      "game": "Science & Technology",
-      "started_at": "2026-12-03T17:16:46Z"
-    },
-    {
       "username": "Zachap",
       "title": "anti-intellectualism maintains capitalism",
       "game": "Just Chatting",
       "started_at": "2026-12-03T10:02:43Z"
+    },
+    {
+      "username": "oh_bother",
+      "title": "Hacking my multimeter with SCPI and an arduino?",
+      "game": "Science & Technology",
+      "started_at": "2026-12-03T17:16:46Z"
     },
     {
       "username": "SydHeresy",
