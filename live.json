@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-03T14:44:09.863Z",
+  "timestamp": "2026-12-03T14:53:01.119Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -12,6 +12,12 @@
       "title": "anti-intellectualism maintains capitalism",
       "game": "Just Chatting",
       "started_at": "2026-12-03T10:02:43Z"
+    },
+    {
+      "username": "csharpfritz",
+      "title": "Tech News, XBox CLI, and Translating Blazor Applications",
+      "game": "Software and Game Development",
+      "started_at": "2026-12-03T14:46:45Z"
     }
   ]
 }
