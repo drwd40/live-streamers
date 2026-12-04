@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-04T19:58:10.719Z",
+  "timestamp": "2026-12-04T20:10:46.691Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -32,10 +32,10 @@
       "started_at": "2026-12-04T17:35:58Z"
     },
     {
-      "username": "CosmoQuestX",
-      "title": "After Hours",
-      "game": "Science & Technology",
-      "started_at": "2026-12-04T19:02:48Z"
+      "username": "csharpfritz",
+      "title": "Translating Blazor Apps with Telerik and Gunnar",
+      "game": "Software and Game Development",
+      "started_at": "2026-12-04T20:04:41Z"
     }
   ]
 }
