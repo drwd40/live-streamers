@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-04T02:44:32.938Z",
+  "timestamp": "2026-12-04T02:50:14.039Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -38,16 +38,16 @@
       "started_at": "2026-12-03T19:29:51Z"
     },
     {
-      "username": "CosmoQuestX",
-      "title": "NINJA STREAM - Astronomy Cast LIVE",
-      "game": "Science & Technology",
-      "started_at": "2026-12-04T01:57:34Z"
-    },
-    {
       "username": "SharkG33k",
       "title": "MUSIC?! | Ask me anything about sharks🦈| Interruptions welcome! | !GWS",
       "game": "Grand Theft Auto VI",
       "started_at": "2026-12-04T01:07:02Z"
+    },
+    {
+      "username": "CosmoQuestX",
+      "title": "NINJA STREAM - Astronomy Cast LIVE",
+      "game": "Science & Technology",
+      "started_at": "2026-12-04T01:57:34Z"
     },
     {
       "username": "MelissaInDeNile",
