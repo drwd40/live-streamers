@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-04T00:53:59.789Z",
+  "timestamp": "2026-12-04T01:23:19.483Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -14,16 +14,16 @@
       "started_at": "2026-12-03T17:24:30Z"
     },
     {
-      "username": "Paleontologizing",
-      "title": "🦖 The importance of teaching evolution + Thursday BIRDSday & new discoveries from Badlands Dinosaur Museum (w/ paleontologist Danny Anduza)",
-      "game": "Science & Technology",
-      "started_at": "2026-12-03T21:00:20Z"
-    },
-    {
       "username": "imreallyimportant",
       "title": "NVIDIA CEO JENSEN HUANG TESTIFIES IN THE SENATE | NO BLUE WAVE TONIGHT",
       "game": "Just Chatting",
       "started_at": "2026-12-03T22:49:59Z"
+    },
+    {
+      "username": "Paleontologizing",
+      "title": "🦖 The importance of teaching evolution + Thursday BIRDSday & new discoveries from Badlands Dinosaur Museum (w/ paleontologist Danny Anduza)",
+      "game": "Science & Technology",
+      "started_at": "2026-12-03T21:00:20Z"
     },
     {
       "username": "SciAnts_Streams",
@@ -48,6 +48,12 @@
       "title": "Every Day I'm Solderin' - Electronics - Synthesizer - Q&A - Goofin'",
       "game": "Science & Technology",
       "started_at": "2026-12-03T19:29:51Z"
+    },
+    {
+      "username": "SharkG33k",
+      "title": "MUSIC?! | Ask me anything about sharks🦈| Interruptions welcome! | !GWS",
+      "game": "Music",
+      "started_at": "2026-12-04T01:07:02Z"
     },
     {
       "username": "MelissaInDeNile",
