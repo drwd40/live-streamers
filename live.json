@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-04T20:48:51.441Z",
+  "timestamp": "2026-12-04T20:54:24.449Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -32,16 +32,16 @@
       "started_at": "2026-12-04T20:04:41Z"
     },
     {
-      "username": "Stephen_Wolfram",
-      "title": "Science & Technology Q&A for Kids (and others) [Part 170]",
-      "game": "Science & Technology",
-      "started_at": "2026-12-04T20:47:36Z"
-    },
-    {
       "username": "AdamLearnsLive",
       "title": "Crumpled cards? No problem—just iron them! (day 146½)",
       "game": "Software and Game Development",
       "started_at": "2026-12-04T20:48:07Z"
+    },
+    {
+      "username": "Stephen_Wolfram",
+      "title": "Science & Technology Q&A for Kids (and others) [Part 170]",
+      "game": "Science & Technology",
+      "started_at": "2026-12-04T20:47:36Z"
     }
   ]
 }
