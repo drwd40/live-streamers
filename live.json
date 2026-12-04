@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-04T22:59:49.195Z",
+  "timestamp": "2026-12-04T23:11:00.462Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -14,6 +14,12 @@
       "started_at": "2026-12-04T18:41:38Z"
     },
     {
+      "username": "JapanesePrintmaking",
+      "title": "Making Japanese woodblock prints ... live while you watch ...",
+      "game": "Makers & Crafting",
+      "started_at": "2026-12-04T22:59:51Z"
+    },
+    {
       "username": "AdamLearnsLive",
       "title": "Crumpled cards? No problem—just iron them! (day 146½)",
       "game": "Software and Game Development",
@@ -26,9 +32,15 @@
       "started_at": "2026-12-04T10:00:06Z"
     },
     {
+      "username": "shnaff",
+      "title": "Chill guitar, piano, and singing in !stereo🎧",
+      "game": "Music",
+      "started_at": "2026-12-04T23:01:33Z"
+    },
+    {
       "username": "jacksfacts",
       "title": "Playing som Sobosuba then, Zefrank vids, then horsey game if there's time",
-      "game": "Sobosuba",
+      "game": "Science & Technology",
       "started_at": "2026-12-04T22:20:23Z"
     }
   ]
