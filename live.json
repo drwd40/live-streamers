@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-04T02:50:14.039Z",
+  "timestamp": "2026-12-04T02:55:49.745Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -32,16 +32,16 @@
       "started_at": "2026-12-03T18:06:58Z"
     },
     {
-      "username": "SydHeresy",
-      "title": "Every Day I'm Solderin' - Electronics - Synthesizer - Q&A - Goofin'",
-      "game": "Science & Technology",
-      "started_at": "2026-12-03T19:29:51Z"
-    },
-    {
       "username": "SharkG33k",
       "title": "MUSIC?! | Ask me anything about sharks🦈| Interruptions welcome! | !GWS",
       "game": "Grand Theft Auto VI",
       "started_at": "2026-12-04T01:07:02Z"
+    },
+    {
+      "username": "SydHeresy",
+      "title": "Every Day I'm Solderin' - Electronics - Synthesizer - Q&A - Goofin'",
+      "game": "Science & Technology",
+      "started_at": "2026-12-03T19:29:51Z"
     },
     {
       "username": "CosmoQuestX",
@@ -56,16 +56,16 @@
       "started_at": "2026-12-03T23:51:03Z"
     },
     {
-      "username": "DonFactorial",
-      "title": "Still waiting for my cheeseburger [day 5]",
-      "game": "The Message From Deep Space",
-      "started_at": "2026-12-03T21:41:17Z"
-    },
-    {
       "username": "ActualEducation",
       "title": "Math & Physics Homework Help | Live Office Hours",
       "game": "Just Chatting",
       "started_at": "2026-12-04T02:07:43Z"
+    },
+    {
+      "username": "DonFactorial",
+      "title": "Still waiting for my cheeseburger [day 5]",
+      "game": "The Message From Deep Space",
+      "started_at": "2026-12-03T21:41:17Z"
     },
     {
       "username": "walkingsticklibrary",
