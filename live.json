@@ -1,11 +1,17 @@
 {
-  "timestamp": "2026-12-04T17:16:23.103Z",
+  "timestamp": "2026-12-04T17:23:14.393Z",
   "live": [
     {
       "username": "AlveusSanctuary",
-      "title": "Chandler Power Hour | !alveus !institute !pixel !schedule !video",
-      "game": "Just Chatting",
+      "title": "Animal Ambassador 24/7 Live Cams | !alveus !institute !pixel !schedule !video",
+      "game": "Animals, Aquariums, and Zoos",
       "started_at": "2026-12-02T19:12:05Z"
+    },
+    {
+      "username": "ipaintbirbs",
+      "title": "testing the papercraft birbs -> fundraiser for Starlight Children's Foundation!!!",
+      "game": "Art",
+      "started_at": "2026-12-04T17:15:03Z"
     },
     {
       "username": "Zachap",
@@ -24,12 +30,6 @@
       "title": "SHARKS! | Charity Raid Train! | Many Hands, One Voice",
       "game": "Animals, Aquariums, and Zoos",
       "started_at": "2026-12-04T16:47:11Z"
-    },
-    {
-      "username": "ipaintbirbs",
-      "title": "testing the papercraft birbs -> fundraiser for Starlight Children's Foundation!!!",
-      "game": "Art",
-      "started_at": "2026-12-04T17:15:03Z"
     }
   ]
 }
