@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-04T03:17:36.184Z",
+  "timestamp": "2026-12-04T03:27:38.948Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -26,16 +26,16 @@
       "started_at": "2026-12-03T18:06:58Z"
     },
     {
-      "username": "SydHeresy",
-      "title": "Every Day I'm Solderin' - Electronics - Synthesizer - Q&A - Goofin'",
-      "game": "Science & Technology",
-      "started_at": "2026-12-03T19:29:51Z"
-    },
-    {
       "username": "SharkG33k",
       "title": "MUSIC?! | Ask me anything about sharks🦈| Interruptions welcome! | !GWS",
       "game": "Grand Theft Auto VI",
       "started_at": "2026-12-04T01:07:02Z"
+    },
+    {
+      "username": "SydHeresy",
+      "title": "Every Day I'm Solderin' - Electronics - Synthesizer - Q&A - Goofin'",
+      "game": "Science & Technology",
+      "started_at": "2026-12-03T19:29:51Z"
     },
     {
       "username": "MelissaInDeNile",
