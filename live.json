@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-05T16:58:46.626Z",
+  "timestamp": "2026-12-05T17:09:18.815Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -24,6 +24,12 @@
       "title": "under capitalism it's totalitarian",
       "game": "Just Chatting",
       "started_at": "2026-12-05T10:03:15Z"
+    },
+    {
+      "username": "eToThe2iPi",
+      "title": "Math/Ed Q&A + Complex Variables/Analysis?",
+      "game": "Math",
+      "started_at": "2026-12-05T16:59:13Z"
     }
   ]
 }
