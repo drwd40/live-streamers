@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-05T19:41:32.559Z",
+  "timestamp": "2026-12-05T19:47:13.290Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -30,6 +30,12 @@
       "title": "Math/Ed Chat + Q&A + Complex Variables/Analysis?",
       "game": "Math",
       "started_at": "2026-12-05T16:59:13Z"
+    },
+    {
+      "username": "SydHeresy",
+      "title": "Buildin' Synthesizers And Soldering  - Electronics - Q&A - Goofin'",
+      "game": "Science & Technology",
+      "started_at": "2026-12-05T19:45:06Z"
     }
   ]
 }
