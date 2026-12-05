@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-05T02:43:07.973Z",
+  "timestamp": "2026-12-05T02:48:44.957Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -14,16 +14,16 @@
       "started_at": "2026-12-05T02:21:17Z"
     },
     {
-      "username": "AstroCanuck",
-      "title": "Week's End Catch-up: Space News & Curiosity Box Unboxing | !giveaway Dec 13th | Plus Program Success! 3/3 Completed | !drop !tkf",
-      "game": "Science & Technology",
-      "started_at": "2026-12-05T01:00:11Z"
-    },
-    {
       "username": "SciAnts_Streams",
       "title": "SciAnts News | New species, plant winters, iguana proteins, sleeping dragons, and more! | Partner+ 49/300 | !ppp !yt !pod !wad",
       "game": "Science & Technology",
       "started_at": "2026-12-05T02:10:08Z"
+    },
+    {
+      "username": "AstroCanuck",
+      "title": "Week's End Catch-up: Space News & Curiosity Box Unboxing | !giveaway Dec 13th | Plus Program Success! 3/3 Completed | !drop !tkf",
+      "game": "Science & Technology",
+      "started_at": "2026-12-05T01:00:11Z"
     }
   ]
 }
