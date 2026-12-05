@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-05T19:52:55.286Z",
+  "timestamp": "2026-12-05T19:58:33.629Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -36,6 +36,12 @@
       "title": "Buildin' Synthesizers And Soldering  - Electronics - Q&A - Goofin'",
       "game": "Science & Technology",
       "started_at": "2026-12-05T19:45:06Z"
+    },
+    {
+      "username": "DonFactorial",
+      "title": "Talking about vector fields and line integrals with @winklebott",
+      "game": "Math",
+      "started_at": "2026-12-05T19:53:07Z"
     }
   ]
 }
