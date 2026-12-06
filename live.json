@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-06T22:47:42.937Z",
+  "timestamp": "2026-12-06T22:53:19.900Z",
   "live": [
     {
       "username": "Maya",
@@ -42,6 +42,12 @@
       "title": "Bruships 268: Naval History Questions Answered Live",
       "game": "Just Chatting",
       "started_at": "2026-12-06T19:31:17Z"
+    },
+    {
+      "username": "imreallyimportant",
+      "title": "SUNDAY SHOWS",
+      "game": "Just Chatting",
+      "started_at": "2026-12-06T22:49:53Z"
     }
   ]
 }
