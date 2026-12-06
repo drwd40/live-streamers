@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-06T15:22:52.301Z",
+  "timestamp": "2026-12-06T15:28:26.175Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -30,6 +30,12 @@
       "title": "Before we game... I need help... Christmas Present Help!",
       "game": "Timberborn",
       "started_at": "2026-12-06T13:12:18Z"
+    },
+    {
+      "username": "sciencestreams",
+      "title": "Squid Brains | Tardigrade Survival | Wallabies as Food | Instantons | Science News! | - Microscopy!",
+      "game": "Just Chatting",
+      "started_at": "2026-12-06T15:26:41Z"
     }
   ]
 }
