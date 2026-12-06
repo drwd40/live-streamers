@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-06T17:34:36.986Z",
+  "timestamp": "2026-12-06T17:40:09.377Z",
   "live": [
     {
       "username": "Maya",
@@ -42,6 +42,12 @@
       "title": "foglosophy",
       "game": "Just Chatting",
       "started_at": "2026-12-06T16:31:19Z"
+    },
+    {
+      "username": "SharkG33k",
+      "title": "Bonus Game Stream! |  !GWS",
+      "game": "World of Warcraft",
+      "started_at": "2026-12-06T17:36:16Z"
     }
   ]
 }
