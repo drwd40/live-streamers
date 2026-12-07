@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-07T19:49:22.918Z",
+  "timestamp": "2026-12-07T19:55:03.712Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -30,6 +30,12 @@
       "title": "Scuba diving... in WoW? |  !GWS",
       "game": "World of Warcraft",
       "started_at": "2026-12-07T19:39:19Z"
+    },
+    {
+      "username": "Nerduino",
+      "title": "Mincecraft to the Moon!!🚀 PhD Astronomer and former NASA guy mining up!🛰️🚀🔭",
+      "game": "Minecraft",
+      "started_at": "2026-12-07T19:54:49Z"
     }
   ]
 }
