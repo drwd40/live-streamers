@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-07T01:08:09.141Z",
+  "timestamp": "2026-12-07T01:18:15.459Z",
   "live": [
     {
       "username": "Maya",
@@ -42,12 +42,6 @@
       "title": "Bonus Game Stream! |  !GWS",
       "game": "World of Warcraft",
       "started_at": "2026-12-06T17:36:16Z"
-    },
-    {
-      "username": "DrAlexanderClarke",
-      "title": "Bruships 268: Naval History Questions Answered Live",
-      "game": "World of Warships",
-      "started_at": "2026-12-06T19:31:17Z"
     }
   ]
 }
