@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-07T21:10:31.484Z",
+  "timestamp": "2026-12-07T21:16:10.551Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -8,16 +8,16 @@
       "started_at": "2026-12-06T14:19:31Z"
     },
     {
-      "username": "ipaintbirbs",
-      "title": "a show and tell stream while we save the !planet",
-      "game": "Just Chatting",
-      "started_at": "2026-12-07T17:04:31Z"
-    },
-    {
       "username": "Moohoodles",
       "title": "🪐 First images from Roman Space Telescope!! ✨ Astrobiology & Space News!",
       "game": "Science & Technology",
       "started_at": "2026-12-07T20:11:48Z"
+    },
+    {
+      "username": "ipaintbirbs",
+      "title": "a show and tell stream while we save the !planet",
+      "game": "Just Chatting",
+      "started_at": "2026-12-07T17:04:31Z"
     },
     {
       "username": "ArchitectureTV",
@@ -44,16 +44,16 @@
       "started_at": "2026-12-07T10:03:19Z"
     },
     {
-      "username": "SharkG33k",
-      "title": "Finishing Midnight Campaign |  !GWS",
-      "game": "World of Warcraft",
-      "started_at": "2026-12-07T19:39:19Z"
-    },
-    {
       "username": "Paleontologizing",
       "title": "🆕🦖 NEW TYRANNOSAUR 🦖🆕 plus other fossil news & natural history discussion (w/ paleontologist Danny Anduza)",
       "game": "Science & Technology",
       "started_at": "2026-12-07T21:07:35Z"
+    },
+    {
+      "username": "SharkG33k",
+      "title": "Finishing Midnight Campaign |  !GWS",
+      "game": "World of Warcraft",
+      "started_at": "2026-12-07T19:39:19Z"
     },
     {
       "username": "nSimplexPachinko",
