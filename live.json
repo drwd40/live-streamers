@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-07T20:23:59.715Z",
+  "timestamp": "2026-12-07T20:29:32.395Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -42,6 +42,12 @@
       "title": "Scuba diving... in WoW? |  !GWS",
       "game": "World of Warcraft",
       "started_at": "2026-12-07T19:39:19Z"
+    },
+    {
+      "username": "AdamLearnsLive",
+      "title": "Cards cards cards cards cards (!today) (day 147½)",
+      "game": "Software and Game Development",
+      "started_at": "2026-12-07T20:26:40Z"
     }
   ]
 }
