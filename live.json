@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-07T01:32:34.325Z",
+  "timestamp": "2026-12-07T01:41:07.289Z",
   "live": [
     {
       "username": "Maya",
@@ -26,12 +26,6 @@
       "started_at": "2026-12-06T22:49:53Z"
     },
     {
-      "username": "Zachap",
-      "title": "the market isn't sustainable",
-      "game": "Just Chatting",
-      "started_at": "2026-12-06T10:01:58Z"
-    },
-    {
       "username": "shnaff",
       "title": "Chill guitar, piano, and singing in !stereo🎧",
       "game": "Music",
@@ -42,6 +36,12 @@
       "title": "Bonus Game Stream! |  !GWS",
       "game": "World of Warcraft",
       "started_at": "2026-12-06T17:36:16Z"
+    },
+    {
+      "username": "Zachap",
+      "title": "the market isn't sustainable",
+      "game": "Just Chatting",
+      "started_at": "2026-12-06T10:01:58Z"
     }
   ]
 }
