@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-07T05:47:59.600Z",
+  "timestamp": "2026-12-07T05:53:45.086Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -20,16 +20,16 @@
       "started_at": "2026-12-07T02:01:30Z"
     },
     {
-      "username": "Nerduino",
-      "title": "Mincecraft to the Moon!!🚀 PhD Astronomer and former NASA guy mining up!🛰️🚀🔭",
-      "game": "Minecraft",
-      "started_at": "2026-12-07T01:56:08Z"
-    },
-    {
       "username": "DrMick",
       "title": "Therapist Plays KCD2: Part 50",
       "game": "Kingdom Come: Deliverance II",
       "started_at": "2026-12-07T05:35:59Z"
+    },
+    {
+      "username": "Nerduino",
+      "title": "Mincecraft to the Moon!!🚀 PhD Astronomer and former NASA guy mining up!🛰️🚀🔭",
+      "game": "Minecraft",
+      "started_at": "2026-12-07T01:56:08Z"
     },
     {
       "username": "SharkG33k",
