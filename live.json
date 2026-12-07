@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-07T02:26:54.256Z",
+  "timestamp": "2026-12-07T02:35:55.210Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -36,6 +36,12 @@
       "title": "Bonus Stream! First WoW Midnight lvl 90 character. |  !GWS",
       "game": "World of Warcraft",
       "started_at": "2026-12-06T17:36:16Z"
+    },
+    {
+      "username": "walkingsticklibrary",
+      "title": "The anchoveta shortage, immigrants as welfare clients, and social/historical side of Bugs Bunny and Looney Tunes.",
+      "game": "Science & Technology",
+      "started_at": "2026-12-07T02:31:49Z"
     }
   ]
 }
