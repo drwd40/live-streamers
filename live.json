@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-07T21:16:10.551Z",
+  "timestamp": "2026-12-07T21:23:10.302Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -26,6 +26,12 @@
       "started_at": "2026-12-07T19:15:26Z"
     },
     {
+      "username": "Paleontologizing",
+      "title": "🆕🦖 NEW TYRANNOSAUR 🦖🆕 plus other fossil news & natural history discussion (w/ paleontologist Danny Anduza)",
+      "game": "Science & Technology",
+      "started_at": "2026-12-07T21:07:35Z"
+    },
+    {
       "username": "Nerduino",
       "title": "Incredible New Images from a new SPACE TELESCOPE!🚀 PhD Astronomer and former NASA guy!🛰️🚀🔭",
       "game": "Science & Technology",
@@ -42,12 +48,6 @@
       "title": "maybe things could be escalating",
       "game": "Just Chatting",
       "started_at": "2026-12-07T10:03:19Z"
-    },
-    {
-      "username": "Paleontologizing",
-      "title": "🆕🦖 NEW TYRANNOSAUR 🦖🆕 plus other fossil news & natural history discussion (w/ paleontologist Danny Anduza)",
-      "game": "Science & Technology",
-      "started_at": "2026-12-07T21:07:35Z"
     },
     {
       "username": "SharkG33k",
