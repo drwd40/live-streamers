@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-07T05:36:19.751Z",
+  "timestamp": "2026-12-07T05:42:05.273Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -26,6 +26,12 @@
       "started_at": "2026-12-07T01:56:08Z"
     },
     {
+      "username": "DrMick",
+      "title": "Therapist Plays KCD2: Part 50",
+      "game": "Kingdom Come: Deliverance II",
+      "started_at": "2026-12-07T05:35:59Z"
+    },
+    {
       "username": "SharkG33k",
       "title": "Bonus Stream! First WoW Midnight lvl 90 character. |  !GWS",
       "game": "World of Warcraft",
@@ -42,12 +48,6 @@
       "title": "The anchoveta shortage, immigrants as welfare clients, and social/historical side of Bugs Bunny and Looney Tunes.",
       "game": "Science & Technology",
       "started_at": "2026-12-07T02:31:49Z"
-    },
-    {
-      "username": "DrMick",
-      "title": "Therapist Plays KCD2: Part 50",
-      "game": "Kingdom Come: Deliverance II",
-      "started_at": "2026-12-07T05:35:59Z"
     }
   ]
 }
