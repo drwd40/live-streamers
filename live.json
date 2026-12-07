@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-07T01:52:12.839Z",
+  "timestamp": "2026-12-07T01:57:53.230Z",
   "live": [
     {
       "username": "Maya",
@@ -42,6 +42,12 @@
       "title": "the market isn't sustainable",
       "game": "Just Chatting",
       "started_at": "2026-12-06T10:01:58Z"
+    },
+    {
+      "username": "Nerduino",
+      "title": "Tree lighting and amazing space images!🚀 PhD Astronomer and former NASA guy chatting science 🛰️🚀🔭",
+      "game": "Science & Technology",
+      "started_at": "2026-12-07T01:56:08Z"
     }
   ]
 }
