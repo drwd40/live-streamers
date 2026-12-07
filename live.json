@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-07T01:57:53.230Z",
+  "timestamp": "2026-12-07T02:14:31.177Z",
   "live": [
     {
       "username": "Maya",
@@ -26,28 +26,22 @@
       "started_at": "2026-12-06T22:49:53Z"
     },
     {
-      "username": "shnaff",
-      "title": "Chill guitar, piano, and singing in !stereo🎧",
-      "game": "Music",
-      "started_at": "2026-12-06T23:02:29Z"
-    },
-    {
-      "username": "SharkG33k",
-      "title": "Bonus Game Stream! |  !GWS",
-      "game": "World of Warcraft",
-      "started_at": "2026-12-06T17:36:16Z"
-    },
-    {
-      "username": "Zachap",
-      "title": "the market isn't sustainable",
-      "game": "Just Chatting",
-      "started_at": "2026-12-06T10:01:58Z"
+      "username": "SciAnts_Streams",
+      "title": "Monster Hunter Wilds | Scientist analyzes the world of Monster Hunter. Thank you #Capcom for the key! | Partner+ 63/300 | !ppp !yt !pod !wad",
+      "game": "Monster Hunter Wilds",
+      "started_at": "2026-12-07T02:01:30Z"
     },
     {
       "username": "Nerduino",
       "title": "Tree lighting and amazing space images!🚀 PhD Astronomer and former NASA guy chatting science 🛰️🚀🔭",
       "game": "Science & Technology",
       "started_at": "2026-12-07T01:56:08Z"
+    },
+    {
+      "username": "SharkG33k",
+      "title": "Bonus Stream! First WoW Midnight lvl 90 character. |  !GWS",
+      "game": "World of Warcraft",
+      "started_at": "2026-12-06T17:36:16Z"
     }
   ]
 }
