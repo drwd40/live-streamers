@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-07T21:23:10.302Z",
+  "timestamp": "2026-12-07T21:28:46.862Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -20,16 +20,16 @@
       "started_at": "2026-12-07T17:04:31Z"
     },
     {
-      "username": "ArchitectureTV",
-      "title": "BUILDING A GINGERBREAD HOUSE🎄🏠 | Cozy Christmas Crafting",
-      "game": "Makers & Crafting",
-      "started_at": "2026-12-07T19:15:26Z"
-    },
-    {
       "username": "Paleontologizing",
       "title": "🆕🦖 NEW TYRANNOSAUR 🦖🆕 plus other fossil news & natural history discussion (w/ paleontologist Danny Anduza)",
       "game": "Science & Technology",
       "started_at": "2026-12-07T21:07:35Z"
+    },
+    {
+      "username": "ArchitectureTV",
+      "title": "BUILDING A GINGERBREAD HOUSE🎄🏠 | Cozy Christmas Crafting",
+      "game": "Makers & Crafting",
+      "started_at": "2026-12-07T19:15:26Z"
     },
     {
       "username": "Nerduino",
