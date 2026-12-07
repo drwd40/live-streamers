@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-07T20:59:01.665Z",
+  "timestamp": "2026-12-07T21:10:31.484Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -27,15 +27,9 @@
     },
     {
       "username": "Nerduino",
-      "title": "Incredible New Images from the Nanacy Grace Roman Space Telescope LIVE!🚀 PhD Astronomer and former NASA guy mining up!🛰️🚀🔭",
+      "title": "Incredible New Images from a new SPACE TELESCOPE!🚀 PhD Astronomer and former NASA guy!🛰️🚀🔭",
       "game": "Science & Technology",
       "started_at": "2026-12-07T19:54:49Z"
-    },
-    {
-      "username": "Zachap",
-      "title": "maybe things could be escalating",
-      "game": "Just Chatting",
-      "started_at": "2026-12-07T10:03:19Z"
     },
     {
       "username": "AdamLearnsLive",
@@ -44,10 +38,28 @@
       "started_at": "2026-12-07T20:26:40Z"
     },
     {
+      "username": "Zachap",
+      "title": "maybe things could be escalating",
+      "game": "Just Chatting",
+      "started_at": "2026-12-07T10:03:19Z"
+    },
+    {
       "username": "SharkG33k",
-      "title": "Scuba diving... in WoW? |  !GWS",
+      "title": "Finishing Midnight Campaign |  !GWS",
       "game": "World of Warcraft",
       "started_at": "2026-12-07T19:39:19Z"
+    },
+    {
+      "username": "Paleontologizing",
+      "title": "🆕🦖 NEW TYRANNOSAUR 🦖🆕 plus other fossil news & natural history discussion (w/ paleontologist Danny Anduza)",
+      "game": "Science & Technology",
+      "started_at": "2026-12-07T21:07:35Z"
+    },
+    {
+      "username": "nSimplexPachinko",
+      "title": "Final Exam Prep; Combined Precalculus 10; Collab w/ @kittiesplease - 20261207",
+      "game": "Math",
+      "started_at": "2026-12-07T21:10:07Z"
     }
   ]
 }
