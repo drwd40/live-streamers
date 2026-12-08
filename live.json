@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-08T17:23:59.889Z",
+  "timestamp": "2026-12-08T17:29:33.072Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -12,6 +12,12 @@
       "title": "!support ~ if you enjoy this daily stream :) hope all is well in this cooked world atm",
       "game": "Just Chatting",
       "started_at": "2026-12-08T10:04:02Z"
+    },
+    {
+      "username": "EJ_SA",
+      "title": "SPACE NERD PLAYS GTA VI! (EPILOUGUE) 12/8/26",
+      "game": "Grand Theft Auto VI",
+      "started_at": "2026-12-08T17:28:47Z"
     }
   ]
 }
