@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-08T21:36:01.570Z",
+  "timestamp": "2026-12-08T21:41:40.978Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -42,6 +42,12 @@
       "title": "Leer Nederlands (NT2) | NL EN DE | !socs !ai !disc !lcbk",
       "game": "Just Chatting",
       "started_at": "2026-12-08T19:55:40Z"
+    },
+    {
+      "username": "Stephen_Wolfram",
+      "title": "Live CEOing Ep 1025: Language Design in Wolfram Language [Graphic Issues]",
+      "game": "Science & Technology",
+      "started_at": "2026-12-08T21:39:59Z"
     }
   ]
 }
