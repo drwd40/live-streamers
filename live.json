@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-08T01:27:23.627Z",
+  "timestamp": "2026-12-08T01:35:54.975Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -10,7 +10,7 @@
     {
       "username": "Moohoodles",
       "title": "🪐 First images from Roman Space Telescope!! ✨ Astrobiology & Space News!",
-      "game": "Science & Technology",
+      "game": "Just Chatting",
       "started_at": "2026-12-07T20:11:48Z"
     },
     {
@@ -42,6 +42,12 @@
       "title": "your professors hate finals even more than you do - TRUST ME ON THIS | !phd !socials !pubs !merch",
       "game": "Just Chatting",
       "started_at": "2026-12-08T00:25:50Z"
+    },
+    {
+      "username": "walkingsticklibrary",
+      "title": "Microsoft Monday -- Foundations of Word -- Getting off on the right foot, and possibly debunking numerology and bases in Excel.",
+      "game": "Science & Technology",
+      "started_at": "2026-12-08T01:29:33Z"
     }
   ]
 }
