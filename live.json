@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-08T02:47:08.528Z",
+  "timestamp": "2026-12-08T02:52:48.277Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -38,16 +38,16 @@
       "started_at": "2026-12-07T10:03:19Z"
     },
     {
-      "username": "CosmoQuestX",
-      "title": "NINJA: EVSN with Roman images followed by Astronomy Cast.",
-      "game": "Science & Technology",
-      "started_at": "2026-12-08T01:38:16Z"
-    },
-    {
       "username": "walkingsticklibrary",
       "title": "Microsoft Monday -- Foundations of Word -- Getting off on the right foot, and possibly debunking numerology and bases in Excel.",
       "game": "Science & Technology",
       "started_at": "2026-12-08T01:29:33Z"
+    },
+    {
+      "username": "CosmoQuestX",
+      "title": "NINJA: Astronomy Cast.",
+      "game": "Science & Technology",
+      "started_at": "2026-12-08T02:51:53Z"
     }
   ]
 }
