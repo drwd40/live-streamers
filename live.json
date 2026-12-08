@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-08T18:49:12.585Z",
+  "timestamp": "2026-12-08T18:54:48.380Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -32,16 +32,16 @@
       "started_at": "2026-12-08T18:01:38Z"
     },
     {
-      "username": "SydHeresy",
-      "title": "Electronics - Soldering - Synthesizer - Chillin'",
-      "game": "Science & Technology",
-      "started_at": "2026-12-08T18:30:39Z"
-    },
-    {
       "username": "eToThe2iPi",
       "title": "Recording a Math Vlog Entry + Talking About 2027 Plans + Advent of Code + Some 3D Math Learning?",
       "game": "Just Chatting",
       "started_at": "2026-12-08T18:25:50Z"
+    },
+    {
+      "username": "SydHeresy",
+      "title": "Electronics - Soldering - Synthesizer - Chillin'",
+      "game": "Science & Technology",
+      "started_at": "2026-12-08T18:30:39Z"
     }
   ]
 }
