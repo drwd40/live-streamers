@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-08T00:24:15.236Z",
+  "timestamp": "2026-12-08T00:43:32.125Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -8,16 +8,16 @@
       "started_at": "2026-12-06T14:19:31Z"
     },
     {
-      "username": "Paleontologizing",
-      "title": "🆕🦖 NEW TYRANNOSAUR 🦖🆕 plus other fossil news & natural history discussion (w/ paleontologist Danny Anduza)",
-      "game": "Science & Technology",
-      "started_at": "2026-12-07T21:07:35Z"
-    },
-    {
       "username": "Moohoodles",
       "title": "🪐 First images from Roman Space Telescope!! ✨ Astrobiology & Space News!",
       "game": "Science & Technology",
       "started_at": "2026-12-07T20:11:48Z"
+    },
+    {
+      "username": "Paleontologizing",
+      "title": "🆕🦖 NEW TYRANNOSAUR 🦖🆕 plus other fossil news & natural history discussion (w/ paleontologist Danny Anduza)",
+      "game": "Science & Technology",
+      "started_at": "2026-12-07T21:07:35Z"
     },
     {
       "username": "imreallyimportant",
@@ -42,6 +42,12 @@
       "title": "Finishing Midnight Campaign |  !GWS",
       "game": "World of Warcraft",
       "started_at": "2026-12-07T19:39:19Z"
+    },
+    {
+      "username": "VolcanoDoc",
+      "title": "your professors hate finals even more than you do - TRUST ME ON THIS | !phd !socials !pubs !merch",
+      "game": "Just Chatting",
+      "started_at": "2026-12-08T00:25:50Z"
     }
   ]
 }
