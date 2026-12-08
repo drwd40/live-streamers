@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-07T23:57:53.500Z",
+  "timestamp": "2026-12-08T00:24:15.236Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -8,16 +8,16 @@
       "started_at": "2026-12-06T14:19:31Z"
     },
     {
-      "username": "Moohoodles",
-      "title": "🪐 First images from Roman Space Telescope!! ✨ Astrobiology & Space News!",
-      "game": "Science & Technology",
-      "started_at": "2026-12-07T20:11:48Z"
-    },
-    {
       "username": "Paleontologizing",
       "title": "🆕🦖 NEW TYRANNOSAUR 🦖🆕 plus other fossil news & natural history discussion (w/ paleontologist Danny Anduza)",
       "game": "Science & Technology",
       "started_at": "2026-12-07T21:07:35Z"
+    },
+    {
+      "username": "Moohoodles",
+      "title": "🪐 First images from Roman Space Telescope!! ✨ Astrobiology & Space News!",
+      "game": "Science & Technology",
+      "started_at": "2026-12-07T20:11:48Z"
     },
     {
       "username": "imreallyimportant",
@@ -26,10 +26,10 @@
       "started_at": "2026-12-07T22:53:49Z"
     },
     {
-      "username": "ArchitectureTV",
-      "title": "BUILDING A GINGERBREAD HOUSE🎄🏠 | Cozy Christmas Crafting",
-      "game": "Makers & Crafting",
-      "started_at": "2026-12-07T19:15:26Z"
+      "username": "AstroCanuck",
+      "title": "Review of Roman Space Telescope Images | !giveaway Dec 13th | Plus Program Success! 3/3 Completed | !drop !tkf",
+      "game": "Science & Technology",
+      "started_at": "2026-12-08T00:01:17Z"
     },
     {
       "username": "Zachap",
@@ -42,12 +42,6 @@
       "title": "Finishing Midnight Campaign |  !GWS",
       "game": "World of Warcraft",
       "started_at": "2026-12-07T19:39:19Z"
-    },
-    {
-      "username": "nSimplexPachinko",
-      "title": "Final Exam Prep; Combined Precalculus 10; Collab w/ @kittiesplease - 20261207",
-      "game": "Math",
-      "started_at": "2026-12-07T21:10:07Z"
     }
   ]
 }
