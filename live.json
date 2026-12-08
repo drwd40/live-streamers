@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-08T17:29:33.072Z",
+  "timestamp": "2026-12-08T17:36:35.022Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -8,16 +8,22 @@
       "started_at": "2026-12-08T14:19:34Z"
     },
     {
+      "username": "EJ_SA",
+      "title": "SPACE NERD PLAYS GTA VI! (EPILOUGUE) 12/8/26",
+      "game": "Grand Theft Auto VI",
+      "started_at": "2026-12-08T17:28:47Z"
+    },
+    {
       "username": "Zachap",
       "title": "!support ~ if you enjoy this daily stream :) hope all is well in this cooked world atm",
       "game": "Just Chatting",
       "started_at": "2026-12-08T10:04:02Z"
     },
     {
-      "username": "EJ_SA",
-      "title": "SPACE NERD PLAYS GTA VI! (EPILOUGUE) 12/8/26",
-      "game": "Grand Theft Auto VI",
-      "started_at": "2026-12-08T17:28:47Z"
+      "username": "oh_bother",
+      "title": "Can you circuit, lemme scope it, I put my probe down flip it and reverse (engineer) it.",
+      "game": "Science & Technology",
+      "started_at": "2026-12-08T17:31:48Z"
     }
   ]
 }
