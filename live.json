@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-08T17:59:05.195Z",
+  "timestamp": "2026-12-08T18:15:12.459Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -24,6 +24,12 @@
       "title": "Can you circuit, lemme scope it, I put my probe down flip it and reverse (engineer) it.",
       "game": "Science & Technology",
       "started_at": "2026-12-08T17:31:48Z"
+    },
+    {
+      "username": "IrishJohnGames",
+      "title": "🍀GamePad support Update coming soon! | !category !jj | !rop !patreon !discord",
+      "game": "Software and Game Development",
+      "started_at": "2026-12-08T18:01:38Z"
     }
   ]
 }
