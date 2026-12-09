@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-09T02:27:18.354Z",
+  "timestamp": "2026-12-09T02:36:32.824Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -48,6 +48,12 @@
       "title": "Math & Physics Homework Help | Live Office Hours",
       "game": "Just Chatting",
       "started_at": "2026-12-09T02:06:03Z"
+    },
+    {
+      "username": "walkingsticklibrary",
+      "title": "K-12 Tuesday. Clouds are not magic! The train crash in Spain, and I want a pinata!",
+      "game": "Science & Technology",
+      "started_at": "2026-12-09T02:30:30Z"
     }
   ]
 }
