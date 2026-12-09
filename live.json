@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-09T15:50:14.535Z",
+  "timestamp": "2026-12-09T15:55:50.854Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -8,16 +8,16 @@
       "started_at": "2026-12-08T14:19:34Z"
     },
     {
-      "username": "Zachap",
-      "title": "i want to put a video on but where is everyone? :(",
-      "game": "Just Chatting",
-      "started_at": "2026-12-09T10:01:05Z"
-    },
-    {
       "username": "Nerduino",
       "title": "Coffee with Nerduino - Roman SpaceTelescope First Images, Second look!!🚀 PhD Astronomer and former NASA guy!🛰️🚀🔭",
       "game": "Science & Technology",
       "started_at": "2026-12-09T13:55:42Z"
+    },
+    {
+      "username": "Zachap",
+      "title": "i want to put a video on but where is everyone? :(",
+      "game": "Just Chatting",
+      "started_at": "2026-12-09T10:01:05Z"
     },
     {
       "username": "leioslabs",
