@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-09T20:47:33.139Z",
+  "timestamp": "2026-12-09T20:53:06.929Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -24,6 +24,12 @@
       "title": "i want to put a video on but where is everyone? :(",
       "game": "Just Chatting",
       "started_at": "2026-12-09T10:01:05Z"
+    },
+    {
+      "username": "AdamLearnsLive",
+      "title": "Some AI, some manual stuff (like writing dialogue, fixing the map, etc.) (day 148½)",
+      "game": "Software and Game Development",
+      "started_at": "2026-12-09T20:48:22Z"
     },
     {
       "username": "Stephen_Wolfram",
