@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-09T19:21:30.847Z",
+  "timestamp": "2026-12-09T19:27:02.503Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -36,6 +36,12 @@
       "title": "🍀GamePad & Steam Deck support??! | !devchats !category !rop !discord",
       "game": "Software and Game Development",
       "started_at": "2026-12-09T18:01:22Z"
+    },
+    {
+      "username": "Stephen_Wolfram",
+      "title": "Live CEOing Ep 1026: Language Design in Wolfram Language [StandardForm, Iconize and more]",
+      "game": "Science & Technology",
+      "started_at": "2026-12-09T19:22:15Z"
     }
   ]
 }
