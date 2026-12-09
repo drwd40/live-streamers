@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-09T18:00:33.422Z",
+  "timestamp": "2026-12-09T18:16:04.512Z",
   "live": [
     {
       "username": "Maya",
@@ -36,6 +36,12 @@
       "title": "i want to put a video on but where is everyone? :(",
       "game": "Just Chatting",
       "started_at": "2026-12-09T10:01:05Z"
+    },
+    {
+      "username": "IrishJohnGames",
+      "title": "🍀GamePad & Steam Deck support??! | !devchats !category !rop !discord",
+      "game": "Software and Game Development",
+      "started_at": "2026-12-09T18:01:22Z"
     }
   ]
 }
