@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-09T20:34:57.237Z",
+  "timestamp": "2026-12-09T20:41:36.080Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -24,6 +24,12 @@
       "title": "i want to put a video on but where is everyone? :(",
       "game": "Just Chatting",
       "started_at": "2026-12-09T10:01:05Z"
+    },
+    {
+      "username": "Stephen_Wolfram",
+      "title": "Business, Innovation and Managing Life (December 9, 2026)",
+      "game": "Science & Technology",
+      "started_at": "2026-12-09T20:36:26Z"
     }
   ]
 }
