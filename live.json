@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-09T21:45:09.100Z",
+  "timestamp": "2026-12-09T21:50:52.500Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -42,6 +42,12 @@
       "title": "Final Exam Prep! Final Stretch! Combined Precalculus 11; Collab w/ @kittiesplease",
       "game": "Math",
       "started_at": "2026-12-09T21:35:47Z"
+    },
+    {
+      "username": "DonFactorial",
+      "title": "The finale? [day 6]",
+      "game": "The Message From Deep Space",
+      "started_at": "2026-12-09T21:47:46Z"
     }
   ]
 }
