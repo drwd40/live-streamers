@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-09T16:29:37.095Z",
+  "timestamp": "2026-12-09T16:40:14.090Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -8,10 +8,22 @@
       "started_at": "2026-12-08T14:19:34Z"
     },
     {
+      "username": "Maya",
+      "title": "ARRI REVIEW!!!!🐺🐺🐺 !badges !donate @arri @alveussanctuary",
+      "game": "Just Chatting",
+      "started_at": "2026-12-09T16:35:15Z"
+    },
+    {
       "username": "Zachap",
       "title": "i want to put a video on but where is everyone? :(",
       "game": "Just Chatting",
       "started_at": "2026-12-09T10:01:05Z"
+    },
+    {
+      "username": "AdamLearnsLive",
+      "title": "8610 characters' worth of TODO to get through today 😳 (day 148)",
+      "game": "Software and Game Development",
+      "started_at": "2026-12-09T16:29:57Z"
     }
   ]
 }
