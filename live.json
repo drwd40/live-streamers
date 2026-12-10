@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-10T21:42:53.926Z",
+  "timestamp": "2026-12-10T21:49:26.930Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -14,16 +14,16 @@
       "started_at": "2026-12-10T18:03:47Z"
     },
     {
-      "username": "SciAnts_Streams",
-      "title": "Monster Hunter Wilds | Scientist analyzes the world of Monster Hunter. Thank you #Capcom for the key! | Partner+ 87/300 | !ppp !yt !pod !wad",
-      "game": "Monster Hunter Wilds",
-      "started_at": "2026-12-10T17:38:13Z"
-    },
-    {
       "username": "Paleontologizing",
       "title": "🦖💬 Dinosaur Q&A and paleontology news + MEGA Thursday BIRDSday 🦆 (w/ paleontologist Danny Anduza)",
       "game": "Science & Technology",
       "started_at": "2026-12-10T21:08:21Z"
+    },
+    {
+      "username": "SciAnts_Streams",
+      "title": "Monster Hunter Wilds | Scientist analyzes the world of Monster Hunter. Thank you #Capcom for the key! | Partner+ 87/300 | !ppp !yt !pod !wad",
+      "game": "Monster Hunter Wilds",
+      "started_at": "2026-12-10T17:38:13Z"
     },
     {
       "username": "DrMick",
@@ -60,12 +60,6 @@
       "title": "Answering your math questions, Twitch Recap, studying mechanics",
       "game": "Math",
       "started_at": "2026-12-10T21:03:00Z"
-    },
-    {
-      "username": "pencenter",
-      "title": "Topology Time! [!fish🎣|!commands💻]",
-      "game": "Math",
-      "started_at": "2026-12-10T19:59:34Z"
     },
     {
       "username": "nSimplexPachinko",
