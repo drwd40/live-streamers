@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-10T03:42:44.792Z",
+  "timestamp": "2026-12-10T03:51:24.562Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -20,22 +20,16 @@
       "started_at": "2026-12-10T02:01:35Z"
     },
     {
-      "username": "nogre0",
-      "title": "phog and phlosophy",
-      "game": "Just Chatting",
-      "started_at": "2026-12-10T01:00:09Z"
-    },
-    {
       "username": "SharkG33k",
       "title": "IRL scuba diver goes treasure hunting in GTA VI |  !GWS",
       "game": "Grand Theft Auto VI",
       "started_at": "2026-12-10T01:04:42Z"
     },
     {
-      "username": "happyknightmares",
-      "title": "Short co-working stream!! 🎂📝",
-      "game": "Co-working & Studying",
-      "started_at": "2026-12-10T02:32:28Z"
+      "username": "nogre0",
+      "title": "phog and phlosophy",
+      "game": "Just Chatting",
+      "started_at": "2026-12-10T01:00:09Z"
     },
     {
       "username": "ActualEducation",
@@ -48,6 +42,12 @@
       "title": "The finale? [day 6]",
       "game": "The Message From Deep Space",
       "started_at": "2026-12-09T21:47:46Z"
+    },
+    {
+      "username": "happyknightmares",
+      "title": "Short co-working stream!! 🎂📝",
+      "game": "Co-working & Studying",
+      "started_at": "2026-12-10T02:32:28Z"
     },
     {
       "username": "walkingsticklibrary",
