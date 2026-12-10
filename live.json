@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-10T21:37:16.364Z",
+  "timestamp": "2026-12-10T21:42:53.926Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -56,16 +56,16 @@
       "started_at": "2026-12-10T21:33:19Z"
     },
     {
-      "username": "pencenter",
-      "title": "Topology Time! [!fish🎣|!commands💻]",
-      "game": "Math",
-      "started_at": "2026-12-10T19:59:34Z"
-    },
-    {
       "username": "DonFactorial",
       "title": "Answering your math questions, Twitch Recap, studying mechanics",
       "game": "Math",
       "started_at": "2026-12-10T21:03:00Z"
+    },
+    {
+      "username": "pencenter",
+      "title": "Topology Time! [!fish🎣|!commands💻]",
+      "game": "Math",
+      "started_at": "2026-12-10T19:59:34Z"
     },
     {
       "username": "nSimplexPachinko",
