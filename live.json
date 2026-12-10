@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-10T02:22:20.117Z",
+  "timestamp": "2026-12-10T02:36:00.861Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -42,6 +42,24 @@
       "title": "The finale? [day 6]",
       "game": "The Message From Deep Space",
       "started_at": "2026-12-09T21:47:46Z"
+    },
+    {
+      "username": "happyknightmares",
+      "title": "Short co-working stream!! 🎂📝",
+      "game": "Co-working & Studying",
+      "started_at": "2026-12-10T02:32:28Z"
+    },
+    {
+      "username": "ActualEducation",
+      "title": "Math & Physics Homework Help | Live Office Hours",
+      "game": "Just Chatting",
+      "started_at": "2026-12-10T02:30:55Z"
+    },
+    {
+      "username": "walkingsticklibrary",
+      "title": "Social and historical side of  Bugs Bunny and Loony Tunes, Updates Micron and North DeKalb Mall, and statistics on transit riders' transfers",
+      "game": "Science & Technology",
+      "started_at": "2026-12-10T02:32:41Z"
     }
   ]
 }
