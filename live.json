@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-10T10:15:04.178Z",
+  "timestamp": "2026-12-10T10:25:57.884Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -12,6 +12,12 @@
       "title": "fully automated luxury space gkndshgbujeihnbhbejnhbijksdmhbefihbfdejbhdefkb",
       "game": "Just Chatting",
       "started_at": "2026-12-10T10:05:50Z"
+    },
+    {
+      "username": "leioslabs",
+      "title": "Making Made with Math",
+      "game": "Art",
+      "started_at": "2026-12-10T10:23:14Z"
     }
   ]
 }
