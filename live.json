@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-10T03:28:38.903Z",
+  "timestamp": "2026-12-10T03:42:44.792Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -20,28 +20,28 @@
       "started_at": "2026-12-10T02:01:35Z"
     },
     {
-      "username": "SharkG33k",
-      "title": "IRL scuba diver goes treasure hunting in GTA VI |  !GWS",
-      "game": "Grand Theft Auto VI",
-      "started_at": "2026-12-10T01:04:42Z"
-    },
-    {
       "username": "nogre0",
       "title": "phog and phlosophy",
       "game": "Just Chatting",
       "started_at": "2026-12-10T01:00:09Z"
     },
     {
-      "username": "ActualEducation",
-      "title": "Math & Physics Homework Help | Live Office Hours",
-      "game": "Just Chatting",
-      "started_at": "2026-12-10T02:30:55Z"
+      "username": "SharkG33k",
+      "title": "IRL scuba diver goes treasure hunting in GTA VI |  !GWS",
+      "game": "Grand Theft Auto VI",
+      "started_at": "2026-12-10T01:04:42Z"
     },
     {
       "username": "happyknightmares",
       "title": "Short co-working stream!! 🎂📝",
       "game": "Co-working & Studying",
       "started_at": "2026-12-10T02:32:28Z"
+    },
+    {
+      "username": "ActualEducation",
+      "title": "Math & Physics Homework Help | Live Office Hours",
+      "game": "Just Chatting",
+      "started_at": "2026-12-10T02:30:55Z"
     },
     {
       "username": "DonFactorial",
