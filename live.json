@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-10T21:13:17.267Z",
+  "timestamp": "2026-12-10T21:21:49.011Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -20,22 +20,16 @@
       "started_at": "2026-12-10T17:38:13Z"
     },
     {
-      "username": "Zachap",
-      "title": "mikefrompa is a SocDem Asmongold",
-      "game": "Just Chatting",
-      "started_at": "2026-12-10T10:05:50Z"
-    },
-    {
-      "username": "oh_bother",
-      "title": "Eurorack: finishing up the mass re-printing and maybe making a filter module? MISC.",
-      "game": "Science & Technology",
-      "started_at": "2026-12-10T17:37:28Z"
-    },
-    {
       "username": "Paleontologizing",
       "title": "🦖💬 Dinosaur Q&A and paleontology news + MEGA Thursday BIRDSday 🦆 (w/ paleontologist Danny Anduza)",
       "game": "Science & Technology",
       "started_at": "2026-12-10T21:08:21Z"
+    },
+    {
+      "username": "Zachap",
+      "title": "mikefrompa is a SocDem Asmongold",
+      "game": "Just Chatting",
+      "started_at": "2026-12-10T10:05:50Z"
     },
     {
       "username": "DrMick",
