@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-10T21:00:45.104Z",
+  "timestamp": "2026-12-10T21:13:17.267Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -32,6 +32,18 @@
       "started_at": "2026-12-10T17:37:28Z"
     },
     {
+      "username": "Paleontologizing",
+      "title": "🦖💬 Dinosaur Q&A and paleontology news + MEGA Thursday BIRDSday 🦆 (w/ paleontologist Danny Anduza)",
+      "game": "Science & Technology",
+      "started_at": "2026-12-10T21:08:21Z"
+    },
+    {
+      "username": "DrMick",
+      "title": "Therapist Plays Ocarina of Time: Part 6",
+      "game": "The Legend of Zelda: Ocarina of Time",
+      "started_at": "2026-12-10T21:07:49Z"
+    },
+    {
       "username": "SydHeresy",
       "title": "Synthesizer - Electronics - Soldering - Vibin'",
       "game": "Science & Technology",
@@ -48,6 +60,18 @@
       "title": "Topology Time! [!fish🎣|!commands💻]",
       "game": "Math",
       "started_at": "2026-12-10T19:59:34Z"
+    },
+    {
+      "username": "DonFactorial",
+      "title": "Answering your math questions, Twitch Recap, studying mechanics",
+      "game": "Math",
+      "started_at": "2026-12-10T21:03:00Z"
+    },
+    {
+      "username": "nSimplexPachinko",
+      "title": "New WARRANTS available! Maybe switching to Math, depending; Night 0072, Elite: Dangerous - 20261210",
+      "game": "Blue Prince",
+      "started_at": "2026-12-10T21:11:41Z"
     }
   ]
 }
