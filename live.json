@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-10T22:55:50.219Z",
+  "timestamp": "2026-12-10T23:03:21.791Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -32,6 +32,12 @@
       "started_at": "2026-12-10T10:05:50Z"
     },
     {
+      "username": "imreallyimportant",
+      "title": "NETANYAHU OUSTED | SCHUMER WINS GOVERNMENT SHUTDOWN FIGHT | NO BLUE WAVE TONIGHT",
+      "game": "Just Chatting",
+      "started_at": "2026-12-10T22:58:01Z"
+    },
+    {
       "username": "SydHeresy",
       "title": "Synthesizer - Electronics - Soldering - Vibin'",
       "game": "Science & Technology",
@@ -48,6 +54,12 @@
       "title": "New WARRANTS available! Maybe switching to Math, depending; Night 0072, Elite: Dangerous - 20261210",
       "game": "Math",
       "started_at": "2026-12-10T21:11:41Z"
+    },
+    {
+      "username": "shnaff",
+      "title": "Chill guitar, piano, and singing in !stereo🎧",
+      "game": "Music",
+      "started_at": "2026-12-10T23:02:46Z"
     }
   ]
 }
