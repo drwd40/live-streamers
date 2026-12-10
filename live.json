@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-10T04:10:37.219Z",
+  "timestamp": "2026-12-10T04:23:58.747Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -26,6 +26,12 @@
       "started_at": "2026-12-10T01:04:42Z"
     },
     {
+      "username": "ActualEducation",
+      "title": "Math & Physics Homework Help | Live Office Hours",
+      "game": "Just Chatting",
+      "started_at": "2026-12-10T02:30:55Z"
+    },
+    {
       "username": "DonFactorial",
       "title": "The finale? [day 6]",
       "game": "The Message From Deep Space",
@@ -36,12 +42,6 @@
       "title": "Short co-working stream!! 🎂📝",
       "game": "Co-working & Studying",
       "started_at": "2026-12-10T02:32:28Z"
-    },
-    {
-      "username": "ActualEducation",
-      "title": "Math & Physics Homework Help | Live Office Hours",
-      "game": "Just Chatting",
-      "started_at": "2026-12-10T02:30:55Z"
     },
     {
       "username": "walkingsticklibrary",
