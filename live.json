@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-10T02:52:19.143Z",
+  "timestamp": "2026-12-10T02:57:56.987Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -44,16 +44,16 @@
       "started_at": "2026-12-10T02:30:55Z"
     },
     {
-      "username": "happyknightmares",
-      "title": "Short co-working stream!! 🎂📝",
-      "game": "Co-working & Studying",
-      "started_at": "2026-12-10T02:32:28Z"
-    },
-    {
       "username": "DonFactorial",
       "title": "The finale? [day 6]",
       "game": "The Message From Deep Space",
       "started_at": "2026-12-09T21:47:46Z"
+    },
+    {
+      "username": "happyknightmares",
+      "title": "Short co-working stream!! 🎂📝",
+      "game": "Co-working & Studying",
+      "started_at": "2026-12-10T02:32:28Z"
     },
     {
       "username": "walkingsticklibrary",
