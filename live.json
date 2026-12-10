@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-09T23:56:23.759Z",
+  "timestamp": "2026-12-10T00:14:56.378Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -32,12 +32,6 @@
       "started_at": "2026-12-09T22:52:03Z"
     },
     {
-      "username": "AdamLearnsLive",
-      "title": "Some AI, some manual stuff (like writing dialogue, fixing the map, etc.) (day 148½)",
-      "game": "Software and Game Development",
-      "started_at": "2026-12-09T20:48:22Z"
-    },
-    {
       "username": "Zachap",
       "title": "i want to put a video on but where is everyone? :(",
       "game": "Just Chatting",
@@ -54,12 +48,6 @@
       "title": "Final Exam Prep! Final Stretch! Combined Precalculus 11; Collab w/ @kittiesplease",
       "game": "Math",
       "started_at": "2026-12-09T21:35:47Z"
-    },
-    {
-      "username": "happyknightmares",
-      "title": "Short co-working stream!! 🎂📝",
-      "game": "Co-working & Studying",
-      "started_at": "2026-12-09T23:49:24Z"
     }
   ]
 }
