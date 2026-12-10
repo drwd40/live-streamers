@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-10T21:54:57.268Z",
+  "timestamp": "2026-12-10T22:00:47.877Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -44,12 +44,6 @@
       "started_at": "2026-12-10T18:59:45Z"
     },
     {
-      "username": "leioslabs",
-      "title": "Made With Math Liveshow",
-      "game": "Science & Technology",
-      "started_at": "2026-12-10T21:33:19Z"
-    },
-    {
       "username": "DrAlexanderClarke",
       "title": "Battle of Dungeness(1652) - The Reason Britain decided to Own its Own Navy 374yrs ago today",
       "game": "Just Chatting",
@@ -60,6 +54,12 @@
       "title": "Answering your math questions, Twitch Recap, studying mechanics",
       "game": "Math",
       "started_at": "2026-12-10T21:03:00Z"
+    },
+    {
+      "username": "leioslabs",
+      "title": "Made With Math Liveshow",
+      "game": "Science & Technology",
+      "started_at": "2026-12-10T21:33:19Z"
     },
     {
       "username": "nSimplexPachinko",
