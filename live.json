@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-10T23:36:45.295Z",
+  "timestamp": "2026-12-10T23:42:26.906Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -24,12 +24,6 @@
       "title": "Monster Hunter Wilds | Scientist analyzes the world of Monster Hunter. Thank you #Capcom for the key! | Partner+ 87/300 | !ppp !yt !pod !wad",
       "game": "Monster Hunter Wilds",
       "started_at": "2026-12-10T17:38:13Z"
-    },
-    {
-      "username": "DrMick",
-      "title": "Therapist Plays Ocarina of Time: Part 6",
-      "game": "The Legend of Zelda: Ocarina of Time",
-      "started_at": "2026-12-10T21:07:49Z"
     },
     {
       "username": "Zachap",
@@ -58,7 +52,7 @@
     {
       "username": "nSimplexPachinko",
       "title": "New WARRANTS available! Maybe switching to Math, depending; Night 0072, Elite: Dangerous - 20261210",
-      "game": "Math",
+      "game": "Elite: Dangerous",
       "started_at": "2026-12-10T21:11:41Z"
     }
   ]
