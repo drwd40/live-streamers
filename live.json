@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-11T02:13:01.323Z",
+  "timestamp": "2026-12-11T02:28:51.417Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -8,34 +8,22 @@
       "started_at": "2026-12-10T14:19:36Z"
     },
     {
-      "username": "Paleontologizing",
-      "title": "🦖💬 Dinosaur Q&A and paleontology news + MEGA Thursday BIRDSday 🦆 (w/ paleontologist Danny Anduza)",
-      "game": "Science & Technology",
-      "started_at": "2026-12-10T21:08:21Z"
-    },
-    {
       "username": "SciAnts_Streams",
       "title": "Monster Hunter Wilds | Scientist analyzes the world of Monster Hunter. Thank you #Capcom for the key! | Partner+ 87/300 | !ppp !yt !pod !wad",
       "game": "Monster Hunter Wilds",
       "started_at": "2026-12-10T17:38:13Z"
     },
     {
-      "username": "shnaff",
-      "title": "Chill guitar, piano, and singing in !stereo🎧",
-      "game": "Music",
-      "started_at": "2026-12-10T23:02:46Z"
+      "username": "SharkG33k",
+      "title": "New update! Exploring the biology of Subnautica 2! |  !GWS",
+      "game": "Subnautica 2",
+      "started_at": "2026-12-11T00:53:44Z"
     },
     {
       "username": "SydHeresy",
       "title": "Synthesizer - Electronics - Soldering - Vibin'",
       "game": "Science & Technology",
       "started_at": "2026-12-10T18:59:45Z"
-    },
-    {
-      "username": "SharkG33k",
-      "title": "New update! Exploring the biology of Subnautica 2! |  !GWS",
-      "game": "Subnautica 2",
-      "started_at": "2026-12-11T00:53:44Z"
     }
   ]
 }
