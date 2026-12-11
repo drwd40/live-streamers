@@ -1,12 +1,6 @@
 {
-  "timestamp": "2026-12-11T22:41:52.682Z",
+  "timestamp": "2026-12-11T22:47:48.370Z",
   "live": [
-    {
-      "username": "EJ_SA",
-      "title": "NSF - THE FLAME TRENCH! 12/11/26",
-      "game": "Science & Technology",
-      "started_at": "2026-12-11T20:09:53Z"
-    },
     {
       "username": "Alveus",
       "title": "Animal Ambassador 24/7 Live Cams | !alveus !institute !pixel !schedule !video",
@@ -14,16 +8,22 @@
       "started_at": "2026-12-11T22:39:56Z"
     },
     {
-      "username": "AdamLearnsLive",
-      "title": "Town sim and miscellaneous AI prompts (day 150½)",
-      "game": "Software and Game Development",
-      "started_at": "2026-12-11T20:46:35Z"
+      "username": "EJ_SA",
+      "title": "NSF - THE FLAME TRENCH! 12/11/26",
+      "game": "Science & Technology",
+      "started_at": "2026-12-11T20:09:53Z"
     },
     {
       "username": "Zachap",
       "title": "postmodern neomarxist",
       "game": "Politics",
       "started_at": "2026-12-11T10:09:59Z"
+    },
+    {
+      "username": "AdamLearnsLive",
+      "title": "Town sim and miscellaneous AI prompts (day 150½)",
+      "game": "Software and Game Development",
+      "started_at": "2026-12-11T20:46:35Z"
     },
     {
       "username": "SydHeresy",
