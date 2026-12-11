@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-11T17:12:20.500Z",
+  "timestamp": "2026-12-11T17:20:34.034Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -18,6 +18,12 @@
       "title": "New game for SiaBT—a town sim 🏡 (day 150)",
       "game": "Software and Game Development",
       "started_at": "2026-12-11T16:30:05Z"
+    },
+    {
+      "username": "oh_bother",
+      "title": "Eurorack: Building an RP2040 powered.... thingy?",
+      "game": "Science & Technology",
+      "started_at": "2026-12-11T17:20:20Z"
     }
   ]
 }
