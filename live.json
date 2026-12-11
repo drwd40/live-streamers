@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-11T20:42:19.956Z",
+  "timestamp": "2026-12-11T20:48:01.733Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -42,6 +42,12 @@
       "title": "Future of Science and Technology Q&A (December 11, 2026)",
       "game": "Science & Technology",
       "started_at": "2026-12-11T20:41:35Z"
+    },
+    {
+      "username": "AdamLearnsLive",
+      "title": "Town sim and miscellaneous AI prompts (day 150½)",
+      "game": "Software and Game Development",
+      "started_at": "2026-12-11T20:46:35Z"
     }
   ]
 }
