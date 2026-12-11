@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-11T02:28:51.417Z",
+  "timestamp": "2026-12-11T02:43:26.120Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -24,6 +24,12 @@
       "title": "Synthesizer - Electronics - Soldering - Vibin'",
       "game": "Science & Technology",
       "started_at": "2026-12-10T18:59:45Z"
+    },
+    {
+      "username": "walkingsticklibrary",
+      "title": "Amy Sever and Kirill Dmitriev, gene therapy's adverse effects, and statistics on transit riders' transfers",
+      "game": "Science & Technology",
+      "started_at": "2026-12-11T02:31:20Z"
     }
   ]
 }
