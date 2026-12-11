@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-11T21:32:15.564Z",
+  "timestamp": "2026-12-11T21:37:55.756Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -26,12 +26,6 @@
       "started_at": "2026-12-11T20:46:35Z"
     },
     {
-      "username": "oh_bother",
-      "title": "Eurorack: Building an RP2040 powered.... thingy?",
-      "game": "Science & Technology",
-      "started_at": "2026-12-11T17:20:20Z"
-    },
-    {
       "username": "Stephen_Wolfram",
       "title": "Future of Science and Technology Q&A (December 11, 2026)",
       "game": "Science & Technology",
@@ -42,6 +36,12 @@
       "title": "Developer News, Building DayFrame, and #Gunnar",
       "game": "Software and Game Development",
       "started_at": "2026-12-11T20:04:08Z"
+    },
+    {
+      "username": "oh_bother",
+      "title": "Eurorack: Building an RP2040 powered.... thingy?",
+      "game": "Science & Technology",
+      "started_at": "2026-12-11T17:20:20Z"
     },
     {
       "username": "SydHeresy",
