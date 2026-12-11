@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-11T23:12:30.127Z",
+  "timestamp": "2026-12-11T23:20:38.929Z",
   "live": [
     {
       "username": "Alveus",
@@ -38,16 +38,16 @@
       "started_at": "2026-12-11T20:46:35Z"
     },
     {
-      "username": "SydHeresy",
-      "title": "Friday Stream? What? Electronics - Soldering - Synthesizers - Goofin'",
-      "game": "Science & Technology",
-      "started_at": "2026-12-11T18:59:57Z"
-    },
-    {
       "username": "shnaff",
       "title": "Chill guitar, piano, and singing in !stereo🎧",
       "game": "Music",
       "started_at": "2026-12-11T23:02:40Z"
+    },
+    {
+      "username": "SydHeresy",
+      "title": "Friday Stream? What? Electronics - Soldering - Synthesizers - Goofin'",
+      "game": "Science & Technology",
+      "started_at": "2026-12-11T18:59:57Z"
     },
     {
       "username": "DonFactorial",
