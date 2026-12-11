@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-11T21:49:49.396Z",
+  "timestamp": "2026-12-11T21:55:25.557Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -30,12 +30,6 @@
       "title": "Future of Science and Technology Q&A (December 11, 2026)",
       "game": "Science & Technology",
       "started_at": "2026-12-11T20:41:35Z"
-    },
-    {
-      "username": "oh_bother",
-      "title": "Eurorack: Building an RP2040 powered.... thingy?",
-      "game": "Science & Technology",
-      "started_at": "2026-12-11T17:20:20Z"
     },
     {
       "username": "csharpfritz",
