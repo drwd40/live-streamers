@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-11T20:36:44.273Z",
+  "timestamp": "2026-12-11T20:42:19.956Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -36,6 +36,12 @@
       "title": "Friday Stream? What? Electronics - Soldering - Synthesizers - Goofin'",
       "game": "Science & Technology",
       "started_at": "2026-12-11T18:59:57Z"
+    },
+    {
+      "username": "Stephen_Wolfram",
+      "title": "Future of Science and Technology Q&A (December 11, 2026)",
+      "game": "Science & Technology",
+      "started_at": "2026-12-11T20:41:35Z"
     }
   ]
 }
