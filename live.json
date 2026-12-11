@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-11T20:48:01.733Z",
+  "timestamp": "2026-12-11T20:53:39.791Z",
   "live": [
     {
       "username": "AlveusSanctuary",
@@ -38,16 +38,16 @@
       "started_at": "2026-12-11T18:59:57Z"
     },
     {
-      "username": "Stephen_Wolfram",
-      "title": "Future of Science and Technology Q&A (December 11, 2026)",
-      "game": "Science & Technology",
-      "started_at": "2026-12-11T20:41:35Z"
-    },
-    {
       "username": "AdamLearnsLive",
       "title": "Town sim and miscellaneous AI prompts (day 150½)",
       "game": "Software and Game Development",
       "started_at": "2026-12-11T20:46:35Z"
+    },
+    {
+      "username": "Stephen_Wolfram",
+      "title": "Future of Science and Technology Q&A (December 11, 2026)",
+      "game": "Science & Technology",
+      "started_at": "2026-12-11T20:41:35Z"
     }
   ]
 }
