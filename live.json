@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-11T18:57:45.624Z",
+  "timestamp": "2026-12-11T19:08:49.853Z",
   "live": [
     {
       "username": "AlveusSanctuary",
-      "title": "Animal Ambassador 24/7 Live Cams | !alveus !institute !pixel !schedule !video",
-      "game": "Animals, Aquariums, and Zoos",
+      "title": "Show and Tell | !alveus !institute !pixel !schedule !video",
+      "game": "Just Chatting",
       "started_at": "2026-12-10T14:19:36Z"
     },
     {
@@ -24,6 +24,18 @@
       "title": "Eurorack: Building an RP2040 powered.... thingy?",
       "game": "Science & Technology",
       "started_at": "2026-12-11T17:20:20Z"
+    },
+    {
+      "username": "CosmoQuestX",
+      "title": "CosmoQuest After Hours with guest Robert Hurt",
+      "game": "Science & Technology",
+      "started_at": "2026-12-11T19:00:57Z"
+    },
+    {
+      "username": "SydHeresy",
+      "title": "Friday Stream? What? Electronics - Soldering - Synthesizers - Goofin'",
+      "game": "Science & Technology",
+      "started_at": "2026-12-11T18:59:57Z"
     }
   ]
 }
