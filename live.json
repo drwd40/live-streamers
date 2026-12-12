@@ -1,12 +1,6 @@
 {
-  "timestamp": "2026-12-12T21:17:59.827Z",
+  "timestamp": "2026-12-12T21:25:34.597Z",
   "live": [
-    {
-      "username": "TinyToxicTofu",
-      "title": "⚡Celebrating Science 2026 with @nerduino @volcanodoc @Paleontologizing ⚡",
-      "game": "Science & Technology",
-      "started_at": "2026-12-12T20:10:00Z"
-    },
     {
       "username": "Paleontologizing",
       "title": "🎄❄⛄🌋🧬☄🦖🔬 HOLIDAY SCIENCE COLLAB 🎄❄⛄🌋🧬☄🦖🔬 with @nerduino @volcanodoc @tinytoxictofu",
@@ -14,16 +8,22 @@
       "started_at": "2026-12-12T20:19:42Z"
     },
     {
-      "username": "Nerduino",
-      "title": "Holiday science panel chat with @volcanodoc @paleontologizing and @tinytoxictofu!! 🚀 PhD Astronomer and former NASA guy!🛰️🚀🔭",
+      "username": "TinyToxicTofu",
+      "title": "⚡Celebrating Science 2026 with @nerduino @volcanodoc @Paleontologizing ⚡",
       "game": "Science & Technology",
-      "started_at": "2026-12-12T19:55:56Z"
+      "started_at": "2026-12-12T20:10:00Z"
     },
     {
       "username": "Zachap",
       "title": "ask a leftist or watch and learn random stuff :)",
       "game": "Politics",
       "started_at": "2026-12-12T10:00:04Z"
+    },
+    {
+      "username": "Nerduino",
+      "title": "Holiday science panel chat with @volcanodoc @paleontologizing and @tinytoxictofu!! 🚀 PhD Astronomer and former NASA guy!🛰️🚀🔭",
+      "game": "Science & Technology",
+      "started_at": "2026-12-12T19:55:56Z"
     },
     {
       "username": "ArchitectureTV",
