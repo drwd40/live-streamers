@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-12T20:36:33.359Z",
+  "timestamp": "2026-12-12T20:42:02.700Z",
   "live": [
     {
       "username": "TinyToxicTofu",
@@ -26,16 +26,16 @@
       "started_at": "2026-12-12T19:55:56Z"
     },
     {
-      "username": "eToThe2iPi",
-      "title": "Math/Ed Chat: Your Questions + Complex Variables + Maybe Advent of Code/3D Math Videos?",
-      "game": "Math",
-      "started_at": "2026-12-12T18:58:51Z"
-    },
-    {
       "username": "VolcanoDoc",
       "title": "2026 Annual Science Twitch Yearly Wrap-Up | !phd !socials !pubs !merch",
       "game": "Just Chatting",
       "started_at": "2026-12-12T20:12:52Z"
+    },
+    {
+      "username": "eToThe2iPi",
+      "title": "Math/Ed Chat: Your Questions + Complex Variables + Maybe Advent of Code/3D Math Videos?",
+      "game": "Math",
+      "started_at": "2026-12-12T18:58:51Z"
     },
     {
       "username": "DonFactorial",
