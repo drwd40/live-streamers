@@ -1,11 +1,17 @@
 {
-  "timestamp": "2026-12-12T18:57:08.539Z",
+  "timestamp": "2026-12-12T19:06:59.582Z",
   "live": [
     {
       "username": "Zachap",
       "title": "ask a leftist or watch and learn random stuff :)",
       "game": "Politics",
       "started_at": "2026-12-12T10:00:04Z"
+    },
+    {
+      "username": "eToThe2iPi",
+      "title": "Math/Ed Chat: Your Questions + Complex Variables + Maybe Advent of Code/3D Math Videos?",
+      "game": "Math",
+      "started_at": "2026-12-12T18:58:51Z"
     }
   ]
 }
