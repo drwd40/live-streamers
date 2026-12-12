@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-12T19:58:48.212Z",
+  "timestamp": "2026-12-12T20:12:05.888Z",
   "live": [
     {
       "username": "Zachap",
@@ -8,16 +8,28 @@
       "started_at": "2026-12-12T10:00:04Z"
     },
     {
+      "username": "Nerduino",
+      "title": "Holiday science panel chat with @volcanodoc @paleontologizing and @tinytoxictofu!! 🚀 PhD Astronomer and former NASA guy!🛰️🚀🔭",
+      "game": "Science & Technology",
+      "started_at": "2026-12-12T19:55:56Z"
+    },
+    {
       "username": "eToThe2iPi",
       "title": "Math/Ed Chat: Your Questions + Complex Variables + Maybe Advent of Code/3D Math Videos?",
       "game": "Math",
       "started_at": "2026-12-12T18:58:51Z"
     },
     {
-      "username": "Nerduino",
-      "title": "Holiday science panel chat with @volcanodoc @paleontologizing and @tinytoxictofu!! 🚀 PhD Astronomer and former NASA guy!🛰️🚀🔭",
+      "username": "TinyToxicTofu",
+      "title": "⚡Celebrating Science 2026 with @nerduino @volcanodoc @Paleontologizing ⚡",
       "game": "Science & Technology",
-      "started_at": "2026-12-12T19:55:56Z"
+      "started_at": "2026-12-12T20:10:00Z"
+    },
+    {
+      "username": "DonFactorial",
+      "title": "Answering your math questions and pretending to study mechanics but really yapping",
+      "game": "Math",
+      "started_at": "2026-12-12T20:06:28Z"
     }
   ]
 }
