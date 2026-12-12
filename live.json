@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-12T02:10:12.296Z",
+  "timestamp": "2026-12-12T02:24:22.825Z",
   "live": [
     {
       "username": "Alveus",
@@ -14,10 +14,10 @@
       "started_at": "2026-12-12T01:00:47Z"
     },
     {
-      "username": "shnaff",
-      "title": "Chill guitar, piano, and singing in !stereo🎧",
-      "game": "Music",
-      "started_at": "2026-12-11T23:02:40Z"
+      "username": "Moohoodles",
+      "title": "🪐 Astrobiology & Space ✨ OoT Spirit Temple later?",
+      "game": "Science & Technology",
+      "started_at": "2026-12-12T02:02:25Z"
     },
     {
       "username": "SciAnts_Streams",
@@ -30,12 +30,6 @@
       "title": "Friday Stream? What? Electronics - Soldering - Synthesizers - Goofin'",
       "game": "Science & Technology",
       "started_at": "2026-12-11T18:59:57Z"
-    },
-    {
-      "username": "Moohoodles",
-      "title": "🪐 Astrobiology & Space ✨ OoT Spirit Temple later?",
-      "game": "Science & Technology",
-      "started_at": "2026-12-12T02:02:25Z"
     }
   ]
 }
