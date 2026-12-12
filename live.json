@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-12T21:37:58.938Z",
+  "timestamp": "2026-12-12T21:43:35.614Z",
   "live": [
     {
       "username": "Paleontologizing",
@@ -32,16 +32,16 @@
       "started_at": "2026-12-12T10:00:04Z"
     },
     {
-      "username": "VolcanoDoc",
-      "title": "2026 Annual Science Twitch Yearly Wrap-Up | !phd !socials !pubs !merch",
-      "game": "Just Chatting",
-      "started_at": "2026-12-12T20:12:52Z"
-    },
-    {
       "username": "DonFactorial",
       "title": "Answering your math questions and pretending to study mechanics but really yapping",
       "game": "Math",
       "started_at": "2026-12-12T20:06:28Z"
+    },
+    {
+      "username": "VolcanoDoc",
+      "title": "2026 Annual Science Twitch Yearly Wrap-Up | !phd !socials !pubs !merch",
+      "game": "Just Chatting",
+      "started_at": "2026-12-12T20:12:52Z"
     }
   ]
 }
