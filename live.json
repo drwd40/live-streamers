@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-12T04:29:24.918Z",
+  "timestamp": "2026-12-12T04:40:25.873Z",
   "live": [
     {
       "username": "Alveus",
@@ -30,6 +30,12 @@
       "title": "Friday Stream? What? Electronics - Soldering - Synthesizers - Goofin'",
       "game": "Science & Technology",
       "started_at": "2026-12-11T18:59:57Z"
+    },
+    {
+      "username": "happyknightmares",
+      "title": "Low energy co-working and fun!! 🎂📝",
+      "game": "Co-working & Studying",
+      "started_at": "2026-12-12T04:31:33Z"
     }
   ]
 }
