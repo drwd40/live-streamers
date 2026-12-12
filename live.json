@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-12T22:35:04.879Z",
+  "timestamp": "2026-12-12T22:40:27.073Z",
   "live": [
     {
       "username": "Nerduino",
@@ -24,6 +24,12 @@
       "title": "Answering your math questions and pretending to study mechanics but really yapping",
       "game": "Math",
       "started_at": "2026-12-12T20:06:28Z"
+    },
+    {
+      "username": "nSimplexPachinko",
+      "title": "Math for Social Justice Fri-- wait. - 20261212",
+      "game": "Math",
+      "started_at": "2026-12-12T22:39:03Z"
     }
   ]
 }
