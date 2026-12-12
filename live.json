@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-12T01:08:42.393Z",
+  "timestamp": "2026-12-12T01:23:01.889Z",
   "live": [
     {
       "username": "Alveus",
@@ -20,16 +20,16 @@
       "started_at": "2026-12-11T22:52:20Z"
     },
     {
-      "username": "shnaff",
-      "title": "Chill guitar, piano, and singing in !stereo🎧",
-      "game": "Music",
-      "started_at": "2026-12-11T23:02:40Z"
-    },
-    {
       "username": "AstroCanuck",
       "title": "Week's End Catch-up: Roman Space Telescope News & LEGO Pizza Planet  | !giveaway Dec 13th | !continental closeout draws near | !drop !tkf",
       "game": "Science & Technology",
       "started_at": "2026-12-12T01:00:47Z"
+    },
+    {
+      "username": "shnaff",
+      "title": "Chill guitar, piano, and singing in !stereo🎧",
+      "game": "Music",
+      "started_at": "2026-12-11T23:02:40Z"
     },
     {
       "username": "SydHeresy",
