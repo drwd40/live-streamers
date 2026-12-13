@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-13T23:32:48.576Z",
+  "timestamp": "2026-12-13T23:38:48.618Z",
   "live": [
     {
       "username": "JapanesePrintmaking",
@@ -14,6 +14,12 @@
       "started_at": "2026-12-13T10:03:26Z"
     },
     {
+      "username": "ArchitectureTV",
+      "title": "Test Stream",
+      "game": "IRL",
+      "started_at": "2026-12-13T23:29:59Z"
+    },
+    {
       "username": "shnaff",
       "title": "Chill guitar, piano, and singing in !stereo🎧",
       "game": "Music",
@@ -24,12 +30,6 @@
       "title": "Bruships 269: Alternate History & Naval History Questions Answered Live...",
       "game": "Just Chatting",
       "started_at": "2026-12-13T19:36:55Z"
-    },
-    {
-      "username": "ArchitectureTV",
-      "title": "Test Stream",
-      "game": "IRL",
-      "started_at": "2026-12-13T23:29:59Z"
     }
   ]
 }
