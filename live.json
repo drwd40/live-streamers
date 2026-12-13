@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-13T16:34:54.724Z",
+  "timestamp": "2026-12-13T16:41:05.493Z",
   "live": [
     {
       "username": "TinyToxicTofu",
@@ -30,6 +30,12 @@
       "title": "Solving more problems from www.instagram.com/academyofuselessideas/",
       "game": "Math",
       "started_at": "2026-12-13T16:32:39Z"
+    },
+    {
+      "username": "nogre0",
+      "title": "phog and phlosophy",
+      "game": "Just Chatting",
+      "started_at": "2026-12-13T16:34:54Z"
     }
   ]
 }
