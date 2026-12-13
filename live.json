@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-13T16:27:12.561Z",
+  "timestamp": "2026-12-13T16:34:54.724Z",
   "live": [
     {
       "username": "TinyToxicTofu",
@@ -24,6 +24,12 @@
       "title": "Odyssey is Over | Gravity Comms | Farts as Stamina Buff | Unpoppable Bubbles | Science News! | - Microscopy!",
       "game": "Just Chatting",
       "started_at": "2026-12-13T15:46:16Z"
+    },
+    {
+      "username": "AcademyOfUselessIdeas",
+      "title": "Solving more problems from www.instagram.com/academyofuselessideas/",
+      "game": "Math",
+      "started_at": "2026-12-13T16:32:39Z"
     }
   ]
 }
