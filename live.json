@@ -1,17 +1,11 @@
 {
-  "timestamp": "2026-12-14T13:28:18.266Z",
+  "timestamp": "2026-12-14T13:39:11.652Z",
   "live": [
     {
       "username": "Zachap",
       "title": "economics is politics",
       "game": "Politics",
       "started_at": "2026-12-14T10:05:28Z"
-    },
-    {
-      "username": "leioslabs",
-      "title": "Making a short film",
-      "game": "Just Chatting",
-      "started_at": "2026-12-14T11:48:45Z"
     }
   ]
 }
