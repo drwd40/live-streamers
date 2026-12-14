@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-14T21:05:47.620Z",
+  "timestamp": "2026-12-14T21:16:28.330Z",
   "live": [
     {
       "username": "ipaintbirbs",
@@ -32,8 +32,14 @@
       "started_at": "2026-12-14T19:02:11Z"
     },
     {
+      "username": "Paleontologizing",
+      "title": "What's new in paleontology 🆕🦕🐊🦴 Let's talk about recent discoveries in fossil science, plus viewer Q&A (w/ paleontologist Danny Anduza)",
+      "game": "Science & Technology",
+      "started_at": "2026-12-14T21:07:16Z"
+    },
+    {
       "username": "eToThe2iPi",
-      "title": "Advent of Code + 3D Math Learning",
+      "title": "Advent of Code + 3D Math Learning for Game Development",
       "game": "Software and Game Development",
       "started_at": "2026-12-14T19:02:00Z"
     }
