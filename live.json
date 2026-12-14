@@ -1,23 +1,23 @@
 {
-  "timestamp": "2026-12-14T01:55:22.750Z",
+  "timestamp": "2026-12-14T02:03:21.358Z",
   "live": [
     {
-      "username": "shnaff",
-      "title": "Chill guitar, piano, and singing in !stereo🎧",
-      "game": "Music",
-      "started_at": "2026-12-13T23:01:43Z"
+      "username": "Nerduino",
+      "title": "Live Astrophotography and science chat! 🚀 PhD Astronomer and former NASA guy!🛰️🚀🔭",
+      "game": "Science & Technology",
+      "started_at": "2026-12-14T01:54:08Z"
+    },
+    {
+      "username": "SciAnts_Streams",
+      "title": "🌴Grand Theft SciAnts 🌴| Looking for the most genetically rare animals in Leonida | Partner+ 116/300 | !ppp !yt !pod !wad",
+      "game": "Grand Theft Auto VI",
+      "started_at": "2026-12-14T02:02:10Z"
     },
     {
       "username": "happyknightmares",
       "title": "Low energy co-working and fun!! 🎂📝",
       "game": "Co-working & Studying",
       "started_at": "2026-12-14T00:11:26Z"
-    },
-    {
-      "username": "Nerduino",
-      "title": "Live Astrophotography and science chat! 🚀 PhD Astronomer and former NASA guy!🛰️🚀🔭",
-      "game": "Science & Technology",
-      "started_at": "2026-12-14T01:54:08Z"
     }
   ]
 }
