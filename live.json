@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-14T20:39:33.595Z",
+  "timestamp": "2026-12-14T20:45:09.439Z",
   "live": [
     {
       "username": "ipaintbirbs",
@@ -18,6 +18,12 @@
       "title": "economics is politics",
       "game": "Politics",
       "started_at": "2026-12-14T10:05:28Z"
+    },
+    {
+      "username": "AdamLearnsLive",
+      "title": "AI game dev (day 151½)",
+      "game": "Software and Game Development",
+      "started_at": "2026-12-14T20:41:02Z"
     },
     {
       "username": "SharkG33k",
