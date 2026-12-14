@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-14T19:03:11.201Z",
+  "timestamp": "2026-12-14T19:13:36.375Z",
   "live": [
     {
       "username": "Maya",
@@ -36,6 +36,12 @@
       "title": "Catching up on weekly dungeons and PVP |  !GWS",
       "game": "World of Warcraft",
       "started_at": "2026-12-14T19:02:11Z"
+    },
+    {
+      "username": "eToThe2iPi",
+      "title": "Advent of Code + 3D Math Learning",
+      "game": "Software and Game Development",
+      "started_at": "2026-12-14T19:02:00Z"
     }
   ]
 }
