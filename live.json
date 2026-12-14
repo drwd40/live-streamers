@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-14T16:49:00.395Z",
+  "timestamp": "2026-12-14T16:54:45.379Z",
   "live": [
     {
       "username": "Maya",
@@ -8,16 +8,16 @@
       "started_at": "2026-12-14T16:27:32Z"
     },
     {
-      "username": "Zachap",
-      "title": "economics is politics",
-      "game": "Politics",
-      "started_at": "2026-12-14T10:05:28Z"
-    },
-    {
       "username": "AdamLearnsLive",
       "title": "AI game dev (day 151)",
       "game": "Software and Game Development",
       "started_at": "2026-12-14T16:28:17Z"
+    },
+    {
+      "username": "Zachap",
+      "title": "economics is politics",
+      "game": "Politics",
+      "started_at": "2026-12-14T10:05:28Z"
     }
   ]
 }
