@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-15T20:57:31.638Z",
+  "timestamp": "2026-12-15T21:09:15.632Z",
   "live": [
     {
       "username": "EJ_SA",
@@ -32,22 +32,28 @@
       "started_at": "2026-12-15T19:04:35Z"
     },
     {
+      "username": "Paleontologizing",
+      "title": "🆕🦖💥 NEW DINOSAUR 💥🦖🆕 Introducing Vividavenatrix, plus other fossil news and viewer Q&A  (w/ paleontologist Danny Anduza)",
+      "game": "Science & Technology",
+      "started_at": "2026-12-15T21:01:01Z"
+    },
+    {
       "username": "pencenter",
       "title": "Topology Time! [!fish🎣|!commands💻]",
       "game": "Math",
       "started_at": "2026-12-15T19:58:36Z"
     },
     {
-      "username": "vul100",
-      "title": "Tuesday December 15th @ 2:30pm EST: The Solstice, the Numinous, & Tea: how our brain and the long darkness interact",
-      "game": "Science & Technology",
-      "started_at": "2026-12-15T19:26:55Z"
-    },
-    {
       "username": "xTalkProgrammer",
       "title": "Leer Nederlands (NT2) | NL EN DE | !socs !ai !disc !lcbk",
       "game": "Just Chatting",
       "started_at": "2026-12-15T20:18:26Z"
+    },
+    {
+      "username": "vul100",
+      "title": "Tuesday December 15th @ 2:30pm EST: The Solstice, the Numinous, & Tea: how our brain and the long darkness interact",
+      "game": "Science & Technology",
+      "started_at": "2026-12-15T19:26:55Z"
     }
   ]
 }
