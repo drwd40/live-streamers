@@ -1,11 +1,17 @@
 {
-  "timestamp": "2026-12-15T13:56:29.849Z",
+  "timestamp": "2026-12-15T14:06:23.535Z",
   "live": [
     {
       "username": "Zachap",
       "title": "don't worry be happy",
       "game": "Politics",
       "started_at": "2026-12-15T10:01:44Z"
+    },
+    {
+      "username": "csharpfritz",
+      "title": "DayFrame Preview 7 - German, French, and Spanish translations are going live",
+      "game": "Software and Game Development",
+      "started_at": "2026-12-15T14:03:08Z"
     }
   ]
 }
