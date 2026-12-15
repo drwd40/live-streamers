@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-15T22:28:14.999Z",
+  "timestamp": "2026-12-15T22:36:37.932Z",
   "live": [
     {
       "username": "EJ_SA",
@@ -14,22 +14,16 @@
       "started_at": "2026-12-15T21:01:01Z"
     },
     {
-      "username": "VolcanoDoc",
-      "title": "(revising) Plate Tectonics | Intro to Earth Science Series | !phd !socials !pubs !merch",
-      "game": "Science & Technology",
-      "started_at": "2026-12-15T18:38:35Z"
-    },
-    {
       "username": "Zachap",
       "title": "don't worry be happy",
       "game": "Politics",
       "started_at": "2026-12-15T10:01:44Z"
     },
     {
-      "username": "SydHeresy",
-      "title": "We Got Parts And Projects - Electronics - Synthesizer - Soldering",
+      "username": "VolcanoDoc",
+      "title": "(revising) Plate Tectonics | Intro to Earth Science Series | !phd !socials !pubs !merch",
       "game": "Science & Technology",
-      "started_at": "2026-12-15T19:04:35Z"
+      "started_at": "2026-12-15T18:38:35Z"
     },
     {
       "username": "Stephen_Wolfram",
@@ -38,10 +32,16 @@
       "started_at": "2026-12-15T21:36:54Z"
     },
     {
-      "username": "xTalkProgrammer",
-      "title": "Leer Nederlands (NT2) | NL EN DE | !socs !ai !disc !lcbk",
-      "game": "Just Chatting",
-      "started_at": "2026-12-15T20:18:26Z"
+      "username": "SydHeresy",
+      "title": "We Got Parts And Projects - Electronics - Synthesizer - Soldering",
+      "game": "Science & Technology",
+      "started_at": "2026-12-15T19:04:35Z"
+    },
+    {
+      "username": "nSimplexPachinko",
+      "title": "PDEs: Supplementary Problems within Classification; Schaum's Outlines; Night 005 - 20261215",
+      "game": "Math",
+      "started_at": "2026-12-15T22:29:53Z"
     }
   ]
 }
