@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-15T19:54:45.657Z",
+  "timestamp": "2026-12-15T20:00:44.308Z",
   "live": [
     {
       "username": "EJ_SA",
@@ -42,6 +42,12 @@
       "title": "Tuesday December 15th @ 2:30pm EST: The Solstice, the Numinous, & Tea: how our brain and the long darkness interact",
       "game": "Science & Technology",
       "started_at": "2026-12-15T19:26:55Z"
+    },
+    {
+      "username": "pencenter",
+      "title": "Topology Time! [!fish🎣|!commands💻]",
+      "game": "Math",
+      "started_at": "2026-12-15T19:58:36Z"
     }
   ]
 }
