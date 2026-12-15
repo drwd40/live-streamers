@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-15T19:37:22.829Z",
+  "timestamp": "2026-12-15T19:43:03.359Z",
   "live": [
     {
       "username": "EJ_SA",
@@ -26,16 +26,16 @@
       "started_at": "2026-12-15T10:01:44Z"
     },
     {
-      "username": "VolcanoDoc",
-      "title": "(revising) Plate Tectonics | Intro to Earth Science Series | !phd !socials !pubs !merch",
-      "game": "Science & Technology",
-      "started_at": "2026-12-15T18:38:35Z"
-    },
-    {
       "username": "oh_bother",
       "title": "Eurorack: I need chords but my mistakes are deep. Soldering stream.",
       "game": "Science & Technology",
       "started_at": "2026-12-15T17:34:40Z"
+    },
+    {
+      "username": "VolcanoDoc",
+      "title": "(revising) Plate Tectonics | Intro to Earth Science Series | !phd !socials !pubs !merch",
+      "game": "Science & Technology",
+      "started_at": "2026-12-15T18:38:35Z"
     },
     {
       "username": "SydHeresy",
