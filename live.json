@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-15T01:26:39.994Z",
+  "timestamp": "2026-12-15T01:38:08.039Z",
   "live": [
     {
       "username": "Paleontologizing",
@@ -18,6 +18,12 @@
       "title": "Not feeling it, so we Blue Prince - 20261214",
       "game": "Blue Prince",
       "started_at": "2026-12-14T22:45:05Z"
+    },
+    {
+      "username": "walkingsticklibrary",
+      "title": "Microsoft Monday Debunking numerology with Excel, Business letters with MS Word, and if time permits taking notes.",
+      "game": "Science & Technology",
+      "started_at": "2026-12-15T01:30:50Z"
     }
   ]
 }
