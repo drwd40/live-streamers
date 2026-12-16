@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-16T19:25:12.256Z",
+  "timestamp": "2026-12-16T19:31:29.651Z",
   "live": [
     {
       "username": "EJ_SA",
@@ -20,16 +20,16 @@
       "started_at": "2026-12-16T10:01:00Z"
     },
     {
-      "username": "pencenter",
-      "title": "SMB3 all castles w @etothe2ipi (!rules)[!fish🎣|!commands💻]",
-      "game": "Super Mario Bros. 3",
-      "started_at": "2026-12-16T18:05:47Z"
-    },
-    {
       "username": "Stephen_Wolfram",
       "title": "Live CEOing Ep 1028: Language Design in Wolfram Language [BitCount, SelectDiscard and more]",
       "game": "Science & Technology",
       "started_at": "2026-12-16T19:17:53Z"
+    },
+    {
+      "username": "pencenter",
+      "title": "SMB3 all castles w @etothe2ipi (!rules)[!fish🎣|!commands💻]",
+      "game": "Super Mario Bros. 3",
+      "started_at": "2026-12-16T18:05:47Z"
     }
   ]
 }
