@@ -1,11 +1,17 @@
 {
-  "timestamp": "2026-12-16T13:58:00.303Z",
+  "timestamp": "2026-12-16T14:09:18.728Z",
   "live": [
     {
       "username": "Zachap",
       "title": "lurk work chat chill watch learn relax focus read connect engage discover think unwind vibe rest eat browse scroll background nap enjoy cozy",
       "game": "Just Chatting",
       "started_at": "2026-12-16T10:01:00Z"
+    },
+    {
+      "username": "Nerduino",
+      "title": "Coffee with Nerduino - Hump Day science chat!🚀 PhD Astronomer and former NASA guy!🛰️🚀🔭",
+      "game": "Science & Technology",
+      "started_at": "2026-12-16T14:00:33Z"
     }
   ]
 }
