@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-16T03:58:45.426Z",
+  "timestamp": "2026-12-16T04:11:59.275Z",
   "live": [
     {
       "username": "SciAnts_Streams",
@@ -14,16 +14,16 @@
       "started_at": "2026-12-16T01:01:38Z"
     },
     {
-      "username": "SharkG33k",
-      "title": "New executive order mandates \"predator management\". What you need to know. | Games later| !GWS | !action",
-      "game": "Science & Technology",
-      "started_at": "2026-12-16T01:16:02Z"
-    },
-    {
       "username": "Nerduino",
       "title": "Listening to an interview with Nancy Grace Roman!!  🚀 PhD Astronomer and former NASA guy!🛰️🚀🔭",
       "game": "Science & Technology",
       "started_at": "2026-12-16T01:56:28Z"
+    },
+    {
+      "username": "SharkG33k",
+      "title": "New executive order mandates \"predator management\". What you need to know. | Games later| !GWS | !action",
+      "game": "Science & Technology",
+      "started_at": "2026-12-16T01:16:02Z"
     },
     {
       "username": "SydHeresy",
@@ -42,12 +42,6 @@
       "title": "Advent of Code + 3D Math Learning for Game Development",
       "game": "Software and Game Development",
       "started_at": "2026-12-16T02:37:25Z"
-    },
-    {
-      "username": "pencenter",
-      "title": "SMB3 Practice Run [!fish🎣|!commands💻]",
-      "game": "Super Mario Bros. 3",
-      "started_at": "2026-12-16T01:45:49Z"
     },
     {
       "username": "walkingsticklibrary",
