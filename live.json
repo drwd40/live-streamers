@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-16T20:31:53.003Z",
+  "timestamp": "2026-12-16T20:37:10.864Z",
   "live": [
     {
       "username": "EJ_SA",
@@ -20,16 +20,16 @@
       "started_at": "2026-12-16T10:01:00Z"
     },
     {
-      "username": "pencenter",
-      "title": "SMB3 all castles w @etothe2ipi (!rules)[!fish🎣|!commands💻]",
-      "game": "Super Mario Bros. 3",
-      "started_at": "2026-12-16T18:05:47Z"
-    },
-    {
       "username": "GeoJim2006",
       "title": "End of Semester Geologizing - Rockslide on I-64 in VA! 🏔️🪨🔬 !discord !nova !tkf",
       "game": "Science & Technology",
       "started_at": "2026-12-16T20:17:53Z"
+    },
+    {
+      "username": "pencenter",
+      "title": "SMB3 all castles w @etothe2ipi (!rules)[!fish🎣|!commands💻]",
+      "game": "Super Mario Bros. 3",
+      "started_at": "2026-12-16T18:05:47Z"
     }
   ]
 }
