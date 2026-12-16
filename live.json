@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-16T02:52:02.673Z",
+  "timestamp": "2026-12-16T02:57:35.759Z",
   "live": [
     {
       "username": "SciAnts_Streams",
@@ -8,16 +8,16 @@
       "started_at": "2026-12-16T02:01:17Z"
     },
     {
-      "username": "SharkG33k",
-      "title": "New executive order mandates \"predator management\". What you need to know. | Games later| !GWS | !action",
-      "game": "Science & Technology",
-      "started_at": "2026-12-16T01:16:02Z"
-    },
-    {
       "username": "AstroCanuck",
       "title": "Astro's Po'Pourri: Space and LEGO Plants - !continental closeout draws near | !drop !tkf",
       "game": "Science & Technology",
       "started_at": "2026-12-16T01:01:38Z"
+    },
+    {
+      "username": "SharkG33k",
+      "title": "New executive order mandates \"predator management\". What you need to know. | Games later| !GWS | !action",
+      "game": "Science & Technology",
+      "started_at": "2026-12-16T01:16:02Z"
     },
     {
       "username": "Nerduino",
@@ -38,16 +38,16 @@
       "started_at": "2026-12-15T23:50:27Z"
     },
     {
-      "username": "pencenter",
-      "title": "SMB3 Practice Run [!fish🎣|!commands💻]",
-      "game": "Super Mario Bros. 3",
-      "started_at": "2026-12-16T01:45:49Z"
-    },
-    {
       "username": "eToThe2iPi",
       "title": "Advent of Code + 3D Math Learning for Game Development",
       "game": "Software and Game Development",
       "started_at": "2026-12-16T02:37:25Z"
+    },
+    {
+      "username": "pencenter",
+      "title": "SMB3 Practice Run [!fish🎣|!commands💻]",
+      "game": "Super Mario Bros. 3",
+      "started_at": "2026-12-16T01:45:49Z"
     },
     {
       "username": "walkingsticklibrary",
