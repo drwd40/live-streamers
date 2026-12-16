@@ -1,4 +1,11 @@
 {
-  "timestamp": "2026-12-16T09:54:34.536Z",
-  "live": []
+  "timestamp": "2026-12-16T10:00:11.078Z",
+  "live": [
+    {
+      "username": "leioslabs",
+      "title": "Math animations",
+      "game": "Software and Game Development",
+      "started_at": "2026-12-16T09:57:40Z"
+    }
+  ]
 }
