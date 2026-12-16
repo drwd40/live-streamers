@@ -1,17 +1,17 @@
 {
-  "timestamp": "2026-12-16T02:46:32.146Z",
+  "timestamp": "2026-12-16T02:52:02.673Z",
   "live": [
-    {
-      "username": "SharkG33k",
-      "title": "New executive order mandates \"predator management\". What you need to know. | Games later| !GWS | !action",
-      "game": "Science & Technology",
-      "started_at": "2026-12-16T01:16:02Z"
-    },
     {
       "username": "SciAnts_Streams",
       "title": "Yooka-Laylee Release Day! | Science of chameleon genetics! Thank you @playtonicgames for the key | Partner+ 136/300 | !ppp !yt !pod !gala",
       "game": "Science & Technology",
       "started_at": "2026-12-16T02:01:17Z"
+    },
+    {
+      "username": "SharkG33k",
+      "title": "New executive order mandates \"predator management\". What you need to know. | Games later| !GWS | !action",
+      "game": "Science & Technology",
+      "started_at": "2026-12-16T01:16:02Z"
     },
     {
       "username": "AstroCanuck",
@@ -38,16 +38,16 @@
       "started_at": "2026-12-15T23:50:27Z"
     },
     {
-      "username": "eToThe2iPi",
-      "title": "Advent of Code + 3D Math Learning for Game Development",
-      "game": "Software and Game Development",
-      "started_at": "2026-12-16T02:37:25Z"
-    },
-    {
       "username": "pencenter",
       "title": "SMB3 Practice Run [!fish🎣|!commands💻]",
       "game": "Super Mario Bros. 3",
       "started_at": "2026-12-16T01:45:49Z"
+    },
+    {
+      "username": "eToThe2iPi",
+      "title": "Advent of Code + 3D Math Learning for Game Development",
+      "game": "Software and Game Development",
+      "started_at": "2026-12-16T02:37:25Z"
     },
     {
       "username": "walkingsticklibrary",
