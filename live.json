@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-16T01:00:09.721Z",
+  "timestamp": "2026-12-16T01:12:10.916Z",
   "live": [
     {
       "username": "Paleontologizing",
@@ -26,6 +26,12 @@
       "started_at": "2026-12-15T10:01:44Z"
     },
     {
+      "username": "AstroCanuck",
+      "title": "Astro's Po'Pourri: Space and LEGO Plants - !continental closeout draws near | !drop !tkf",
+      "game": "Science & Technology",
+      "started_at": "2026-12-16T01:01:38Z"
+    },
+    {
       "username": "SydHeresy",
       "title": "We Got Parts And Projects - Electronics - Synthesizer - Soldering",
       "game": "Science & Technology",
@@ -42,6 +48,12 @@
       "title": "PDEs: Supplementary Problems within Classification; Schaum's Outlines; Night 005 - 20261215",
       "game": "Math",
       "started_at": "2026-12-15T22:29:53Z"
+    },
+    {
+      "username": "ActualEducation",
+      "title": "Math & Physics Homework Help | Live Office Hours",
+      "game": "Just Chatting",
+      "started_at": "2026-12-16T01:05:13Z"
     }
   ]
 }
