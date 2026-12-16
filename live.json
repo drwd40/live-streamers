@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-16T17:59:59.911Z",
+  "timestamp": "2026-12-16T18:12:26.954Z",
   "live": [
     {
       "username": "Maya",
@@ -24,6 +24,12 @@
       "title": "lurk work chat chill watch learn relax focus read connect engage discover think unwind vibe rest eat browse scroll background nap enjoy cozy",
       "game": "Just Chatting",
       "started_at": "2026-12-16T10:01:00Z"
+    },
+    {
+      "username": "pencenter",
+      "title": "SMB3 all castles w @etothe2ipi (!rules)[!fish🎣|!commands💻]",
+      "game": "Super Mario Bros. 3",
+      "started_at": "2026-12-16T18:05:47Z"
     }
   ]
 }
