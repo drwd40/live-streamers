@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-16T00:54:33.410Z",
+  "timestamp": "2026-12-16T01:00:09.721Z",
   "live": [
     {
       "username": "Paleontologizing",
@@ -14,16 +14,16 @@
       "started_at": "2026-12-15T22:49:53Z"
     },
     {
-      "username": "Zachap",
-      "title": "don't worry be happy",
-      "game": "Politics",
-      "started_at": "2026-12-15T10:01:44Z"
-    },
-    {
       "username": "shnaff",
       "title": "Chill guitar, piano, and singing in !stereo🎧",
       "game": "Music",
       "started_at": "2026-12-15T23:01:31Z"
+    },
+    {
+      "username": "Zachap",
+      "title": "don't worry be happy",
+      "game": "Politics",
+      "started_at": "2026-12-15T10:01:44Z"
     },
     {
       "username": "SydHeresy",
@@ -32,16 +32,16 @@
       "started_at": "2026-12-15T19:04:35Z"
     },
     {
-      "username": "nSimplexPachinko",
-      "title": "PDEs: Supplementary Problems within Classification; Schaum's Outlines; Night 005 - 20261215",
-      "game": "Math",
-      "started_at": "2026-12-15T22:29:53Z"
-    },
-    {
       "username": "MelissaInDeNile",
       "title": "Back from Philly so let's chat and plan for next year!! ~ Follower Goal: 2501/2600 ~ !socials !beyonddenile",
       "game": "Just Chatting",
       "started_at": "2026-12-15T23:50:27Z"
+    },
+    {
+      "username": "nSimplexPachinko",
+      "title": "PDEs: Supplementary Problems within Classification; Schaum's Outlines; Night 005 - 20261215",
+      "game": "Math",
+      "started_at": "2026-12-15T22:29:53Z"
     }
   ]
 }
