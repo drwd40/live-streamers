@@ -1,6 +1,12 @@
 {
-  "timestamp": "2026-12-16T16:24:19.133Z",
+  "timestamp": "2026-12-16T16:30:11.206Z",
   "live": [
+    {
+      "username": "Nerduino",
+      "title": "Coffee with Nerduino - Hump Day science chat!🚀 PhD Astronomer and former NASA guy!🛰️🚀🔭",
+      "game": "Science & Technology",
+      "started_at": "2026-12-16T14:00:33Z"
+    },
     {
       "username": "Zachap",
       "title": "lurk work chat chill watch learn relax focus read connect engage discover think unwind vibe rest eat browse scroll background nap enjoy cozy",
@@ -8,10 +14,10 @@
       "started_at": "2026-12-16T10:01:00Z"
     },
     {
-      "username": "Nerduino",
-      "title": "Coffee with Nerduino - Hump Day science chat!🚀 PhD Astronomer and former NASA guy!🛰️🚀🔭",
-      "game": "Science & Technology",
-      "started_at": "2026-12-16T14:00:33Z"
+      "username": "AdamLearnsLive",
+      "title": "I AM YOUR CO-WORKER (day 153)",
+      "game": "Software and Game Development",
+      "started_at": "2026-12-16T16:29:53Z"
     }
   ]
 }
