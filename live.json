@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-16T01:44:02.336Z",
+  "timestamp": "2026-12-16T01:49:43.531Z",
   "live": [
     {
       "username": "Paleontologizing",
@@ -48,6 +48,12 @@
       "title": "Math & Physics Homework Help | Live Office Hours",
       "game": "Just Chatting",
       "started_at": "2026-12-16T01:05:13Z"
+    },
+    {
+      "username": "pencenter",
+      "title": "SMB3 Practice Run [!fish🎣|!commands💻]",
+      "game": "Super Mario Bros. 3",
+      "started_at": "2026-12-16T01:45:49Z"
     }
   ]
 }
