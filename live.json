@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-16T20:37:10.864Z",
+  "timestamp": "2026-12-16T20:42:54.503Z",
   "live": [
     {
       "username": "EJ_SA",
@@ -30,6 +30,12 @@
       "title": "SMB3 all castles w @etothe2ipi (!rules)[!fish🎣|!commands💻]",
       "game": "Super Mario Bros. 3",
       "started_at": "2026-12-16T18:05:47Z"
+    },
+    {
+      "username": "Stephen_Wolfram",
+      "title": "History of Science and Technology Q&A (December 16, 2026)",
+      "game": "Science & Technology",
+      "started_at": "2026-12-16T20:40:04Z"
     }
   ]
 }
