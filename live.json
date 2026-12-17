@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-17T22:26:27.831Z",
+  "timestamp": "2026-12-17T22:32:23.274Z",
   "live": [
     {
       "username": "Paleontologizing",
@@ -42,6 +42,12 @@
       "title": "Axis Technology Sharing & Capture; why was it never the same as the Allies?",
       "game": "Just Chatting",
       "started_at": "2026-12-17T20:01:56Z"
+    },
+    {
+      "username": "SETIInstitute",
+      "title": "Exoplanets Hidden in Starlight | #SETILive",
+      "game": "Talk Shows & Podcasts",
+      "started_at": "2026-12-17T22:30:37Z"
     }
   ]
 }
