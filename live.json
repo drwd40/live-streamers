@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-17T02:59:26.666Z",
+  "timestamp": "2026-12-17T03:12:42.294Z",
   "live": [
     {
       "username": "imreallyimportant",
@@ -26,16 +26,16 @@
       "started_at": "2026-12-17T01:14:07Z"
     },
     {
-      "username": "Ask_a_Scientist_Gaming",
-      "title": "Dr. Nikki Arrington- Neuroscience of Reading, and Moving Out",
-      "game": "Science & Technology",
-      "started_at": "2026-12-17T00:57:05Z"
-    },
-    {
       "username": "nogre0",
       "title": "why won't 2026 just end already",
       "game": "Just Chatting",
       "started_at": "2026-12-17T01:00:26Z"
+    },
+    {
+      "username": "Ask_a_Scientist_Gaming",
+      "title": "Dr. Nikki Arrington- Neuroscience of Reading, and Moving Out",
+      "game": "Science & Technology",
+      "started_at": "2026-12-17T00:57:05Z"
     },
     {
       "username": "ActualEducation",
