@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-17T22:01:10.334Z",
+  "timestamp": "2026-12-17T22:09:15.481Z",
   "live": [
     {
       "username": "Paleontologizing",
@@ -26,28 +26,28 @@
       "started_at": "2026-12-17T19:01:49Z"
     },
     {
-      "username": "GeoJim2006",
-      "title": "Rock & Mineral Sorting - Organizing the College Collections 🏔️🪨🔬 !discord !nova !tkf",
-      "game": "Science & Technology",
-      "started_at": "2026-12-17T20:43:10Z"
-    },
-    {
       "username": "eToThe2iPi",
       "title": "Advent of Code: Day 7",
       "game": "Software and Game Development",
       "started_at": "2026-12-17T18:58:31Z"
     },
     {
-      "username": "DonFactorial",
-      "title": "Answering your math questions and reviewing some mathematical oncology notes",
-      "game": "Math",
-      "started_at": "2026-12-17T21:24:48Z"
+      "username": "GeoJim2006",
+      "title": "Rock & Mineral Sorting - Organizing the College Collections 🏔️🪨🔬 !discord !nova !tkf",
+      "game": "Science & Technology",
+      "started_at": "2026-12-17T20:43:10Z"
     },
     {
       "username": "DrAlexanderClarke",
       "title": "Axis Technology Sharing & Capture; why was it never the same as the Allies?",
       "game": "Just Chatting",
       "started_at": "2026-12-17T20:01:56Z"
+    },
+    {
+      "username": "DonFactorial",
+      "title": "Answering your math questions and reviewing some mathematical oncology notes",
+      "game": "Math",
+      "started_at": "2026-12-17T21:24:48Z"
     }
   ]
 }
