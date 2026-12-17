@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-17T20:19:11.276Z",
+  "timestamp": "2026-12-17T20:25:10.895Z",
   "live": [
     {
       "username": "SciAnts_Streams",
@@ -20,16 +20,16 @@
       "started_at": "2026-12-17T17:28:50Z"
     },
     {
-      "username": "eToThe2iPi",
-      "title": "3D Math Learning for Game Development + Advent of Code (Maybe?)",
-      "game": "Software and Game Development",
-      "started_at": "2026-12-17T18:58:31Z"
-    },
-    {
       "username": "SydHeresy",
       "title": "Let's Get Our Solder On!!!  - Electronics - Synthesizers - Chillin'",
       "game": "Science & Technology",
       "started_at": "2026-12-17T19:01:49Z"
+    },
+    {
+      "username": "eToThe2iPi",
+      "title": "3D Math Learning for Game Development + Advent of Code (Maybe?)",
+      "game": "Software and Game Development",
+      "started_at": "2026-12-17T18:58:31Z"
     },
     {
       "username": "DrAlexanderClarke",
