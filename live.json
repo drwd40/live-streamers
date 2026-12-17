@@ -1,17 +1,11 @@
 {
-  "timestamp": "2026-12-17T04:46:39.314Z",
+  "timestamp": "2026-12-17T04:52:20.350Z",
   "live": [
     {
       "username": "Moohoodles",
       "title": "🪐 Astrobiology & Space  ✨ Finishing OoT Remaster too!",
       "game": "Science & Technology",
       "started_at": "2026-12-17T02:29:02Z"
-    },
-    {
-      "username": "imreallyimportant",
-      "title": "SUBNAUTICA MARATHON",
-      "game": "Just Chatting",
-      "started_at": "2026-12-16T23:03:14Z"
     },
     {
       "username": "SciAnts_Streams",
@@ -26,16 +20,16 @@
       "started_at": "2026-12-17T01:14:07Z"
     },
     {
-      "username": "happyknightmares",
-      "title": "Low energy co-working and fun!! 🎂📝",
-      "game": "Co-working & Studying",
-      "started_at": "2026-12-17T04:20:13Z"
-    },
-    {
       "username": "walkingsticklibrary",
       "title": "New windows in Notre Dame. Nanowaste, and who was Wolfgang Fuchs?",
       "game": "Science & Technology",
       "started_at": "2026-12-17T02:31:19Z"
+    },
+    {
+      "username": "happyknightmares",
+      "title": "Low energy co-working and fun!! 🎂📝",
+      "game": "Co-working & Studying",
+      "started_at": "2026-12-17T04:20:13Z"
     }
   ]
 }
