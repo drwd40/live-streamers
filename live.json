@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-17T20:53:28.448Z",
+  "timestamp": "2026-12-17T20:59:07.204Z",
   "live": [
     {
       "username": "SciAnts_Streams",
@@ -38,16 +38,16 @@
       "started_at": "2026-12-17T20:43:10Z"
     },
     {
-      "username": "DrAlexanderClarke",
-      "title": "Axis Technology Sharing & Capture; why was it never the same as the Allies?",
-      "game": "Just Chatting",
-      "started_at": "2026-12-17T20:01:56Z"
-    },
-    {
       "username": "pencenter",
       "title": "Topology Thursday w Pear! [!fish🎣|!commands💻]",
       "game": "Math",
       "started_at": "2026-12-17T19:59:56Z"
+    },
+    {
+      "username": "DrAlexanderClarke",
+      "title": "Axis Technology Sharing & Capture; why was it never the same as the Allies?",
+      "game": "Just Chatting",
+      "started_at": "2026-12-17T20:01:56Z"
     }
   ]
 }
