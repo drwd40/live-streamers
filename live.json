@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-17T03:54:20.787Z",
+  "timestamp": "2026-12-17T04:00:02.755Z",
   "live": [
     {
       "username": "Moohoodles",
@@ -16,7 +16,7 @@
     {
       "username": "SciAnts_Streams",
       "title": "Monster Hunter Wilds | In game science! Thank you #Capcom for the key | Partner+ 136/300 | !ppp !yt !pod !gala",
-      "game": "Monster Hunter Wilds",
+      "game": "Science & Technology",
       "started_at": "2026-12-17T02:00:21Z"
     },
     {
@@ -26,28 +26,28 @@
       "started_at": "2026-12-17T01:14:07Z"
     },
     {
-      "username": "ActualEducation",
-      "title": "Math & Physics Homework Help | Live Office Hours",
-      "game": "Just Chatting",
-      "started_at": "2026-12-17T02:24:10Z"
-    },
-    {
       "username": "Ask_a_Scientist_Gaming",
       "title": "Dr. Nikki Arrington- Neuroscience of Reading, and Splatter House",
       "game": "Science & Technology",
       "started_at": "2026-12-17T00:57:05Z"
     },
     {
-      "username": "walkingsticklibrary",
-      "title": "New windows in Notre Dame. Nanowaste, and who was Wolfgang Fuchs?",
-      "game": "Science & Technology",
-      "started_at": "2026-12-17T02:31:19Z"
+      "username": "ActualEducation",
+      "title": "Math & Physics Homework Help | Live Office Hours",
+      "game": "Just Chatting",
+      "started_at": "2026-12-17T02:24:10Z"
     },
     {
       "username": "happyknightmares",
       "title": "Low energy co-working and fun!! 🎂📝",
       "game": "Co-working & Studying",
       "started_at": "2026-12-17T03:51:34Z"
+    },
+    {
+      "username": "walkingsticklibrary",
+      "title": "New windows in Notre Dame. Nanowaste, and who was Wolfgang Fuchs?",
+      "game": "Science & Technology",
+      "started_at": "2026-12-17T02:31:19Z"
     }
   ]
 }
