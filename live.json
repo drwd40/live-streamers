@@ -1,12 +1,6 @@
 {
-  "timestamp": "2026-12-17T02:16:24.929Z",
+  "timestamp": "2026-12-17T02:25:06.025Z",
   "live": [
-    {
-      "username": "Paleontologizing",
-      "title": "ANOTHER new theropod dinosaur 🦖🆕💥 + digital sculpting of the famous Cabazon roadside dinosaurs 🦕🦖🚗  (w/ paleontologist Danny Anduza)",
-      "game": "Science & Technology",
-      "started_at": "2026-12-16T21:06:15Z"
-    },
     {
       "username": "imreallyimportant",
       "title": "SUBNAUTICA MARATHON",
@@ -36,6 +30,12 @@
       "title": "Dr. Nikki Arrington- Neuroscience of Reading, and Moving Out",
       "game": "Science & Technology",
       "started_at": "2026-12-17T00:57:05Z"
+    },
+    {
+      "username": "ActualEducation",
+      "title": "Math & Physics Homework Help | Live Office Hours",
+      "game": "Just Chatting",
+      "started_at": "2026-12-17T02:24:10Z"
     }
   ]
 }
