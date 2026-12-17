@@ -1,12 +1,6 @@
 {
-  "timestamp": "2026-12-17T01:01:23.237Z",
+  "timestamp": "2026-12-17T01:12:50.378Z",
   "live": [
-    {
-      "username": "EJ_SA",
-      "title": "EJ's Space and Rocket Revue! 12/16/26",
-      "game": "Science & Technology",
-      "started_at": "2026-12-16T17:11:34Z"
-    },
     {
       "username": "Paleontologizing",
       "title": "ANOTHER new theropod dinosaur 🦖🆕💥 + digital sculpting of the famous Cabazon roadside dinosaurs 🦕🦖🚗  (w/ paleontologist Danny Anduza)",
@@ -20,16 +14,16 @@
       "started_at": "2026-12-16T23:03:14Z"
     },
     {
-      "username": "Ask_a_Scientist_Gaming",
-      "title": "Dr. Nikki Arrington- Neuroscience of Reading, and Marvel Ultimate Alliance 3",
-      "game": "Science & Technology",
-      "started_at": "2026-12-17T00:57:05Z"
-    },
-    {
       "username": "nogre0",
       "title": "why won't 2026 just end already",
       "game": "Just Chatting",
       "started_at": "2026-12-17T01:00:26Z"
+    },
+    {
+      "username": "Ask_a_Scientist_Gaming",
+      "title": "Dr. Nikki Arrington- Neuroscience of Reading, and Marvel Ultimate Alliance 3",
+      "game": "Science & Technology",
+      "started_at": "2026-12-17T00:57:05Z"
     }
   ]
 }
