@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-17T22:43:35.258Z",
+  "timestamp": "2026-12-17T22:49:27.036Z",
   "live": [
     {
       "username": "Paleontologizing",
@@ -32,16 +32,16 @@
       "started_at": "2026-12-17T20:43:10Z"
     },
     {
-      "username": "DrAlexanderClarke",
-      "title": "Axis Technology Sharing & Capture; why was it never the same as the Allies?",
-      "game": "Just Chatting",
-      "started_at": "2026-12-17T20:01:56Z"
-    },
-    {
       "username": "DonFactorial",
       "title": "Answering your math questions and reviewing some mathematical oncology notes",
       "game": "Math",
       "started_at": "2026-12-17T21:24:48Z"
+    },
+    {
+      "username": "DrAlexanderClarke",
+      "title": "Axis Technology Sharing & Capture; why was it never the same as the Allies?",
+      "game": "Just Chatting",
+      "started_at": "2026-12-17T20:01:56Z"
     },
     {
       "username": "SETIInstitute",
