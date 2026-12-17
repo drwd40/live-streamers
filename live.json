@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-17T21:32:58.588Z",
+  "timestamp": "2026-12-17T21:38:37.835Z",
   "live": [
     {
       "username": "SciAnts_Streams",
@@ -20,28 +20,22 @@
       "started_at": "2026-12-17T10:01:22Z"
     },
     {
-      "username": "oh_bother",
-      "title": "Making reverb with medical supplies and a carbon monoxide detector in order to relieve my massive headache, blurred vision, confusion etc",
-      "game": "Science & Technology",
-      "started_at": "2026-12-17T17:28:50Z"
-    },
-    {
       "username": "SydHeresy",
       "title": "Let's Get Our Solder On!!!  - Electronics - Synthesizers - Chillin'",
       "game": "Science & Technology",
       "started_at": "2026-12-17T19:01:49Z"
     },
     {
-      "username": "GeoJim2006",
-      "title": "Rock & Mineral Sorting - Organizing the College Collections 🏔️🪨🔬 !discord !nova !tkf",
-      "game": "Science & Technology",
-      "started_at": "2026-12-17T20:43:10Z"
-    },
-    {
       "username": "eToThe2iPi",
       "title": "Advent of Code: Day 7",
       "game": "Software and Game Development",
       "started_at": "2026-12-17T18:58:31Z"
+    },
+    {
+      "username": "GeoJim2006",
+      "title": "Rock & Mineral Sorting - Organizing the College Collections 🏔️🪨🔬 !discord !nova !tkf",
+      "game": "Science & Technology",
+      "started_at": "2026-12-17T20:43:10Z"
     },
     {
       "username": "DrAlexanderClarke",
