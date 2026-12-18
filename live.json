@@ -1,11 +1,17 @@
 {
-  "timestamp": "2026-12-18T16:29:25.777Z",
+  "timestamp": "2026-12-18T16:36:03.751Z",
   "live": [
     {
       "username": "Zachap",
       "title": "have you tried?",
       "game": "Just Chatting",
       "started_at": "2026-12-18T10:02:12Z"
+    },
+    {
+      "username": "AdamLearnsLive",
+      "title": "Human game design → AI coding (day 155)",
+      "game": "Software and Game Development",
+      "started_at": "2026-12-18T16:29:45Z"
     }
   ]
 }
