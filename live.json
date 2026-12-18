@@ -1,11 +1,17 @@
 {
-  "timestamp": "2026-12-18T19:07:40.979Z",
+  "timestamp": "2026-12-18T19:13:23.070Z",
   "live": [
     {
       "username": "EJ_SA",
       "title": "EJ's Space and Rocket Revue! 12/18/26",
       "game": "Science & Technology",
       "started_at": "2026-12-18T19:03:30Z"
+    },
+    {
+      "username": "ipaintbirbs",
+      "title": "six year stream anniversary + POKEMON FROM MEMORY",
+      "game": "Just Chatting",
+      "started_at": "2026-12-18T19:04:57Z"
     },
     {
       "username": "AdamLearnsLive",
@@ -30,12 +36,6 @@
       "title": "Making reverb with junk, part 2, electronics",
       "game": "Science & Technology",
       "started_at": "2026-12-18T17:20:27Z"
-    },
-    {
-      "username": "ipaintbirbs",
-      "title": "six year stream anniversary + POKEMON FROM MEMORY",
-      "game": "Just Chatting",
-      "started_at": "2026-12-18T19:04:57Z"
     }
   ]
 }
