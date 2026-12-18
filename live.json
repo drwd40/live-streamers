@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-18T00:08:22.462Z",
+  "timestamp": "2026-12-18T00:32:21.101Z",
   "live": [
     {
       "username": "Paleontologizing",
@@ -38,16 +38,16 @@
       "started_at": "2026-12-17T19:01:49Z"
     },
     {
-      "username": "DonFactorial",
-      "title": "Answering your math questions and reviewing some mathematical oncology notes",
-      "game": "Math",
-      "started_at": "2026-12-17T21:24:48Z"
-    },
-    {
       "username": "MelissaInDeNile",
       "title": "More Assassins Creed: Freedom Cry tonight!! Let's take down some ships! ~ Follower Goal: 2499/2600 ~ !socials !beyonddenile",
       "game": "Assassin's Creed: Freedom Cry",
       "started_at": "2026-12-17T23:50:31Z"
+    },
+    {
+      "username": "DonFactorial",
+      "title": "Answering your math questions and reviewing some mathematical oncology notes",
+      "game": "Math",
+      "started_at": "2026-12-17T21:24:48Z"
     }
   ]
 }
