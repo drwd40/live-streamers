@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-18T19:25:21.880Z",
+  "timestamp": "2026-12-18T19:31:10.367Z",
   "live": [
     {
       "username": "ipaintbirbs",
@@ -36,6 +36,12 @@
       "title": "Making reverb with junk, part 2, electronics",
       "game": "Science & Technology",
       "started_at": "2026-12-18T17:20:27Z"
+    },
+    {
+      "username": "eToThe2iPi",
+      "title": "Sixteen: The Season Finale (Episode 26.16)",
+      "game": "Quiz Show",
+      "started_at": "2026-12-18T19:29:55Z"
     }
   ]
 }
