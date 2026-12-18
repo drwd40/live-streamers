@@ -1,17 +1,17 @@
 {
-  "timestamp": "2026-12-18T01:49:27.191Z",
+  "timestamp": "2026-12-18T01:55:17.709Z",
   "live": [
-    {
-      "username": "imreallyimportant",
-      "title": "THE HOUSE AND SENATE OVERWHELMINGLY OVERRIDE TRUMP'S EPSTEIN ACT 2 VETO",
-      "game": "Just Chatting",
-      "started_at": "2026-12-17T22:51:54Z"
-    },
     {
       "username": "Paleontologizing",
       "title": "🦖🆕 YET ANOTHER new theropod dinosaur 🦖🆕🦌 Introducing new anchiornithid Mi mi, then Thursday BIRDSday (w/ paleontologist Danny Anduza)",
       "game": "Science & Technology",
       "started_at": "2026-12-17T21:10:41Z"
+    },
+    {
+      "username": "imreallyimportant",
+      "title": "THE HOUSE AND SENATE OVERWHELMINGLY OVERRIDE TRUMP'S EPSTEIN ACT 2 VETO",
+      "game": "Just Chatting",
+      "started_at": "2026-12-17T22:51:54Z"
     },
     {
       "username": "SciAnts_Streams",
@@ -42,12 +42,6 @@
       "title": "🦈 Marine science of Subnautica 2! | !GWS | !action",
       "game": "Subnautica 2",
       "started_at": "2026-12-18T01:18:01Z"
-    },
-    {
-      "username": "DonFactorial",
-      "title": "Answering your math questions and reviewing some mathematical oncology notes",
-      "game": "Math",
-      "started_at": "2026-12-17T21:24:48Z"
     }
   ]
 }
