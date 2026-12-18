@@ -1,17 +1,17 @@
 {
-  "timestamp": "2026-12-18T23:10:52.416Z",
+  "timestamp": "2026-12-18T23:16:31.516Z",
   "live": [
-    {
-      "username": "ipaintbirbs",
-      "title": "six year stream anniversary + POKEMON FROM MEMORY",
-      "game": "Just Chatting",
-      "started_at": "2026-12-18T19:04:57Z"
-    },
     {
       "username": "JapanesePrintmaking",
       "title": "Making Japanese woodblock prints ... live while you watch ...",
       "game": "Makers & Crafting",
       "started_at": "2026-12-18T22:59:55Z"
+    },
+    {
+      "username": "ipaintbirbs",
+      "title": "six year stream anniversary + POKEMON FROM MEMORY",
+      "game": "Just Chatting",
+      "started_at": "2026-12-18T19:04:57Z"
     },
     {
       "username": "EJ_SA",
@@ -20,16 +20,16 @@
       "started_at": "2026-12-18T22:40:03Z"
     },
     {
-      "username": "AdamLearnsLive",
-      "title": "Human game design → AI coding (day 155½)",
-      "game": "Software and Game Development",
-      "started_at": "2026-12-18T20:59:51Z"
-    },
-    {
       "username": "imreallyimportant",
       "title": "SCHUMER UNVEILS FIRST 100-DAY AGENDA | TALKING TO MR. BEAT @ 6:30 PM EST",
       "game": "Just Chatting",
       "started_at": "2026-12-18T22:50:18Z"
+    },
+    {
+      "username": "AdamLearnsLive",
+      "title": "Human game design → AI coding (day 155½)",
+      "game": "Software and Game Development",
+      "started_at": "2026-12-18T20:59:51Z"
     },
     {
       "username": "shnaff",
