@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-18T02:24:27.578Z",
+  "timestamp": "2026-12-18T02:30:04.210Z",
   "live": [
     {
       "username": "SciAnts_Streams",
@@ -14,16 +14,16 @@
       "started_at": "2026-12-18T01:00:09Z"
     },
     {
-      "username": "SydHeresy",
-      "title": "Let's Get Our Solder On!!!  - Electronics - Synthesizers - Chillin'",
-      "game": "Science & Technology",
-      "started_at": "2026-12-17T19:01:49Z"
-    },
-    {
       "username": "Nerduino",
       "title": "Thursday night science nerding!🚀 PhD Astronomer and former NASA guy!🛰️🚀🔭",
       "game": "Science & Technology",
       "started_at": "2026-12-18T01:56:30Z"
+    },
+    {
+      "username": "SydHeresy",
+      "title": "Let's Get Our Solder On!!!  - Electronics - Synthesizers - Chillin'",
+      "game": "Science & Technology",
+      "started_at": "2026-12-17T19:01:49Z"
     },
     {
       "username": "MelissaInDeNile",
