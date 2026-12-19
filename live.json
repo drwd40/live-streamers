@@ -1,17 +1,17 @@
 {
-  "timestamp": "2026-12-19T04:18:32.198Z",
+  "timestamp": "2026-12-19T04:24:25.082Z",
   "live": [
-    {
-      "username": "AstroCanuck",
-      "title": "Week's End Catch-up: Space News - Gift Subs 35% off - !continental studs for all | !drop !tkf",
-      "game": "Science & Technology",
-      "started_at": "2026-12-19T01:00:09Z"
-    },
     {
       "username": "SciAnts_Streams",
       "title": "SciAnts News | New species, social spiders, cancer detection, gene loss, pigeons and more! | Partner+ 160/300 | !ppp !yt !pod !gala",
       "game": "Science & Technology",
       "started_at": "2026-12-19T02:17:53Z"
+    },
+    {
+      "username": "AstroCanuck",
+      "title": "Week's End Catch-up: Space News - Gift Subs 35% off - !continental studs for all | !drop !tkf",
+      "game": "Science & Technology",
+      "started_at": "2026-12-19T01:00:09Z"
     }
   ]
 }
