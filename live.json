@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-19T17:08:02.952Z",
+  "timestamp": "2026-12-19T17:13:34.538Z",
   "live": [
     {
       "username": "TinyToxicTofu",
@@ -12,6 +12,12 @@
       "title": "gday.",
       "game": "Just Chatting",
       "started_at": "2026-12-19T10:04:18Z"
+    },
+    {
+      "username": "eToThe2iPi",
+      "title": "Math/Ed Q&A + Chat + What's Coming in 2027?",
+      "game": "Math",
+      "started_at": "2026-12-19T17:09:14Z"
     }
   ]
 }
