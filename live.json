@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-19T05:45:21.242Z",
+  "timestamp": "2026-12-19T05:51:01.400Z",
   "live": [
     {
       "username": "Moohoodles",
@@ -12,6 +12,12 @@
       "title": "SciAnts News | New species, social spiders, cancer detection, gene loss, pigeons and more! | Partner+ 160/300 | !ppp !yt !pod !gala",
       "game": "Science & Technology",
       "started_at": "2026-12-19T02:17:53Z"
+    },
+    {
+      "username": "DrMick",
+      "title": "Therapist Plays Ocarina of Time: Part 7",
+      "game": "The Legend of Zelda: Ocarina of Time",
+      "started_at": "2026-12-19T05:48:37Z"
     }
   ]
 }
