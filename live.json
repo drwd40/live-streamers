@@ -1,17 +1,17 @@
 {
-  "timestamp": "2026-12-19T04:58:46.442Z",
+  "timestamp": "2026-12-19T05:09:40.695Z",
   "live": [
-    {
-      "username": "SciAnts_Streams",
-      "title": "SciAnts News | New species, social spiders, cancer detection, gene loss, pigeons and more! | Partner+ 160/300 | !ppp !yt !pod !gala",
-      "game": "Science & Technology",
-      "started_at": "2026-12-19T02:17:53Z"
-    },
     {
       "username": "Moohoodles",
       "title": "🪐 Astrobiology & Space News! ✨",
       "game": "Science & Technology",
       "started_at": "2026-12-19T04:44:34Z"
+    },
+    {
+      "username": "SciAnts_Streams",
+      "title": "SciAnts News | New species, social spiders, cancer detection, gene loss, pigeons and more! | Partner+ 160/300 | !ppp !yt !pod !gala",
+      "game": "Science & Technology",
+      "started_at": "2026-12-19T02:17:53Z"
     }
   ]
 }
