@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-20T16:36:30.882Z",
+  "timestamp": "2026-12-20T16:42:15.359Z",
   "live": [
     {
       "username": "TinyToxicTofu",
@@ -14,28 +14,28 @@
       "started_at": "2026-12-20T15:00:16Z"
     },
     {
-      "username": "Zachap",
-      "title": "i'll watch the new hbomberguy once stream have been up for what, 4hrs? so everyone has time to join or w/e",
-      "game": "Just Chatting",
-      "started_at": "2026-12-20T10:02:52Z"
-    },
-    {
       "username": "ArchitectureTV",
       "title": "QUEBEC CITY CANADA Christmas | Exploring Old Quebec City, Historic Buildings & Christmas Markets",
       "game": "IRL",
       "started_at": "2026-12-20T16:15:02Z"
     },
     {
-      "username": "LumiRue",
-      "title": "Oddly Specific Intimacy Submissions | Pokeopeia",
+      "username": "Zachap",
+      "title": "i'll watch the new hbomberguy once stream have been up for what, 4hrs? so everyone has time to join or w/e",
       "game": "Just Chatting",
-      "started_at": "2026-12-20T15:16:31Z"
+      "started_at": "2026-12-20T10:02:52Z"
     },
     {
       "username": "DrawCuriosity",
       "title": "🏠SPECIAL STREAM - Painting Drosophila melanogaster together! LAST CHANCE TO VOTE FOR ME ON UNDERGROUND STREAMER AWARDS! ✨🐏!tier2 !tier3",
       "game": "Science & Technology",
       "started_at": "2026-12-20T15:19:07Z"
+    },
+    {
+      "username": "LumiRue",
+      "title": "Oddly Specific Intimacy Submissions | Pokeopeia",
+      "game": "Just Chatting",
+      "started_at": "2026-12-20T15:16:31Z"
     }
   ]
 }
