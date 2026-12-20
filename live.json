@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-19T23:58:34.582Z",
+  "timestamp": "2026-12-20T00:26:44.122Z",
   "live": [
     {
       "username": "AstroCanuck",
@@ -8,22 +8,10 @@
       "started_at": "2026-12-19T22:59:45Z"
     },
     {
-      "username": "Zachap",
-      "title": "gday.",
-      "game": "Just Chatting",
-      "started_at": "2026-12-19T10:04:18Z"
-    },
-    {
       "username": "SydHeresy",
       "title": "More NLC Spectrum Shaper - Synthesizers - Soldering - Rockin'",
       "game": "Science & Technology",
       "started_at": "2026-12-19T19:30:10Z"
-    },
-    {
-      "username": "DonFactorial",
-      "title": "Answering your math questions and doing... something... probably",
-      "game": "Math",
-      "started_at": "2026-12-19T19:56:56Z"
     }
   ]
 }
