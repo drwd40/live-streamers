@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-21T17:49:03.600Z",
+  "timestamp": "2026-12-21T17:54:37.835Z",
   "live": [
     {
       "username": "Maya",
@@ -26,16 +26,16 @@
       "started_at": "2026-12-21T16:29:23Z"
     },
     {
-      "username": "Zachap",
-      "title": "spectacles are why we are stuck here, yet people still promote them :(",
-      "game": "Just Chatting",
-      "started_at": "2026-12-21T10:02:47Z"
-    },
-    {
       "username": "DrawCuriosity",
       "title": "🏠SPECIAL STREAM -Finishing painting Drosophila melanogaster together!  ✨🐏!tier2 !tier3",
       "game": "Art",
       "started_at": "2026-12-21T15:55:26Z"
+    },
+    {
+      "username": "Zachap",
+      "title": "spectacles are why we are stuck here, yet people still promote them :(",
+      "game": "Just Chatting",
+      "started_at": "2026-12-21T10:02:47Z"
     }
   ]
 }
