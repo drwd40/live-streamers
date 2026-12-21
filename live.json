@@ -1,11 +1,17 @@
 {
-  "timestamp": "2026-12-21T16:28:55.759Z",
+  "timestamp": "2026-12-21T16:36:13.552Z",
   "live": [
     {
       "username": "EJ_SA",
       "title": "EJ's Moon Base Update: December 2026 Coverage! 12/21/26 (PART 2)",
       "game": "Science & Technology",
       "started_at": "2026-12-21T15:17:09Z"
+    },
+    {
+      "username": "Maya",
+      "title": "WE ARE REBRANDING🧡 @alveus",
+      "game": "Just Chatting",
+      "started_at": "2026-12-21T16:31:57Z"
     },
     {
       "username": "ArchitectureTV",
@@ -24,6 +30,12 @@
       "title": "🏠SPECIAL STREAM -Finishing painting Drosophila melanogaster together!  ✨🐏!tier2 !tier3",
       "game": "Science & Technology",
       "started_at": "2026-12-21T15:55:26Z"
+    },
+    {
+      "username": "AdamLearnsLive",
+      "title": "Developing \"Stuck in a Broken Tutorial\" (day 156)",
+      "game": "Software and Game Development",
+      "started_at": "2026-12-21T16:29:23Z"
     }
   ]
 }
