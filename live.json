@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-21T15:16:25.457Z",
+  "timestamp": "2026-12-21T15:22:55.484Z",
   "live": [
     {
       "username": "ArchitectureTV",
@@ -18,6 +18,12 @@
       "title": "Making the FF7 Elevator Manip Free | Testing the new tool live | Final Fantasy VII | !sando £56/£1,000",
       "game": "FINAL FANTASY VII",
       "started_at": "2026-12-21T10:09:33Z"
+    },
+    {
+      "username": "EJ_SA",
+      "title": "EJ's Moon Base Update: December 2026 Coverage! 12/21/26",
+      "game": "Science & Technology",
+      "started_at": "2026-12-21T15:17:09Z"
     }
   ]
 }
