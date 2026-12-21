@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-21T12:46:28.885Z",
+  "timestamp": "2026-12-21T12:52:09.302Z",
   "live": [
     {
       "username": "Zachap",
@@ -12,6 +12,12 @@
       "title": "Making the FF7 Elevator Manip Free | Testing the new tool live | Final Fantasy VII | !sando £56/£1,000",
       "game": "FINAL FANTASY VII",
       "started_at": "2026-12-21T10:09:33Z"
+    },
+    {
+      "username": "leioslabs",
+      "title": "Math animations",
+      "game": "Science & Technology",
+      "started_at": "2026-12-21T12:47:45Z"
     }
   ]
 }
