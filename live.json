@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-22T03:22:45.189Z",
+  "timestamp": "2026-12-22T03:28:50.818Z",
   "live": [
     {
       "username": "EJ_SA",
@@ -12,6 +12,12 @@
       "title": "Grumpy/cheer-up Christmastime co-working stream - working on design, autism and synesthesia presentation 🎄📝 (Pomodoro🍅- may ignore chat)",
       "game": "Co-working & Studying",
       "started_at": "2026-12-22T02:57:25Z"
+    },
+    {
+      "username": "Moohoodles",
+      "title": "🪐 Astrobiology & Space News! ✨",
+      "game": "Science & Technology",
+      "started_at": "2026-12-22T03:28:06Z"
     }
   ]
 }
