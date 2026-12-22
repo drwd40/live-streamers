@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-22T19:39:08.724Z",
+  "timestamp": "2026-12-22T19:44:55.795Z",
   "live": [
     {
       "username": "EJ_SA",
@@ -20,12 +20,6 @@
       "started_at": "2026-12-22T16:28:45Z"
     },
     {
-      "username": "SciAnts_Streams",
-      "title": "SciAnts IRL | Georgia Aquarium | Partner+ 213/300 | !ppp !yt !pod !gala",
-      "game": "IRL",
-      "started_at": "2026-12-22T18:57:16Z"
-    },
-    {
       "username": "Zachap",
       "title": "education in the 21st century",
       "game": "Just Chatting",
@@ -38,12 +32,6 @@
       "started_at": "2026-12-22T17:37:21Z"
     },
     {
-      "username": "vul100",
-      "title": "Tuesday December 22nd @ 2:30pm EST: Songs for the Season",
-      "game": "Science & Technology",
-      "started_at": "2026-12-22T19:31:52Z"
-    },
-    {
       "username": "GeoJim2006",
       "title": "Last Day in the Geology Lab before Winter Break! 🎄🎅☃️🏔️🪨🔬 !discord !nova !tkf",
       "game": "Science & Technology",
@@ -54,6 +42,18 @@
       "title": "Solder All The Way! - Synthesizers - Electronics - Q&A",
       "game": "Science & Technology",
       "started_at": "2026-12-22T19:30:12Z"
+    },
+    {
+      "username": "vul100",
+      "title": "Tuesday December 22nd @ 2:30pm EST: Songs for the Season",
+      "game": "Science & Technology",
+      "started_at": "2026-12-22T19:31:52Z"
+    },
+    {
+      "username": "SciAnts_Streams",
+      "title": "SciAnts IRL | Georgia Aquarium | Partner+ 213/300 | !ppp !yt !pod !gala",
+      "game": "IRL",
+      "started_at": "2026-12-22T19:43:51Z"
     }
   ]
 }
