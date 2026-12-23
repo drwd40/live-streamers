@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-23T01:35:23.686Z",
+  "timestamp": "2026-12-23T01:41:34.017Z",
   "live": [
     {
       "username": "Paleontologizing",
@@ -32,22 +32,16 @@
       "started_at": "2026-12-23T01:14:45Z"
     },
     {
-      "username": "MelissaInDeNile",
-      "title": "Happy Holiday Stream Everyone!! Let's Tidy Up Santa's Workshop and celebrate the season! ~ Follower Goal: 2508/2600 ~ !socials !beyonddenile",
-      "game": "Tidy Up Christmas Shop",
-      "started_at": "2026-12-22T23:50:22Z"
-    },
-    {
       "username": "SharkG33k",
       "title": "Use your voice to protect the ocean! | Interview with David McGuire at 9 EST | !GWS | !action",
       "game": "Science & Technology",
       "started_at": "2026-12-23T01:07:10Z"
     },
     {
-      "username": "Ask_a_Scientist_Gaming",
-      "title": "Drs. Hanson and DePrince- SMB 2 Speedrun Fun (chemistry optional)",
-      "game": "Science & Technology",
-      "started_at": "2026-12-23T00:21:14Z"
+      "username": "MelissaInDeNile",
+      "title": "Happy Holiday Stream Everyone!! Let's Tidy Up Santa's Workshop and celebrate the season! ~ Follower Goal: 2508/2600 ~ !socials !beyonddenile",
+      "game": "Tidy Up Christmas Shop",
+      "started_at": "2026-12-22T23:50:22Z"
     },
     {
       "username": "nSimplexPachinko",
@@ -59,7 +53,13 @@
       "username": "pencenter",
       "title": "Multiworld Run (ALttP / SMW) [!fish🎣|!commands💻]",
       "game": "Retro",
-      "started_at": "2026-12-23T01:34:38Z"
+      "started_at": "2026-12-23T01:36:07Z"
+    },
+    {
+      "username": "Ask_a_Scientist_Gaming",
+      "title": "Drs. Hanson and DePrince- SMB 2 Speedrun Fun (chemistry optional)",
+      "game": "Science & Technology",
+      "started_at": "2026-12-23T00:21:14Z"
     }
   ]
 }
