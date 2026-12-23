@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-23T15:35:41.338Z",
+  "timestamp": "2026-12-23T15:41:17.696Z",
   "live": [
     {
       "username": "Zachap",
@@ -8,16 +8,16 @@
       "started_at": "2026-12-23T10:02:41Z"
     },
     {
-      "username": "Nerduino",
-      "title": "Coffee with Nerduino.  🍵🚀 PhD Astronomer and former NASA guy!🛰️🚀🔭",
-      "game": "Science & Technology",
-      "started_at": "2026-12-23T13:59:26Z"
-    },
-    {
       "username": "csharpfritz",
       "title": "Holiday Tradition with AI and DayFrame",
       "game": "Software and Game Development",
       "started_at": "2026-12-23T15:07:45Z"
+    },
+    {
+      "username": "Nerduino",
+      "title": "Coffee with Nerduino.  🍵🚀 PhD Astronomer and former NASA guy!🛰️🚀🔭",
+      "game": "Science & Technology",
+      "started_at": "2026-12-23T13:59:26Z"
     },
     {
       "username": "IrishJohnGames",
