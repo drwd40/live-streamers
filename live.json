@@ -1,12 +1,6 @@
 {
-  "timestamp": "2026-12-23T16:59:20.497Z",
+  "timestamp": "2026-12-23T17:10:05.715Z",
   "live": [
-    {
-      "username": "AdamLearnsLive",
-      "title": "Game design (game #15, I think?) - RetroReset (day 158)",
-      "game": "Software and Game Development",
-      "started_at": "2026-12-23T16:29:24Z"
-    },
     {
       "username": "Zachap",
       "title": "the wealthy send the working class to die for empire",
@@ -24,6 +18,12 @@
       "title": "🍀The 12 streams of christmas?! | !devchats !category !rop !discord",
       "game": "Red Dead Redemption II",
       "started_at": "2026-12-23T15:35:07Z"
+    },
+    {
+      "username": "AdamLearnsLive",
+      "title": "Game design (game #15, I think?) - RetroReset (day 158)",
+      "game": "Software and Game Development",
+      "started_at": "2026-12-23T16:29:24Z"
     },
     {
       "username": "csharpfritz",
