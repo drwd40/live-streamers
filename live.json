@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-23T21:50:08.766Z",
+  "timestamp": "2026-12-23T21:55:41.840Z",
   "live": [
     {
       "username": "EJ_SA",
@@ -32,22 +32,16 @@
       "started_at": "2026-12-23T20:40:59Z"
     },
     {
-      "username": "Zachap",
-      "title": "35% OFF :O",
-      "game": "Just Chatting",
-      "started_at": "2026-12-23T10:02:41Z"
-    },
-    {
       "username": "DrawCuriosity",
       "title": "🏠Chatting & arting with @courtneyvisser  ✨🐏!tier2 !tier3",
       "game": "Art",
       "started_at": "2026-12-23T15:44:18Z"
     },
     {
-      "username": "SciAnts_Streams",
-      "title": "SciAnts IRL | First time to buc-ees! | Partner+ 230/300 | !ppp !yt !pod !gala",
-      "game": "IRL",
-      "started_at": "2026-12-23T20:45:31Z"
+      "username": "Zachap",
+      "title": "35% OFF :O",
+      "game": "Just Chatting",
+      "started_at": "2026-12-23T10:02:41Z"
     },
     {
       "username": "Stephen_Wolfram",
@@ -60,12 +54,6 @@
       "title": "Therapist Plays Ocarina of Time: Part 8",
       "game": "The Legend of Zelda: Ocarina of Time",
       "started_at": "2026-12-23T21:04:07Z"
-    },
-    {
-      "username": "happyknightmares",
-      "title": "Final stretch Christmastime co-working stream - working on design, autism and synesthesia presentation 🎄📝 (Pomodoro🍅- may ignore chat)",
-      "game": "Co-working & Studying",
-      "started_at": "2026-12-23T20:48:55Z"
     }
   ]
 }
