@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-23T14:53:23.493Z",
+  "timestamp": "2026-12-23T15:10:02.083Z",
   "live": [
     {
       "username": "Zachap",
@@ -12,6 +12,12 @@
       "title": "Coffee with Nerduino.  🍵🚀 PhD Astronomer and former NASA guy!🛰️🚀🔭",
       "game": "Science & Technology",
       "started_at": "2026-12-23T13:59:26Z"
+    },
+    {
+      "username": "csharpfritz",
+      "title": "Holiday Tradition with AI and DayFrame",
+      "game": "Software and Game Development",
+      "started_at": "2026-12-23T15:07:45Z"
     }
   ]
 }
