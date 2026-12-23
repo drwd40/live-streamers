@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-23T21:21:25.362Z",
+  "timestamp": "2026-12-23T21:27:00.066Z",
   "live": [
     {
       "username": "EJ_SA",
@@ -20,10 +20,10 @@
       "started_at": "2026-12-23T20:00:32Z"
     },
     {
-      "username": "SciAnts_Streams",
-      "title": "SciAnts IRL | First time to buc-ees! | Partner+ 230/300 | !ppp !yt !pod !gala",
-      "game": "IRL",
-      "started_at": "2026-12-23T20:45:31Z"
+      "username": "Zachap",
+      "title": "35% OFF :O",
+      "game": "Just Chatting",
+      "started_at": "2026-12-23T10:02:41Z"
     },
     {
       "username": "AdamLearnsLive",
@@ -38,12 +38,6 @@
       "started_at": "2026-12-23T15:44:18Z"
     },
     {
-      "username": "Zachap",
-      "title": "35% OFF :O",
-      "game": "Just Chatting",
-      "started_at": "2026-12-23T10:02:41Z"
-    },
-    {
       "username": "Stephen_Wolfram",
       "title": "Future of Science & Technology Q&A (December 23, 2026)",
       "game": "Science & Technology",
@@ -54,6 +48,18 @@
       "title": "Therapist Plays Ocarina of Time: Part 8",
       "game": "The Legend of Zelda: Ocarina of Time",
       "started_at": "2026-12-23T21:04:07Z"
+    },
+    {
+      "username": "SciAnts_Streams",
+      "title": "SciAnts IRL | First time to buc-ees! | Partner+ 230/300 | !ppp !yt !pod !gala",
+      "game": "IRL",
+      "started_at": "2026-12-23T20:45:31Z"
+    },
+    {
+      "username": "Paleontologizing",
+      "title": "🎄🦕 Let's talk DINOSAURS 🦖🎄 Fossil science news and viewer Q&A (w/ paleontologist Danny Anduza) ⚠ Last stream of the week",
+      "game": "Science & Technology",
+      "started_at": "2026-12-23T21:23:29Z"
     },
     {
       "username": "happyknightmares",
