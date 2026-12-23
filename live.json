@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-23T00:57:25.762Z",
+  "timestamp": "2026-12-23T01:07:38.066Z",
   "live": [
     {
       "username": "Paleontologizing",
@@ -18,6 +18,12 @@
       "title": "ADAM MOCKLER VS. ANDREW WILSON",
       "game": "Just Chatting",
       "started_at": "2026-12-22T22:50:01Z"
+    },
+    {
+      "username": "AstroCanuck",
+      "title": "Astro's Po'Pourri: Space Chat & Nerdy Talk - Gift Subs 35% off - !continental studs for all | !drop !tkf",
+      "game": "Science & Technology",
+      "started_at": "2026-12-23T01:00:27Z"
     },
     {
       "username": "SydHeresy",
@@ -48,6 +54,12 @@
       "title": "Drs. Hanson and DePrince- SMB 2 Speedrun Fun (chemistry optional)",
       "game": "Science & Technology",
       "started_at": "2026-12-23T00:21:14Z"
+    },
+    {
+      "username": "SharkG33k",
+      "title": "Use your voice to protect the ocean! | Interview with David McGuire at 9 EST | !GWS | !action",
+      "game": "Science & Technology",
+      "started_at": "2026-12-23T01:07:10Z"
     }
   ]
 }
