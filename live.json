@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-23T20:25:32.475Z",
+  "timestamp": "2026-12-23T20:31:27.806Z",
   "live": [
     {
       "username": "EJ_SA",
@@ -21,21 +21,21 @@
     },
     {
       "username": "Zachap",
-      "title": "the wealthy send the working class to die for empire",
+      "title": "35% OFF :O",
       "game": "Just Chatting",
       "started_at": "2026-12-23T10:02:41Z"
-    },
-    {
-      "username": "SciAnts_Streams",
-      "title": "SciAnts IRL | First time to buc-ees! | Partner+ 230/300 | !ppp !yt !pod !gala",
-      "game": "IRL",
-      "started_at": "2026-12-23T20:03:00Z"
     },
     {
       "username": "DrawCuriosity",
       "title": "🏠Chatting & arting with @courtneyvisser  ✨🐏!tier2 !tier3",
       "game": "Art",
       "started_at": "2026-12-23T15:44:18Z"
+    },
+    {
+      "username": "SciAnts_Streams",
+      "title": "SciAnts IRL | First time to buc-ees! | Partner+ 230/300 | !ppp !yt !pod !gala",
+      "game": "IRL",
+      "started_at": "2026-12-23T20:03:00Z"
     }
   ]
 }
