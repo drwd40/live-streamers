@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-23T22:11:09.522Z",
+  "timestamp": "2026-12-23T22:17:02.743Z",
   "live": [
     {
       "username": "EJ_SA",
@@ -38,16 +38,16 @@
       "started_at": "2026-12-23T20:40:59Z"
     },
     {
-      "username": "DrawCuriosity",
-      "title": "🏠Chatting & arting with @courtneyvisser  ✨🐏!tier2 !tier3",
-      "game": "Art",
-      "started_at": "2026-12-23T15:44:18Z"
-    },
-    {
       "username": "Zachap",
       "title": "35% OFF :O",
       "game": "Just Chatting",
       "started_at": "2026-12-23T10:02:41Z"
+    },
+    {
+      "username": "DrawCuriosity",
+      "title": "🏠Chatting & arting with @courtneyvisser  ✨🐏!tier2 !tier3",
+      "game": "Art",
+      "started_at": "2026-12-23T15:44:18Z"
     },
     {
       "username": "Stephen_Wolfram",
