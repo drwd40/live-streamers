@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-23T16:10:47.573Z",
+  "timestamp": "2026-12-23T16:17:40.123Z",
   "live": [
     {
       "username": "Zachap",
@@ -8,28 +8,28 @@
       "started_at": "2026-12-23T10:02:41Z"
     },
     {
-      "username": "csharpfritz",
-      "title": "Holiday Tradition with AI and DayFrame",
-      "game": "Software and Game Development",
-      "started_at": "2026-12-23T15:07:45Z"
-    },
-    {
       "username": "Nerduino",
       "title": "Coffee with Nerduino.  🍵🚀 PhD Astronomer and former NASA guy!🛰️🚀🔭",
       "game": "Science & Technology",
       "started_at": "2026-12-23T13:59:26Z"
     },
     {
-      "username": "DrawCuriosity",
-      "title": "🏠Chatting & arting with @courtneyvisser  ✨🐏!tier2 !tier3",
-      "game": "Just Chatting",
-      "started_at": "2026-12-23T15:44:18Z"
+      "username": "csharpfritz",
+      "title": "Holiday Tradition with AI and DayFrame",
+      "game": "Software and Game Development",
+      "started_at": "2026-12-23T15:07:45Z"
     },
     {
       "username": "IrishJohnGames",
       "title": "🍀The 12 streams of christmas?! | !devchats !category !rop !discord",
       "game": "Red Dead Redemption II",
       "started_at": "2026-12-23T15:35:07Z"
+    },
+    {
+      "username": "DrawCuriosity",
+      "title": "🏠Chatting & arting with @courtneyvisser  ✨🐏!tier2 !tier3",
+      "game": "Just Chatting",
+      "started_at": "2026-12-23T15:44:18Z"
     }
   ]
 }
