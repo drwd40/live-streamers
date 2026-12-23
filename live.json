@@ -1,12 +1,6 @@
 {
-  "timestamp": "2026-12-23T16:53:35.370Z",
+  "timestamp": "2026-12-23T16:59:20.497Z",
   "live": [
-    {
-      "username": "Zachap",
-      "title": "the wealthy send the working class to die for empire",
-      "game": "Just Chatting",
-      "started_at": "2026-12-23T10:02:41Z"
-    },
     {
       "username": "AdamLearnsLive",
       "title": "Game design (game #15, I think?) - RetroReset (day 158)",
@@ -14,16 +8,22 @@
       "started_at": "2026-12-23T16:29:24Z"
     },
     {
-      "username": "IrishJohnGames",
-      "title": "🍀The 12 streams of christmas?! | !devchats !category !rop !discord",
-      "game": "Red Dead Redemption II",
-      "started_at": "2026-12-23T15:35:07Z"
+      "username": "Zachap",
+      "title": "the wealthy send the working class to die for empire",
+      "game": "Just Chatting",
+      "started_at": "2026-12-23T10:02:41Z"
     },
     {
       "username": "DrawCuriosity",
       "title": "🏠Chatting & arting with @courtneyvisser  ✨🐏!tier2 !tier3",
       "game": "Just Chatting",
       "started_at": "2026-12-23T15:44:18Z"
+    },
+    {
+      "username": "IrishJohnGames",
+      "title": "🍀The 12 streams of christmas?! | !devchats !category !rop !discord",
+      "game": "Red Dead Redemption II",
+      "started_at": "2026-12-23T15:35:07Z"
     },
     {
       "username": "csharpfritz",
