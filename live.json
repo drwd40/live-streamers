@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-23T17:39:51.830Z",
+  "timestamp": "2026-12-23T17:45:18.654Z",
   "live": [
     {
       "username": "Zachap",
@@ -8,16 +8,16 @@
       "started_at": "2026-12-23T10:02:41Z"
     },
     {
-      "username": "DrawCuriosity",
-      "title": "🏠Chatting & arting with @courtneyvisser  ✨🐏!tier2 !tier3",
-      "game": "Just Chatting",
-      "started_at": "2026-12-23T15:44:18Z"
-    },
-    {
       "username": "AdamLearnsLive",
       "title": "Game design (game #15, I think?) - RetroReset (day 158)",
       "game": "Software and Game Development",
       "started_at": "2026-12-23T16:29:24Z"
+    },
+    {
+      "username": "DrawCuriosity",
+      "title": "🏠Chatting & arting with @courtneyvisser  ✨🐏!tier2 !tier3",
+      "game": "Just Chatting",
+      "started_at": "2026-12-23T15:44:18Z"
     },
     {
       "username": "csharpfritz",
