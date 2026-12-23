@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-23T20:37:14.101Z",
+  "timestamp": "2026-12-23T20:42:51.328Z",
   "live": [
     {
       "username": "EJ_SA",
@@ -20,12 +20,6 @@
       "started_at": "2026-12-23T20:00:32Z"
     },
     {
-      "username": "SciAnts_Streams",
-      "title": "SciAnts IRL | First time to buc-ees! | Partner+ 230/300 | !ppp !yt !pod !gala",
-      "game": "IRL",
-      "started_at": "2026-12-23T20:03:00Z"
-    },
-    {
       "username": "Zachap",
       "title": "35% OFF :O",
       "game": "Just Chatting",
@@ -38,10 +32,22 @@
       "started_at": "2026-12-23T15:44:18Z"
     },
     {
+      "username": "SciAnts_Streams",
+      "title": "SciAnts IRL | First time to buc-ees! | Partner+ 230/300 | !ppp !yt !pod !gala",
+      "game": "IRL",
+      "started_at": "2026-12-23T20:03:00Z"
+    },
+    {
       "username": "Stephen_Wolfram",
       "title": "Future of Science & Technology Q&A (December 23, 2026)",
       "game": "Science & Technology",
       "started_at": "2026-12-23T20:32:35Z"
+    },
+    {
+      "username": "AdamLearnsLive",
+      "title": "Game design this afternoon (day 158½)",
+      "game": "Software and Game Development",
+      "started_at": "2026-12-23T20:40:59Z"
     }
   ]
 }
