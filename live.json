@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-24T21:59:01.286Z",
+  "timestamp": "2026-12-24T22:09:36.078Z",
   "live": [
     {
       "username": "ArchitectureTV",
@@ -26,6 +26,12 @@
       "started_at": "2026-12-24T21:10:27Z"
     },
     {
+      "username": "Nerduino",
+      "title": "🎄❄️🎅It's the Holiday Party - Come get your Nerd on! 🌲 🍵🚀 PhD Astronomer and former NASA guy!🛰️🚀🔭",
+      "game": "Science & Technology",
+      "started_at": "2026-12-24T21:55:09Z"
+    },
+    {
       "username": "DrAlexanderClarke",
       "title": "How do you choose a Supreme Commander for Overlord",
       "game": "Just Chatting",
@@ -36,12 +42,6 @@
       "title": "Today we're just playing random stuff because we feel like it",
       "game": "Later Alligator",
       "started_at": "2026-12-24T21:13:26Z"
-    },
-    {
-      "username": "Nerduino",
-      "title": "🎄❄️🎅It's the Holiday Party - Come get your Nerd on! 🌲 🍵🚀 PhD Astronomer and former NASA guy!🛰️🚀🔭",
-      "game": "Science & Technology",
-      "started_at": "2026-12-24T21:55:09Z"
     }
   ]
 }
