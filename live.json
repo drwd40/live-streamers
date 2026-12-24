@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-24T21:53:28.856Z",
+  "timestamp": "2026-12-24T21:59:01.286Z",
   "live": [
     {
       "username": "ArchitectureTV",
@@ -36,6 +36,12 @@
       "title": "Today we're just playing random stuff because we feel like it",
       "game": "Later Alligator",
       "started_at": "2026-12-24T21:13:26Z"
+    },
+    {
+      "username": "Nerduino",
+      "title": "🎄❄️🎅It's the Holiday Party - Come get your Nerd on! 🌲 🍵🚀 PhD Astronomer and former NASA guy!🛰️🚀🔭",
+      "game": "Science & Technology",
+      "started_at": "2026-12-24T21:55:09Z"
     }
   ]
 }
