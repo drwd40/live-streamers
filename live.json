@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-24T22:09:36.078Z",
+  "timestamp": "2026-12-24T22:15:28.023Z",
   "live": [
     {
       "username": "ArchitectureTV",
@@ -20,16 +20,16 @@
       "started_at": "2026-12-24T20:14:06Z"
     },
     {
-      "username": "SydHeresy",
-      "title": "It's Beginning to Look a Lot Like Soldering - Electronics - Synthesizers - Chillin'",
-      "game": "Science & Technology",
-      "started_at": "2026-12-24T21:10:27Z"
-    },
-    {
       "username": "Nerduino",
       "title": "🎄❄️🎅It's the Holiday Party - Come get your Nerd on! 🌲 🍵🚀 PhD Astronomer and former NASA guy!🛰️🚀🔭",
       "game": "Science & Technology",
       "started_at": "2026-12-24T21:55:09Z"
+    },
+    {
+      "username": "SydHeresy",
+      "title": "It's Beginning to Look a Lot Like Soldering - Electronics - Synthesizers - Chillin'",
+      "game": "Science & Technology",
+      "started_at": "2026-12-24T21:10:27Z"
     },
     {
       "username": "DrAlexanderClarke",
