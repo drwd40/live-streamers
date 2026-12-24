@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-24T00:58:16.562Z",
+  "timestamp": "2026-12-24T01:10:15.661Z",
   "live": [
     {
       "username": "EJ_SA",
@@ -30,6 +30,18 @@
       "title": "35% OFF :O",
       "game": "Just Chatting",
       "started_at": "2026-12-23T10:02:41Z"
+    },
+    {
+      "username": "SharkG33k",
+      "title": "Last stream of the holiday season! | !GWS | !action",
+      "game": "Science & Technology",
+      "started_at": "2026-12-24T00:58:32Z"
+    },
+    {
+      "username": "nogre0",
+      "title": "tis the season. philosophizzy !vfp",
+      "game": "Just Chatting",
+      "started_at": "2026-12-24T01:00:10Z"
     }
   ]
 }
