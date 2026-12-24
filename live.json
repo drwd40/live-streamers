@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-24T21:07:59.988Z",
+  "timestamp": "2026-12-24T21:13:35.600Z",
   "live": [
     {
       "username": "ArchitectureTV",
@@ -36,6 +36,12 @@
       "title": "How do you choose a Supreme Commander for Overlord",
       "game": "Just Chatting",
       "started_at": "2026-12-24T20:40:19Z"
+    },
+    {
+      "username": "SydHeresy",
+      "title": "It's Beginning to Look a Lot Like Soldering - Electronics - Synthesizers - Chillin'",
+      "game": "Science & Technology",
+      "started_at": "2026-12-24T21:10:27Z"
     }
   ]
 }
