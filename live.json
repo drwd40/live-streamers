@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-25T01:00:16.734Z",
+  "timestamp": "2026-12-25T01:12:06.684Z",
   "live": [
     {
       "username": "imreallyimportant",
@@ -24,12 +24,6 @@
       "title": "Short pajama stream; Merry Christmas! Day 070, Night 032; Blue Prince - 20261224",
       "game": "Blue Prince",
       "started_at": "2026-12-24T22:57:43Z"
-    },
-    {
-      "username": "DonFactorial",
-      "title": "Today we're just playing random stuff because we feel like it",
-      "game": "Baba Is You",
-      "started_at": "2026-12-24T21:13:26Z"
     }
   ]
 }
