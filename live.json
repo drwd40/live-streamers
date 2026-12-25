@@ -1,17 +1,17 @@
 {
-  "timestamp": "2026-12-25T21:53:38.510Z",
+  "timestamp": "2026-12-25T21:59:08.782Z",
   "live": [
-    {
-      "username": "SciAnts_Streams",
-      "title": "🎄SciAnts IRL 🎅| Merry Christmas! | Fire ant hunting || Partner+ 253/300 | !ppp !yt !pod !gala",
-      "game": "IRL",
-      "started_at": "2026-12-25T21:06:27Z"
-    },
     {
       "username": "AdamLearnsLive",
       "title": "Game dev (day 160½)",
       "game": "Software and Game Development",
       "started_at": "2026-12-25T20:45:19Z"
+    },
+    {
+      "username": "SciAnts_Streams",
+      "title": "🎄SciAnts IRL 🎅| Merry Christmas! | Fire ant hunting || Partner+ 253/300 | !ppp !yt !pod !gala",
+      "game": "IRL",
+      "started_at": "2026-12-25T21:06:27Z"
     },
     {
       "username": "DonFactorial",
