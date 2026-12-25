@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-25T20:40:33.582Z",
+  "timestamp": "2026-12-25T20:46:18.385Z",
   "live": [
     {
       "username": "AstroCanuck",
@@ -12,6 +12,12 @@
       "title": "Ho ho holiday: Soldering modules!",
       "game": "Science & Technology",
       "started_at": "2026-12-25T16:32:41Z"
+    },
+    {
+      "username": "AdamLearnsLive",
+      "title": "Game dev (day 160½)",
+      "game": "Software and Game Development",
+      "started_at": "2026-12-25T20:45:19Z"
     }
   ]
 }
