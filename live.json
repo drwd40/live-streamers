@@ -1,23 +1,11 @@
 {
-  "timestamp": "2026-12-25T00:34:02.072Z",
+  "timestamp": "2026-12-25T00:48:24.569Z",
   "live": [
-    {
-      "username": "ArchitectureTV",
-      "title": "MONTRÉAL 🇨🇦 | Rainy Christmas Eve & Underground Metro DAY6",
-      "game": "IRL",
-      "started_at": "2026-12-24T18:21:25Z"
-    },
     {
       "username": "imreallyimportant",
       "title": "WHO IS JOHN MCENTEE? | HILLARY ON THE FUTURE OF THE GOP | WATCHING MORE DEBATES",
       "game": "Just Chatting",
       "started_at": "2026-12-24T22:50:10Z"
-    },
-    {
-      "username": "AstroCanuck",
-      "title": "Astro's Po'Pourri: LEGO Gremlins Gizmo concludes +  Nerdy Talk - Gift Subs 35% off - !continental studs for all | !drop !tkf",
-      "game": "Lego & Brickbuilding",
-      "started_at": "2026-12-24T20:01:53Z"
     },
     {
       "username": "shnaff",
@@ -32,16 +20,16 @@
       "started_at": "2026-12-24T21:10:27Z"
     },
     {
-      "username": "nSimplexPachinko",
-      "title": "Short pajama stream; Merry Christmas! Day 070, Night 032; Blue Prince - 20261224",
-      "game": "Blue Prince",
-      "started_at": "2026-12-24T22:57:43Z"
-    },
-    {
       "username": "DonFactorial",
       "title": "Today we're just playing random stuff because we feel like it",
       "game": "Baba Is You",
       "started_at": "2026-12-24T21:13:26Z"
+    },
+    {
+      "username": "nSimplexPachinko",
+      "title": "Short pajama stream; Merry Christmas! Day 070, Night 032; Blue Prince - 20261224",
+      "game": "Blue Prince",
+      "started_at": "2026-12-24T22:57:43Z"
     }
   ]
 }
