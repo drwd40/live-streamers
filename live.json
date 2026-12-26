@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-26T19:57:39.912Z",
+  "timestamp": "2026-12-26T20:06:44.211Z",
   "live": [
     {
       "username": "SciAnts_Streams",
@@ -18,6 +18,12 @@
       "title": "[18+] Subnautica 2 with Crowd Control! | !GWS | !action",
       "game": "Subnautica 2",
       "started_at": "2026-12-26T19:10:48Z"
+    },
+    {
+      "username": "ArchitectureTV",
+      "title": "BEYOND TORONTO 🇨🇦 | Historic Canadian City – Belleville",
+      "game": "IRL",
+      "started_at": "2026-12-26T20:05:59Z"
     }
   ]
 }
