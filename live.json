@@ -1,17 +1,17 @@
 {
-  "timestamp": "2026-12-26T20:58:39.401Z",
+  "timestamp": "2026-12-26T21:08:19.565Z",
   "live": [
-    {
-      "username": "SciAnts_Streams",
-      "title": "🦏SciAnts IRL 🐘| Zoo Atlanta | 35% subs! | Partner+ 259/300 | !ppp !yt !pod !gala",
-      "game": "IRL",
-      "started_at": "2026-12-26T18:32:47Z"
-    },
     {
       "username": "ArchitectureTV",
       "title": "BEYOND TORONTO 🇨🇦 | Historic Canadian City – Belleville",
       "game": "IRL",
       "started_at": "2026-12-26T20:05:59Z"
+    },
+    {
+      "username": "SciAnts_Streams",
+      "title": "🦏SciAnts IRL 🐘| Zoo Atlanta | 35% subs! | Partner+ 259/300 | !ppp !yt !pod !gala",
+      "game": "IRL",
+      "started_at": "2026-12-26T18:32:47Z"
     },
     {
       "username": "DrMick",
@@ -30,6 +30,12 @@
       "title": "Answering your math questions and trying to make animations with the reaction-diffusion equations",
       "game": "Math",
       "started_at": "2026-12-26T20:19:13Z"
+    },
+    {
+      "username": "SydHeresy",
+      "title": "After Solder Soldering On Solder Day - Electronics - Synthesizer - Goofin'",
+      "game": "Science & Technology",
+      "started_at": "2026-12-26T21:05:04Z"
     }
   ]
 }
