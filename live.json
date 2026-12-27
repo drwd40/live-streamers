@@ -1,17 +1,17 @@
 {
-  "timestamp": "2026-12-27T19:25:02.084Z",
+  "timestamp": "2026-12-27T19:30:36.575Z",
   "live": [
-    {
-      "username": "AstroCanuck",
-      "title": "Lazy Sunday LEGO: University of Science (BDP Set) - Gift Subs 35% off - !continental studs for all | !drop !tkf",
-      "game": "Lego & Brickbuilding",
-      "started_at": "2026-12-27T15:00:26Z"
-    },
     {
       "username": "LumiRue",
       "title": "Chess Challengers STEP UP: Chess with Viewers today | How was Christmas?",
       "game": "Just Chatting",
       "started_at": "2026-12-27T17:02:35Z"
+    },
+    {
+      "username": "AstroCanuck",
+      "title": "Lazy Sunday LEGO: University of Science (BDP Set) - Gift Subs 35% off - !continental studs for all | !drop !tkf",
+      "game": "Lego & Brickbuilding",
+      "started_at": "2026-12-27T15:00:26Z"
     },
     {
       "username": "Zachap",
@@ -24,6 +24,12 @@
       "title": "status vs virtue. new paper: !vfp",
       "game": "Just Chatting",
       "started_at": "2026-12-27T16:54:23Z"
+    },
+    {
+      "username": "DrAlexanderClarke",
+      "title": "Bruships 271: Science Fiction & Naval History Questions Answered Live...",
+      "game": "Just Chatting",
+      "started_at": "2026-12-27T19:29:11Z"
     }
   ]
 }
