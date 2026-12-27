@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-27T17:06:14.015Z",
+  "timestamp": "2026-12-27T17:12:00.027Z",
   "live": [
     {
       "username": "AstroCanuck",
@@ -20,16 +20,16 @@
       "started_at": "2026-12-27T17:02:35Z"
     },
     {
-      "username": "sciencestreams",
-      "title": "Learning and the Adult Brain | Lantern Fly Poop Whipping | Science News! | - Microscopy!",
-      "game": "Just Chatting",
-      "started_at": "2026-12-27T16:01:38Z"
-    },
-    {
       "username": "nogre0",
       "title": "status vs virtue. new paper: !vfp",
       "game": "Just Chatting",
       "started_at": "2026-12-27T16:54:23Z"
+    },
+    {
+      "username": "sciencestreams",
+      "title": "Learning and the Adult Brain | Lantern Fly Poop Whipping | Science News! | - Microscopy!",
+      "game": "Just Chatting",
+      "started_at": "2026-12-27T16:01:38Z"
     }
   ]
 }
