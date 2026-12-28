@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-28T16:25:48.911Z",
+  "timestamp": "2026-12-28T16:31:53.411Z",
   "live": [
     {
       "username": "Zachap",
@@ -12,6 +12,24 @@
       "title": "Stream 1/6| WoW + Shark Fact Bonanza | !GWS | !action",
       "game": "World of Warcraft",
       "started_at": "2026-12-28T16:07:46Z"
+    },
+    {
+      "username": "DrawCuriosity",
+      "title": "🏠Last stream of the year! Singapore MAD MARKET art haul + ...Tamagotchis...✨🐏!tier2 !tier3",
+      "game": "Just Chatting",
+      "started_at": "2026-12-28T16:28:13Z"
+    },
+    {
+      "username": "AdamLearnsLive",
+      "title": "Retro Wreck, game design, and writing dialogue (day 161)",
+      "game": "Software and Game Development",
+      "started_at": "2026-12-28T16:26:55Z"
+    },
+    {
+      "username": "Maya",
+      "title": "THRIFTING DAY📚✏️🚌🧡",
+      "game": "Just Chatting",
+      "started_at": "2026-12-28T16:31:36Z"
     }
   ]
 }
