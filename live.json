@@ -1,12 +1,6 @@
 {
-  "timestamp": "2026-12-28T20:58:15.447Z",
+  "timestamp": "2026-12-28T21:08:09.924Z",
   "live": [
-    {
-      "username": "Zachap",
-      "title": "america has a genocidal declassified document about cuba since 1960 - pinned post",
-      "game": "Just Chatting",
-      "started_at": "2026-12-28T10:04:23Z"
-    },
     {
       "username": "Paleontologizing",
       "title": "🦖 TALKIN' DINOSAURS 🦖 Viewer Q&A, fossil news, and NEW UTAH DINOSAUR TOMORROW 💥 (w/ paleontologist Danny Anduza)",
@@ -14,16 +8,22 @@
       "started_at": "2026-12-28T20:49:19Z"
     },
     {
-      "username": "SharkG33k",
-      "title": "Stream 4/6 | WoW + Shark Fact Bonanza | !GWS | !action",
-      "game": "World of Warcraft",
-      "started_at": "2026-12-28T20:38:30Z"
+      "username": "Zachap",
+      "title": "america has a genocidal declassified document about cuba since 1960 - pinned post",
+      "game": "Just Chatting",
+      "started_at": "2026-12-28T10:04:23Z"
     },
     {
       "username": "AdamLearnsLive",
       "title": "Flipping retro games on their heads 🙃 (day 161½)",
       "game": "Software and Game Development",
       "started_at": "2026-12-28T20:53:06Z"
+    },
+    {
+      "username": "SharkG33k",
+      "title": "Stream 4/6 | WoW + Shark Fact Bonanza | !GWS | !action",
+      "game": "World of Warcraft",
+      "started_at": "2026-12-28T20:38:30Z"
     }
   ]
 }
