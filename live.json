@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-28T20:47:20.420Z",
+  "timestamp": "2026-12-28T20:52:44.629Z",
   "live": [
     {
       "username": "Zachap",
@@ -9,9 +9,15 @@
     },
     {
       "username": "SharkG33k",
-      "title": "Stream 5/6 | WoW + Shark Fact Bonanza | !GWS | !action",
+      "title": "Stream 4/6 | WoW + Shark Fact Bonanza | !GWS | !action",
       "game": "World of Warcraft",
       "started_at": "2026-12-28T20:38:30Z"
+    },
+    {
+      "username": "Paleontologizing",
+      "title": "🦖 TALKIN' DINOSAURS 🦖 Viewer Q&A, fossil news, and NEW UTAH DINOSAUR TOMORROW 💥 (w/ paleontologist Danny Anduza)",
+      "game": "Science & Technology",
+      "started_at": "2026-12-28T20:49:19Z"
     }
   ]
 }
