@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-28T20:52:44.629Z",
+  "timestamp": "2026-12-28T20:58:15.447Z",
   "live": [
     {
       "username": "Zachap",
@@ -8,16 +8,22 @@
       "started_at": "2026-12-28T10:04:23Z"
     },
     {
+      "username": "Paleontologizing",
+      "title": "🦖 TALKIN' DINOSAURS 🦖 Viewer Q&A, fossil news, and NEW UTAH DINOSAUR TOMORROW 💥 (w/ paleontologist Danny Anduza)",
+      "game": "Science & Technology",
+      "started_at": "2026-12-28T20:49:19Z"
+    },
+    {
       "username": "SharkG33k",
       "title": "Stream 4/6 | WoW + Shark Fact Bonanza | !GWS | !action",
       "game": "World of Warcraft",
       "started_at": "2026-12-28T20:38:30Z"
     },
     {
-      "username": "Paleontologizing",
-      "title": "🦖 TALKIN' DINOSAURS 🦖 Viewer Q&A, fossil news, and NEW UTAH DINOSAUR TOMORROW 💥 (w/ paleontologist Danny Anduza)",
-      "game": "Science & Technology",
-      "started_at": "2026-12-28T20:49:19Z"
+      "username": "AdamLearnsLive",
+      "title": "Flipping retro games on their heads 🙃 (day 161½)",
+      "game": "Software and Game Development",
+      "started_at": "2026-12-28T20:53:06Z"
     }
   ]
 }
