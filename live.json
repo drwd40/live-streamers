@@ -1,23 +1,17 @@
 {
-  "timestamp": "2026-12-28T16:31:53.411Z",
+  "timestamp": "2026-12-28T16:37:24.491Z",
   "live": [
+    {
+      "username": "Maya",
+      "title": "THRIFTING DAY📚✏️🚌🧡",
+      "game": "Just Chatting",
+      "started_at": "2026-12-28T16:31:36Z"
+    },
     {
       "username": "Zachap",
       "title": "america has a genocidal declassified document about cuba since 1960 - pinned post",
       "game": "Just Chatting",
       "started_at": "2026-12-28T10:04:23Z"
-    },
-    {
-      "username": "SharkG33k",
-      "title": "Stream 1/6| WoW + Shark Fact Bonanza | !GWS | !action",
-      "game": "World of Warcraft",
-      "started_at": "2026-12-28T16:07:46Z"
-    },
-    {
-      "username": "DrawCuriosity",
-      "title": "🏠Last stream of the year! Singapore MAD MARKET art haul + ...Tamagotchis...✨🐏!tier2 !tier3",
-      "game": "Just Chatting",
-      "started_at": "2026-12-28T16:28:13Z"
     },
     {
       "username": "AdamLearnsLive",
@@ -26,10 +20,16 @@
       "started_at": "2026-12-28T16:26:55Z"
     },
     {
-      "username": "Maya",
-      "title": "THRIFTING DAY📚✏️🚌🧡",
+      "username": "DrawCuriosity",
+      "title": "🏠Last stream of the year! Singapore MAD MARKET art haul + ...Tamagotchis...✨🐏!tier2 !tier3",
       "game": "Just Chatting",
-      "started_at": "2026-12-28T16:31:36Z"
+      "started_at": "2026-12-28T16:28:13Z"
+    },
+    {
+      "username": "SharkG33k",
+      "title": "Stream 1/6| WoW + Shark Fact Bonanza | !GWS | !action",
+      "game": "World of Warcraft",
+      "started_at": "2026-12-28T16:07:46Z"
     }
   ]
 }
