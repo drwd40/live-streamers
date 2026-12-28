@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-28T22:28:32.651Z",
+  "timestamp": "2026-12-28T22:37:17.791Z",
   "live": [
     {
       "username": "Paleontologizing",
@@ -24,6 +24,12 @@
       "title": "Stream 4/6 | WoW + Shark Fact Bonanza | !GWS | !action",
       "game": "World of Warcraft",
       "started_at": "2026-12-28T21:59:55Z"
+    },
+    {
+      "username": "nSimplexPachinko",
+      "title": "Math Communication Monday - 20261228",
+      "game": "Math",
+      "started_at": "2026-12-28T22:32:37Z"
     }
   ]
 }
