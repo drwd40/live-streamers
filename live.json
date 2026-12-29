@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-29T21:27:03.233Z",
+  "timestamp": "2026-12-29T21:33:11.026Z",
   "live": [
     {
       "username": "Paleontologizing",
@@ -24,6 +24,12 @@
       "title": "Audio Electronics Repairs And Builds",
       "game": "Science & Technology",
       "started_at": "2026-12-29T19:30:09Z"
+    },
+    {
+      "username": "nSimplexPachinko",
+      "title": "More Questionable Decisions: Box Logic; Day 072; Night 034, Blue Prince - 20261229",
+      "game": "Blue Prince",
+      "started_at": "2026-12-29T21:29:33Z"
     }
   ]
 }
