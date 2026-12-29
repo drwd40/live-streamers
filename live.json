@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-29T23:24:11.832Z",
+  "timestamp": "2026-12-29T23:29:41.963Z",
   "live": [
     {
       "username": "EJ_SA",
@@ -26,16 +26,16 @@
       "started_at": "2026-12-29T10:01:31Z"
     },
     {
-      "username": "shnaff",
-      "title": "Chill guitar, piano, and singing in !stereo🎧",
-      "game": "Music",
-      "started_at": "2026-12-29T23:02:15Z"
-    },
-    {
       "username": "SydHeresy",
       "title": "Audio Electronics Repairs And Builds",
       "game": "Science & Technology",
       "started_at": "2026-12-29T19:30:09Z"
+    },
+    {
+      "username": "shnaff",
+      "title": "Chill guitar, piano, and singing in !stereo🎧",
+      "game": "Music",
+      "started_at": "2026-12-29T23:02:15Z"
     },
     {
       "username": "IrishJohnGames",
