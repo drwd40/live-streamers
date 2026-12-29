@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-29T19:26:37.667Z",
+  "timestamp": "2026-12-29T19:32:50.974Z",
   "live": [
     {
       "username": "AdamLearnsLive",
@@ -24,6 +24,18 @@
       "title": "UEE Citizen 35019 - Space Trucking for Fast Credits",
       "game": "Star Citizen",
       "started_at": "2026-12-29T18:51:15Z"
+    },
+    {
+      "username": "SydHeresy",
+      "title": "Audio Electronics Repairs And Builds",
+      "game": "Science & Technology",
+      "started_at": "2026-12-29T19:30:09Z"
+    },
+    {
+      "username": "vul100",
+      "title": "Tuesday December 29th @ 2:30pm EST: Holle, the Goddess of the Twelve Nights",
+      "game": "Science & Technology",
+      "started_at": "2026-12-29T19:27:58Z"
     }
   ]
 }
