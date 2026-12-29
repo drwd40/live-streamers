@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-29T18:48:47.564Z",
+  "timestamp": "2026-12-29T18:54:23.926Z",
   "live": [
     {
       "username": "AdamLearnsLive",
@@ -18,6 +18,12 @@
       "title": "Jammin with Julian and Dave, synthesizer!",
       "game": "Science & Technology",
       "started_at": "2026-12-29T17:47:05Z"
+    },
+    {
+      "username": "Rocketology",
+      "title": "5.0 Live - Space Trucking for Fast Credits",
+      "game": "Star Citizen",
+      "started_at": "2026-12-29T18:51:15Z"
     }
   ]
 }
