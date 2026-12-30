@@ -1,12 +1,6 @@
 {
-  "timestamp": "2026-12-30T16:23:54.838Z",
+  "timestamp": "2026-12-30T16:29:28.732Z",
   "live": [
-    {
-      "username": "Nerduino",
-      "title": "Coffee with Nerduino.  Science Chat.  🚀 PhD Astronomer and former NASA guy!🛰️🚀🔭",
-      "game": "Science & Technology",
-      "started_at": "2026-12-30T13:55:42Z"
-    },
     {
       "username": "Zachap",
       "title": "politicians are working for capitalists, and under liberalism have and will always do that",
@@ -18,6 +12,12 @@
       "title": "🍀RoP Hit 600 Reviews! | !devchats !category !rop !discord",
       "game": "Red Dead Redemption II",
       "started_at": "2026-12-30T14:04:08Z"
+    },
+    {
+      "username": "AdamLearnsLive",
+      "title": "Game dev today, vacation tomorrow (day 163)",
+      "game": "Software and Game Development",
+      "started_at": "2026-12-30T16:27:06Z"
     }
   ]
 }
