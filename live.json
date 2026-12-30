@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-30T22:25:21.825Z",
+  "timestamp": "2026-12-30T22:30:55.237Z",
   "live": [
     {
       "username": "ipaintbirbs",
@@ -30,6 +30,12 @@
       "title": "Therapist Plays KCD2: Part 54",
       "game": "Kingdom Come: Deliverance II",
       "started_at": "2026-12-30T20:06:29Z"
+    },
+    {
+      "username": "nSimplexPachinko",
+      "title": "Line Integrals & Double Integrals; Night 053, Cracking the GRE Math Test - 20261230",
+      "game": "Math",
+      "started_at": "2026-12-30T22:26:36Z"
     }
   ]
 }
