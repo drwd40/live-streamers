@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-30T01:50:19.477Z",
+  "timestamp": "2026-12-30T01:55:44.939Z",
   "live": [
     {
       "username": "imreallyimportant",
@@ -30,6 +30,12 @@
       "title": "More Questionable Decisions: Box Logic; Day 072; Night 034, Blue Prince - 20261229",
       "game": "Blue Prince",
       "started_at": "2026-12-29T21:29:33Z"
+    },
+    {
+      "username": "Nerduino",
+      "title": "Science chat and Minecraft to the Moon!  🌕🌕🚀 PhD Astronomer and former NASA guy!🛰️🚀🔭",
+      "game": "Science & Technology",
+      "started_at": "2026-12-30T01:55:11Z"
     }
   ]
 }
