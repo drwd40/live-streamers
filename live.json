@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-30T16:36:27.372Z",
+  "timestamp": "2026-12-30T16:42:04.442Z",
   "live": [
     {
       "username": "Maya",
@@ -24,6 +24,12 @@
       "title": "🍀RoP Hit 600 Reviews! | !devchats !category !rop !discord",
       "game": "Red Dead Redemption II",
       "started_at": "2026-12-30T14:04:08Z"
+    },
+    {
+      "username": "csharpfritz",
+      "title": "Chat Plays!",
+      "game": "Software and Game Development",
+      "started_at": "2026-12-30T16:41:25Z"
     }
   ]
 }
