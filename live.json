@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-30T14:00:04.424Z",
+  "timestamp": "2026-12-30T14:12:05.218Z",
   "live": [
     {
       "username": "Zachap",
@@ -12,6 +12,12 @@
       "title": "Coffee with Nerduino.  Science Chat.  🚀 PhD Astronomer and former NASA guy!🛰️🚀🔭",
       "game": "Science & Technology",
       "started_at": "2026-12-30T13:55:42Z"
+    },
+    {
+      "username": "IrishJohnGames",
+      "title": "🍀RoP Hit 600 Reviews! | !devchats !category !rop !discord",
+      "game": "Red Dead Redemption II",
+      "started_at": "2026-12-30T14:04:08Z"
     }
   ]
 }
