@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-30T20:42:03.034Z",
+  "timestamp": "2026-12-30T20:47:51.912Z",
   "live": [
     {
       "username": "ipaintbirbs",
@@ -12,6 +12,12 @@
       "title": "Therapist Plays KCD2: Part 54",
       "game": "Kingdom Come: Deliverance II",
       "started_at": "2026-12-30T20:06:29Z"
+    },
+    {
+      "username": "ArchitectureTV",
+      "title": "TORONTO 🇨🇦 | Bloor Street Buildings, Gothic University of Toronto & Kensington Market | Architecture IRL",
+      "game": "IRL",
+      "started_at": "2026-12-30T20:43:53Z"
     }
   ]
 }
