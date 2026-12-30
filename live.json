@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-30T21:15:41.165Z",
+  "timestamp": "2026-12-30T21:22:43.516Z",
   "live": [
     {
       "username": "ipaintbirbs",
@@ -14,16 +14,16 @@
       "started_at": "2026-12-30T20:43:53Z"
     },
     {
-      "username": "DrMick",
-      "title": "Therapist Plays KCD2: Part 54",
-      "game": "Kingdom Come: Deliverance II",
-      "started_at": "2026-12-30T20:06:29Z"
-    },
-    {
       "username": "Paleontologizing",
       "title": "🦖 TOP NEW DINOSAURS OF 2026 🦕 Ranking all 48 new dinosaur species and genera published this year (w/ paleontologist Danny Anduza)",
       "game": "Science & Technology",
       "started_at": "2026-12-30T21:08:44Z"
+    },
+    {
+      "username": "DrMick",
+      "title": "Therapist Plays KCD2: Part 54",
+      "game": "Kingdom Come: Deliverance II",
+      "started_at": "2026-12-30T20:06:29Z"
     }
   ]
 }
