@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-30T21:40:32.964Z",
+  "timestamp": "2026-12-30T21:46:25.730Z",
   "live": [
     {
       "username": "ipaintbirbs",
@@ -8,16 +8,16 @@
       "started_at": "2026-12-30T19:58:52Z"
     },
     {
-      "username": "ArchitectureTV",
-      "title": "TORONTO 🇨🇦 | Bloor Street Buildings, Gothic University of Toronto & Kensington Market | Architecture IRL",
-      "game": "IRL",
-      "started_at": "2026-12-30T20:43:53Z"
-    },
-    {
       "username": "Paleontologizing",
       "title": "🦖 TOP NEW DINOSAURS OF 2026 🦕 Ranking all 48 new dinosaur species and genera published this year (w/ paleontologist Danny Anduza)",
       "game": "Science & Technology",
       "started_at": "2026-12-30T21:08:44Z"
+    },
+    {
+      "username": "ArchitectureTV",
+      "title": "TORONTO 🇨🇦 | Bloor Street Buildings, Gothic University of Toronto & Kensington Market | Architecture IRL",
+      "game": "IRL",
+      "started_at": "2026-12-30T20:43:53Z"
     },
     {
       "username": "DrMick",
