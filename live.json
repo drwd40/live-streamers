@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T01:07:03.229Z",
+  "timestamp": "2026-12-31T01:15:55.348Z",
   "live": [
     {
       "username": "Paleontologizing",
@@ -26,16 +26,16 @@
       "started_at": "2026-12-31T01:00:08Z"
     },
     {
-      "username": "nSimplexPachinko",
-      "title": "Line Integrals & Double Integrals; Night 053, Cracking the GRE Math Test - 20261230",
-      "game": "Math",
-      "started_at": "2026-12-30T22:26:36Z"
-    },
-    {
       "username": "nogre0",
       "title": "philosophizzle. happy new year - new paper: !vfp",
       "game": "Just Chatting",
       "started_at": "2026-12-31T01:00:08Z"
+    },
+    {
+      "username": "nSimplexPachinko",
+      "title": "Line Integrals & Double Integrals; Night 053, Cracking the GRE Math Test - 20261230",
+      "game": "Math",
+      "started_at": "2026-12-30T22:26:36Z"
     }
   ]
 }
