@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T23:35:03.843Z",
+  "timestamp": "2026-12-31T23:40:33.400Z",
   "live": [
     {
       "username": "Paleontologizing",
@@ -36,6 +36,12 @@
       "title": "Ringing in the New Year with a Secret Treasure? Day 075; Night 35, Blue Prince - 20261231",
       "game": "Blue Prince",
       "started_at": "2026-12-31T21:29:41Z"
+    },
+    {
+      "username": "DonFactorial",
+      "title": "Chernarus BR lobby POV",
+      "game": "DayZ",
+      "started_at": "2026-12-31T23:38:42Z"
     }
   ]
 }
