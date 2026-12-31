@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T22:56:17.658Z",
+  "timestamp": "2026-12-31T23:03:51.882Z",
   "live": [
     {
       "username": "Paleontologizing",
@@ -8,16 +8,16 @@
       "started_at": "2026-12-31T21:09:06Z"
     },
     {
-      "username": "ArchitectureTV",
-      "title": "TORONTO 🇨🇦 | New Years Eve, Little Portugal & Financial District",
-      "game": "IRL",
-      "started_at": "2026-12-31T20:05:20Z"
-    },
-    {
       "username": "SciAnts_Streams",
       "title": "Celebrating New Years Around the World | Science news of 2026 + 🌴Grand Theft SciAnts 🌴| Partner+ 342/300!!! | !ppp !yt !pod !gala",
       "game": "Science & Technology",
       "started_at": "2026-12-31T17:40:11Z"
+    },
+    {
+      "username": "ArchitectureTV",
+      "title": "TORONTO 🇨🇦 | New Years Eve, Little Portugal & Financial District",
+      "game": "IRL",
+      "started_at": "2026-12-31T20:05:20Z"
     },
     {
       "username": "IrishJohnGames",
@@ -42,6 +42,12 @@
       "title": "Ringing in the New Year with a Secret Treasure? Day 075; Night 35, Blue Prince - 20261231",
       "game": "Blue Prince",
       "started_at": "2026-12-31T21:29:41Z"
+    },
+    {
+      "username": "AstroCanuck",
+      "title": "New Year's Eve Countdown (Eastern Time) with Astronomy & LEGO  - !bones - Gift Subs 35% off - !continental studs for all | !drop !tkf",
+      "game": "Science & Technology",
+      "started_at": "2026-12-31T23:00:34Z"
     }
   ]
 }
