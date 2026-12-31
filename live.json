@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-31T21:14:02.597Z",
+  "timestamp": "2026-12-31T21:20:11.021Z",
   "live": [
     {
       "username": "SciAnts_Streams",
@@ -14,28 +14,28 @@
       "started_at": "2026-12-31T20:05:20Z"
     },
     {
-      "username": "SydHeresy",
-      "title": "Let's Ring In The New Year With Electronics!!!!",
-      "game": "Science & Technology",
-      "started_at": "2026-12-31T20:30:54Z"
-    },
-    {
       "username": "Paleontologizing",
       "title": "🎆🦖 DINOSAUR NEW YEARS 🦎🍽 Remembering the \"Dinner in the Iguanodon\" which forecast dinosaurs' popularity (w/ paleontologist Danny Anduza)",
       "game": "Science & Technology",
       "started_at": "2026-12-31T21:09:06Z"
     },
     {
-      "username": "DrAlexanderClarke",
-      "title": "Bruships New Years Eve - Naval History Questions & Good Wishes",
-      "game": "Just Chatting",
-      "started_at": "2026-12-31T19:31:26Z"
+      "username": "SydHeresy",
+      "title": "Let's Ring In The New Year With Electronics!!!!",
+      "game": "Science & Technology",
+      "started_at": "2026-12-31T20:30:54Z"
     },
     {
       "username": "DrMick",
       "title": "Mental Health Chat + Painting 40k",
       "game": "Miniatures & Models",
       "started_at": "2026-12-31T21:10:22Z"
+    },
+    {
+      "username": "DrAlexanderClarke",
+      "title": "Bruships New Years Eve - Naval History Questions & Good Wishes",
+      "game": "Just Chatting",
+      "started_at": "2026-12-31T19:31:26Z"
     }
   ]
 }
