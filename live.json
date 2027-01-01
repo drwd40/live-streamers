@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T02:27:31.202Z",
+  "timestamp": "2027-01-01T02:34:54.458Z",
   "live": [
     {
       "username": "SciAnts_Streams",
@@ -42,6 +42,12 @@
       "title": "Chernarus BR lobby POV",
       "game": "DayZ",
       "started_at": "2026-12-31T23:38:42Z"
+    },
+    {
+      "username": "walkingsticklibrary",
+      "title": "Trump invokes the Communist Control Act against Cuba. The biological basis of gender in humans.",
+      "game": "Science & Technology",
+      "started_at": "2027-01-01T02:34:25Z"
     }
   ]
 }
